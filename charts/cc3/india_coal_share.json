@@ -1,0 +1,89 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": "container",
+  "height": 320,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "config": {
+    "background": "transparent",
+    "font": "Arial",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 12,
+      "titleFontWeight": "normal",
+      "labelColor": "#56616d",
+      "titleColor": "#34424f",
+      "titlePadding": 14,
+      "gridColor": "#e6e9eb",
+      "domain": false,
+      "labelPadding": 7
+    },
+    "legend": {
+      "labelFontSize": 12,
+      "orient": "bottom",
+      "title": null
+    }
+  },
+  "description": "India coal electricity generation as a share of total electricity generation. Percentage, not absolute coal generation; zero-to-100 scale.",
+  "data": {
+    "url": "data/cc3/coal_share.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "mark": {
+    "type": "bar",
+    "color": "#4b5563",
+    "cornerRadiusTopLeft": 2,
+    "cornerRadiusTopRight": 2
+  },
+  "encoding": {
+    "x": {
+      "field": "Year",
+      "type": "ordinal",
+      "title": null,
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "CoalShare",
+      "type": "quantitative",
+      "title": "Share of electricity generation (%)",
+      "scale": {
+        "domain": [
+          0,
+          100
+        ],
+        "nice": false
+      },
+      "axis": {
+        "values": [
+          0,
+          20,
+          40,
+          60,
+          80,
+          100
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "Year",
+        "type": "ordinal"
+      },
+      {
+        "field": "CoalShare",
+        "type": "quantitative",
+        "title": "Coal share (%)",
+        "format": ".2f"
+      }
+    ]
+  }
+}

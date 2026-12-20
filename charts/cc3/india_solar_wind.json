@@ -1,0 +1,115 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": "container",
+  "height": 320,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "config": {
+    "background": "transparent",
+    "font": "Arial",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 12,
+      "titleFontWeight": "normal",
+      "labelColor": "#56616d",
+      "titleColor": "#34424f",
+      "titlePadding": 14,
+      "gridColor": "#e6e9eb",
+      "domain": false,
+      "labelPadding": 7
+    },
+    "legend": {
+      "labelFontSize": 12,
+      "orient": "bottom",
+      "title": null
+    }
+  },
+  "description": "India annual electricity generated from solar and wind, TWh. OWID energy dataset; no forecasts or capacity data.",
+  "data": {
+    "url": "data/cc3/solar_wind_long.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "mark": {
+    "type": "line",
+    "strokeWidth": 3,
+    "point": {
+      "filled": true,
+      "size": 45
+    }
+  },
+  "encoding": {
+    "x": {
+      "field": "Year",
+      "type": "quantitative",
+      "title": null,
+      "scale": {
+        "domain": [
+          2016,
+          2025
+        ],
+        "nice": false
+      },
+      "axis": {
+        "format": "d",
+        "values": [
+          2016,
+          2018,
+          2020,
+          2022,
+          2025
+        ],
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "GenerationTWh",
+      "type": "quantitative",
+      "title": "Electricity generation (TWh)",
+      "scale": {
+        "zero": true
+      }
+    },
+    "color": {
+      "field": "Source",
+      "type": "nominal",
+      "title": null,
+      "scale": {
+        "domain": [
+          "Solar",
+          "Wind"
+        ],
+        "range": [
+          "#b57312",
+          "#087f8c"
+        ]
+      }
+    },
+    "order": {
+      "field": "Year",
+      "type": "quantitative"
+    },
+    "tooltip": [
+      {
+        "field": "Source",
+        "type": "nominal"
+      },
+      {
+        "field": "Year",
+        "type": "ordinal"
+      },
+      {
+        "field": "GenerationTWh",
+        "type": "quantitative",
+        "title": "Generation (TWh)",
+        "format": ",.2f"
+      }
+    ]
+  }
+}

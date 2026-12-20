@@ -12,6 +12,8 @@ document.querySelector('#inflation').replaceChildren();
 document.querySelector('#gdp').replaceChildren();
 document.querySelector('#unemployment').replaceChildren();
 document.querySelector('#employment').replaceChildren();
+document.querySelector('#renewables').replaceChildren();
+document.querySelector('#coal-share').replaceChildren();
 
 vegaEmbed('#inflation', 'charts/cc1/south_asia_inflation.json', options)
   .catch(error => chartUnavailable('#inflation', error));
@@ -21,3 +23,7 @@ vegaEmbed('#unemployment', 'charts/cc2/india_unemployment.json', options)
   .catch(error => chartUnavailable('#unemployment', error));
 vegaEmbed('#employment', 'charts/cc2/india_employment.json', options)
   .catch(error => chartUnavailable('#employment', error));
+vegaEmbed('#renewables', 'charts/cc3/india_solar_wind.json', options)
+  .catch(error => chartUnavailable('#renewables', error));
+vegaEmbed('#coal-share', 'charts/cc3/india_coal_share.json', options)
+  .catch(error => chartUnavailable('#coal-share', error));
