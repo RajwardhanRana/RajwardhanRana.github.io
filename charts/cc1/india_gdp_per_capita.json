@@ -1,0 +1,106 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC1: one-line India GDP per capita chart, current US dollars, World Bank NY.GDP.PCAP.CD. Adapted from Richard Davies chartLine0.json. Nominal data, not constant-price or PPP income. Annual observations for 2016 to 2025.",
+  "width": "container",
+  "height": 320,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "data": {
+    "url": "data/cc1/india_gdp_per_capita.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "Year": "number",
+        "GDP_per_capita_USD": "number"
+      }
+    }
+  },
+  "mark": {
+    "type": "line",
+    "color": "#087f8c",
+    "strokeWidth": 3,
+    "clip": true,
+    "invalid": "break-paths-show-domains"
+  },
+  "encoding": {
+    "x": {
+      "field": "Year",
+      "type": "quantitative",
+      "title": null,
+      "scale": {
+        "domain": [
+          2016,
+          2025
+        ],
+        "nice": false
+      },
+      "axis": {
+        "format": "d",
+        "values": [
+          2016,
+          2018,
+          2020,
+          2022,
+          2025
+        ],
+        "grid": false,
+        "labelOverlap": false
+      }
+    },
+    "y": {
+      "field": "GDP_per_capita_USD",
+      "type": "quantitative",
+      "title": "GDP per capita (current US$)",
+      "scale": {
+        "zero": true
+      },
+      "axis": {
+        "format": "$,.0f",
+        "tickCount": 6
+      }
+    },
+    "order": {
+      "field": "Year",
+      "type": "quantitative"
+    },
+    "tooltip": [
+      {
+        "field": "Year",
+        "type": "ordinal"
+      },
+      {
+        "field": "GDP_per_capita_USD",
+        "type": "quantitative",
+        "title": "GDP per capita (US$)",
+        "format": "$,.0f"
+      }
+    ]
+  },
+  "config": {
+    "background": "transparent",
+    "font": "Arial",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 12,
+      "titleFontWeight": "normal",
+      "labelColor": "#56616d",
+      "titleColor": "#34424f",
+      "titlePadding": 14,
+      "gridColor": "#e6e9eb",
+      "gridOpacity": 1,
+      "domain": false,
+      "tickColor": "#ccd2d6",
+      "labelPadding": 7
+    },
+    "legend": {
+      "labelFontSize": 12,
+      "labelColor": "#34424f",
+      "symbolStrokeWidth": 3
+    }
+  }
+}

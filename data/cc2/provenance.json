@@ -1,0 +1,26 @@
+{
+  "builder": "https://www.economicsobservatory.com/create",
+  "country": "India",
+  "years": [
+    2016,
+    2025
+  ],
+  "datasets": {
+    "unem": {
+      "api": "https://api.economicsobservatory.com/ind/unem?vega",
+      "cache": "https://eco-temp-cache.s3.eu-west-2.amazonaws.com/ind/unem.json"
+    },
+    "empl": {
+      "api": "https://api.economicsobservatory.com/ind/empl?vega",
+      "cache": "https://eco-temp-cache.s3.eu-west-2.amazonaws.com/ind/empl.json"
+    }
+  },
+  "processing": [
+    "Original builder exports retained",
+    "Saved ECO cache response",
+    "Selected 2016 to 2025 without changing values",
+    "Numeric display options, annual axis, zero baseline and tooltips added"
+  ],
+  "unemployment_denominator": "Labour force",
+  "employment_denominator": "Population; distinct from the labour force denominator"
+}

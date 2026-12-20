@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Rajwardhan Rana</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#cc1">Skip to charts</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="index.html">Rajwardhan Rana<span>Data Visualisation for Policymaking</span></a>
+      <nav aria-label="Navigation"><a href="portfolio.html" aria-current="page">Portfolio</a><a href="https://github.com/RajwardhanRana/RajwardhanRana.github.io">GitHub</a><a href="https://www.linkedin.com/in/rajwardhan-rana">LinkedIn</a></nav>
+    </header>
+    <main>
+      <header class="portfolio-intro" id="cc1"><p class="eyebrow">PP434</p><h1>CC1. Hosting</h1></header>
+      <section class="chart-card" aria-labelledby="inflation-title">
+        <div class="chart-heading"><h2 id="inflation-title">Inflation across South Asia</h2><p>2016 to 2025 | Annual CPI inflation (%)</p></div>
+        <figure id="inflation" class="chart-frame" aria-label="Inflation in India, Pakistan, Bangladesh, Nepal and Sri Lanka"><p>Loading chart…</p></figure>
+        <div class="chart-notes"><p>Source: <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG">World Bank WDI</a>; Nepal 2017 to 2025: <a href="https://fred.stlouisfed.org/data/FPCPITOTLZGNPL">WDI via FRED</a> (October 2026 vintage).</p></div>
+        <div class="chart-links"><a href="charts/cc1/south_asia_inflation.json">Chart JSON</a><a href="data/cc1/south_asia_inflation_long.csv">Data</a><a href="https://github.com/RDeconomist/RDeconomist.github.io/blob/main/charts/library/chartLine2.json">Chart Library reference</a></div>
+      </section>
+      <section class="chart-card" aria-labelledby="gdp-title">
+        <div class="chart-heading"><h2 id="gdp-title">India GDP per capita</h2><p>2016 to 2025 | Current US$ per person</p></div>
+        <figure id="gdp" class="chart-frame" aria-label="India GDP per capita in current US dollars"><p>Loading chart…</p></figure>
+        <div class="chart-notes"><p>Source: <a href="https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IN">World Bank WDI</a>.</p></div>
+        <div class="chart-links"><a href="charts/cc1/india_gdp_per_capita.json">Chart JSON</a><a href="data/cc1/india_gdp_per_capita.csv">Data</a><a href="https://github.com/RDeconomist/RDeconomist.github.io/blob/main/charts/library/chartLine0.json">Chart Library reference</a></div>
+      </section>
+      <header class="portfolio-intro" id="cc2"><h1>CC2. Building</h1></header>
+      <section class="chart-card" aria-label="India unemployment">
+        <figure id="unemployment" class="chart-frame" aria-label="India annual unemployment rate, 2016 to 2025"><p>Loading chart…</p></figure>
+        <div class="chart-links"><a href="charts/cc2/india_unemployment.json">Chart JSON</a><a href="data/cc2/unem.json">Data</a><a href="charts/cc2/india_unemployment_eco_export.json">ECO export</a><a href="https://api.economicsobservatory.com/ind/unem">Source</a></div>
+      </section>
+      <section class="chart-card" aria-label="India employment to population ratio">
+        <figure id="employment" class="chart-frame" aria-label="India employment to population ratio, 2016 to 2025"><p>Loading chart…</p></figure>
+        <div class="chart-links"><a href="charts/cc2/india_employment.json">Chart JSON</a><a href="data/cc2/empl.json">Data</a><a href="charts/cc2/india_employment_eco_export.json">ECO export</a><a href="https://api.economicsobservatory.com/ind/empl">Source</a></div>
+      </section>
+    </main>
+    <footer><span>Rajwardhan Rana | PP434</span><a href="data/cc1/provenance.json">Sources</a></footer>
+  </div>
+</body>
+</html>

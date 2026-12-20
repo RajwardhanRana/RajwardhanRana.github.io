@@ -1,0 +1,98 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "India unemployment",
+    "anchor": "start",
+    "subtitle": [
+      "2016 to 2025",
+      "ILO estimate | % of labour force | World Bank via ECO API"
+    ],
+    "fontSize": 16,
+    "subtitleFontSize": 11,
+    "color": "#000000",
+    "subtitleColor": "#000000"
+  },
+  "height": 320,
+  "width": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "background": "#ffffff",
+  "view": {
+    "fill": "#ffffff",
+    "strokeOpacity": 0
+  },
+  "data": {
+    "url": "data/cc2/unem.json",
+    "format": {
+      "type": "json"
+    }
+  },
+  "mark": {
+    "type": "line",
+    "color": "#087f8c",
+    "strokeWidth": 2.5
+  },
+  "encoding": {
+    "x": {
+      "field": "Year",
+      "type": "quantitative",
+      "title": null,
+      "axis": {
+        "labelAngle": 0,
+        "grid": false,
+        "format": "d",
+        "values": [
+          2016,
+          2018,
+          2020,
+          2022,
+          2025
+        ]
+      },
+      "scale": {
+        "domain": [
+          2016,
+          2025
+        ],
+        "nice": false
+      }
+    },
+    "y": {
+      "field": "value",
+      "type": "quantitative",
+      "axis": {
+        "title": "Labour force (%)",
+        "titleColor": "#122B39",
+        "grid": false
+      },
+      "scale": {
+        "zero": true
+      }
+    },
+    "order": {
+      "field": "Year",
+      "type": "quantitative"
+    },
+    "tooltip": [
+      {
+        "field": "Year",
+        "type": "ordinal",
+        "title": "Year"
+      },
+      {
+        "field": "value",
+        "type": "quantitative",
+        "title": "Labour force (%)",
+        "format": ".2f"
+      }
+    ]
+  },
+  "transform": [
+    {
+      "calculate": "year(toDate(datum.date))",
+      "as": "Year"
+    }
+  ]
+}

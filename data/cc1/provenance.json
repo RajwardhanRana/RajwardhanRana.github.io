@@ -1,0 +1,28 @@
+{
+  "years": [
+    2016,
+    2025
+  ],
+  "inflation_indicator": "FP.CPI.TOTL.ZG",
+  "gdp_indicator": "NY.GDP.PCAP.CD",
+  "worldbank_last_updated": "2026-12-16",
+  "inflation_api": "https://api.worldbank.org/v2/country/IND;PAK;BGD;NPL;LKA/indicator/FP.CPI.TOTL.ZG?format=json&per_page=1000&date=2000:2026",
+  "gdp_api": "https://api.worldbank.org/v2/country/IND/indicator/NY.GDP.PCAP.CD?format=json&per_page=1000&date=2000:2026",
+  "nepal_supplement_source": "https://fred.stlouisfed.org/data/FPCPITOTLZGNPL",
+  "nepal_supplement_vintage": "2026-10-13",
+  "nepal_supplement": {
+    "2017": 2.7770399830021,
+    "2018": 4.40659410175714,
+    "2019": 5.56616035243722,
+    "2020": 5.05635826238499,
+    "2021": 4.12676744440695,
+    "2022": 7.6702057938028,
+    "2023": 7.11587261530826,
+    "2024": 4.68509654265769,
+    "2025": 2.65334269811436
+  },
+  "chart_patterns": [
+    "https://github.com/RDeconomist/RDeconomist.github.io/blob/main/charts/library/chartLine2.json",
+    "https://github.com/RDeconomist/RDeconomist.github.io/blob/main/charts/library/chartLine0.json"
+  ]
+}

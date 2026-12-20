@@ -1,0 +1,134 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "CC1: World Bank annual CPI inflation for five South Asian countries, long-form CSV. Adapted from Richard Davies chartLine2.json. Nepal 2017-2025 uses the World Bank series distributed by FRED. Annual observations for 2016 to 2025.",
+  "width": "container",
+  "height": 340,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "data": {
+    "url": "data/cc1/south_asia_inflation_long.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "Year": "number",
+        "Inflation": "number"
+      }
+    }
+  },
+  "mark": {
+    "type": "line",
+    "strokeWidth": 2.7,
+    "clip": true,
+    "invalid": "break-paths-show-domains"
+  },
+  "encoding": {
+    "x": {
+      "field": "Year",
+      "type": "quantitative",
+      "title": null,
+      "scale": {
+        "domain": [
+          2016,
+          2025
+        ],
+        "nice": false
+      },
+      "axis": {
+        "format": "d",
+        "values": [
+          2016,
+          2018,
+          2020,
+          2022,
+          2025
+        ],
+        "grid": false,
+        "labelOverlap": false
+      }
+    },
+    "y": {
+      "field": "Inflation",
+      "type": "quantitative",
+      "title": "Annual CPI inflation (%)",
+      "scale": {
+        "zero": true
+      },
+      "axis": {
+        "format": ".0f"
+      }
+    },
+    "color": {
+      "field": "Country",
+      "type": "nominal",
+      "title": null,
+      "scale": {
+        "domain": [
+          "India",
+          "Pakistan",
+          "Bangladesh",
+          "Nepal",
+          "Sri Lanka"
+        ],
+        "range": [
+          "#087f8c",
+          "#b25e23",
+          "#527a37",
+          "#775fa5",
+          "#c04154"
+        ]
+      },
+      "legend": {
+        "orient": "bottom",
+        "columns": 3,
+        "symbolType": "stroke"
+      }
+    },
+    "order": {
+      "field": "Year",
+      "type": "quantitative"
+    },
+    "tooltip": [
+      {
+        "field": "Country",
+        "type": "nominal"
+      },
+      {
+        "field": "Year",
+        "type": "ordinal"
+      },
+      {
+        "field": "Inflation",
+        "type": "quantitative",
+        "title": "Inflation (%)",
+        "format": ".2f"
+      }
+    ]
+  },
+  "config": {
+    "background": "transparent",
+    "font": "Arial",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 12,
+      "titleFontWeight": "normal",
+      "labelColor": "#56616d",
+      "titleColor": "#34424f",
+      "titlePadding": 14,
+      "gridColor": "#e6e9eb",
+      "gridOpacity": 1,
+      "domain": false,
+      "tickColor": "#ccd2d6",
+      "labelPadding": 7
+    },
+    "legend": {
+      "labelFontSize": 12,
+      "labelColor": "#34424f",
+      "symbolStrokeWidth": 3
+    }
+  }
+}
