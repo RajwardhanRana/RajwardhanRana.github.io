@@ -27,3 +27,10 @@ vegaEmbed('#renewables', 'charts/cc3/india_solar_wind.json', options)
   .catch(error => chartUnavailable('#renewables', error));
 vegaEmbed('#coal-share', 'charts/cc3/india_coal_share.json', options)
   .catch(error => chartUnavailable('#coal-share', error));
+
+document.querySelector('#treasury-replication').replaceChildren();
+document.querySelector('#treasury-improved').replaceChildren();
+vegaEmbed('#treasury-replication', 'charts/cc4/treasury_replication.json', options)
+  .catch(error => chartUnavailable('#treasury-replication', error));
+vegaEmbed('#treasury-improved', 'charts/cc4/uk_cpi_improved.json', options)
+  .catch(error => chartUnavailable('#treasury-improved', error));

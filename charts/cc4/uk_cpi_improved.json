@@ -1,0 +1,151 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "UK CPI annual inflation for the same four months, with bars anchored at zero and direct value labels.",
+  "width": 600,
+  "height": 340,
+  "background": "white",
+  "padding": 20,
+  "title": {
+    "text": "UK consumer price inflation",
+    "subtitle": "Annual change in CPI (%) | October 2022 to January 2023",
+    "anchor": "start",
+    "fontSize": 24,
+    "subtitleFontSize": 13,
+    "offset": 26,
+    "color": "#182d3b",
+    "subtitleColor": "#596673"
+  },
+  "data": {
+    "url": "data/cc4/uk_cpi.csv"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#087f8c",
+        "width": {
+          "band": 0.58
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": [
+            "October 2022",
+            "November 2022",
+            "December 2022",
+            "January 2023"
+          ],
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "labelExpr": "split(datum.label, ' ')",
+            "labelPadding": 10
+          },
+          "scale": {
+            "paddingInner": 0.36,
+            "paddingOuter": 0.18
+          }
+        },
+        "y": {
+          "field": "inflation",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              12
+            ],
+            "zero": true,
+            "nice": false
+          },
+          "axis": {
+            "title": null,
+            "values": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              10,
+              12
+            ],
+            "labelExpr": "datum.value + '%'",
+            "domain": false,
+            "tickSize": 0,
+            "labelPadding": 8,
+            "gridColor": "#e7ecef"
+          }
+        },
+        "y2": {
+          "datum": 0
+        },
+        "tooltip": [
+          {
+            "field": "date",
+            "type": "temporal",
+            "title": "Month",
+            "format": "%B %Y"
+          },
+          {
+            "field": "inflation",
+            "type": "quantitative",
+            "title": "Annual CPI inflation (%)",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -12,
+        "fontSize": 16,
+        "fontWeight": "bold",
+        "color": "#182d3b"
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": [
+            "October 2022",
+            "November 2022",
+            "December 2022",
+            "January 2023"
+          ],
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "labelExpr": "split(datum.label, ' ')",
+            "labelPadding": 10
+          },
+          "scale": {
+            "paddingInner": 0.36,
+            "paddingOuter": 0.18
+          }
+        },
+        "y": {
+          "field": "inflation",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "font": "Arial",
+    "axis": {
+      "labelColor": "#34424f",
+      "domainColor": "#bac6cd"
+    },
+    "axisX": {
+      "ticks": false
+    }
+  }
+}

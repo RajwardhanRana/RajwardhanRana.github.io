@@ -1,0 +1,139 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Replication of HM Treasury February 2023 inflation graphic. Truncated bar baseline of 8%, retained deliberately for comparison.",
+  "width": 444,
+  "height": 360,
+  "background": "#c81920",
+  "padding": {
+    "left": 110,
+    "right": 80,
+    "top": 70,
+    "bottom": 45
+  },
+  "title": {
+    "text": [
+      "AN UPDATE ON JANUARY",
+      "INFLATION STATISTICS"
+    ],
+    "font": "Arial",
+    "fontSize": 30,
+    "fontWeight": "bold",
+    "color": "white",
+    "anchor": "middle",
+    "offset": 48,
+    "lineHeight": 38
+  },
+  "data": {
+    "url": "data/cc4/uk_cpi.csv"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#ffffff"
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": [
+            "October 2022",
+            "November 2022",
+            "December 2022",
+            "January 2023"
+          ],
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "labelExpr": "split(datum.label, ' ')",
+            "labelPadding": 10
+          },
+          "scale": {
+            "paddingInner": 0.36,
+            "paddingOuter": 0.18
+          }
+        },
+        "y": {
+          "field": "inflation",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              8,
+              12
+            ],
+            "zero": false,
+            "nice": false
+          },
+          "axis": {
+            "title": null,
+            "values": [
+              8,
+              10,
+              12
+            ],
+            "labelExpr": "datum.value + '%'",
+            "grid": false
+          }
+        },
+        "y2": {
+          "datum": 8
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "color": "#a83c40",
+        "fontSize": 18
+      },
+      "encoding": {
+        "x": {
+          "field": "month",
+          "type": "ordinal",
+          "sort": [
+            "October 2022",
+            "November 2022",
+            "December 2022",
+            "January 2023"
+          ],
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "labelExpr": "split(datum.label, ' ')",
+            "labelPadding": 10
+          },
+          "scale": {
+            "paddingInner": 0.36,
+            "paddingOuter": 0.18
+          }
+        },
+        "y": {
+          "datum": 9.36
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "white",
+      "labelFont": "Arial",
+      "labelFontSize": 14,
+      "domainColor": "white",
+      "domainWidth": 1.2,
+      "tickColor": "white"
+    },
+    "axisY": {
+      "ticks": false,
+      "labelPadding": 8
+    },
+    "axisX": {
+      "tickSize": 8
+    }
+  }
+}

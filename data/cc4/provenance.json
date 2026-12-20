@@ -1,0 +1,42 @@
+{
+  "original": {
+    "organisation": "HM Treasury",
+    "published": "2023-02-15",
+    "post": "https://twitter.com/hmtreasury/status/1625826967688806400",
+    "image": "User-supplied original image, copied unchanged."
+  },
+  "data": {
+    "source": "Office for National Statistics, Consumer price inflation, UK: January 2023, Table 1, CPI 12-month rate",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/january2023",
+    "method": "Four values manually transcribed from original and verified against ONS Table 1. No estimates."
+  },
+  "replication": {
+    "retained": [
+      "title wording",
+      "white bars on red",
+      "8 to 12 percent scale",
+      "month order",
+      "labels inside bars"
+    ],
+    "differences": [
+      "Flat background replaces photographic texture.",
+      "Treasury crest omitted.",
+      "Typography and spacing approximated."
+    ]
+  },
+  "improvement": {
+    "baseline": 0,
+    "scale": [
+      0,
+      12
+    ],
+    "changes": [
+      "Neutral title naming CPI and annual units.",
+      "Zero bar baseline.",
+      "Direct value labels above bars.",
+      "Light gridlines and teal bars."
+    ],
+    "data": "Same four observations as original."
+  },
+  "regulator": "https://osr.statisticsauthority.gov.uk/correspondence/ed-humpherson-to-david-pares-treasury-inflation-infographic/"
+}
