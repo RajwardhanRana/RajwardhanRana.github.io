@@ -1,0 +1,26 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Live World Bank WDI API: electricity access in India, as percentages of the rural and urban populations respectively. Requests 2000-2025; missing observations are not plotted.",
+  "width": 700,
+  "height": 340,
+  "background": "white",
+  "data": {
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/EG.ELC.ACCS.RU.ZS;EG.ELC.ACCS.UR.ZS?source=2&format=json&date=2000:2025&per_page=1000",
+    "format": {"type": "json", "property": "1"}
+  },
+  "transform": [
+    {"calculate": "toNumber(datum.date)", "as": "year"},
+    {"filter": "datum.indicator.id === 'EG.ELC.ACCS.RU.ZS' || datum.indicator.id === 'EG.ELC.ACCS.UR.ZS'"},
+    {"calculate": "datum.indicator.id === 'EG.ELC.ACCS.RU.ZS' ? 'Rural' : 'Urban'", "as": "area"}
+  ],
+  "mark": {"type": "line", "strokeWidth": 3, "point": {"filled": true, "size": 28}, "invalid": "break-paths-filter-domains"},
+  "encoding": {
+    "x": {"field": "year", "type": "quantitative", "scale": {"domain": [2000, 2025], "nice": false}, "axis": {"title": null, "format": "d", "values": [2000, 2005, 2010, 2015, 2020, 2025], "grid": false}},
+    "y": {"field": "value", "type": "quantitative", "scale": {"domain": [0, 100], "nice": false}, "axis": {"title": "Population with electricity access (%)", "values": [0, 20, 40, 60, 80, 100], "gridColor": "#e7ecef"}},
+    "color": {"field": "area", "type": "nominal", "scale": {"domain": ["Rural", "Urban"], "range": ["#087f8c", "#bd6425"]}, "legend": {"title": null, "orient": "top", "symbolType": "stroke"}},
+    "strokeDash": {"field": "area", "type": "nominal", "scale": {"domain": ["Rural", "Urban"], "range": [[1, 0], [6, 3]]}, "legend": {"title": null, "orient": "top", "symbolType": "stroke"}},
+    "order": {"field": "year", "type": "quantitative"},
+    "tooltip": [{"field": "year", "type": "quantitative", "title": "Year", "format": "d"}, {"field": "area", "type": "nominal", "title": "Population"}, {"field": "value", "type": "quantitative", "title": "Electricity access (%)", "format": ".2f"}]
+  },
+  "config": {"font": "Arial", "view": {"stroke": null}, "axis": {"labelFontSize": 12, "titleFontSize": 13, "labelColor": "#34424f", "domainColor": "#bac6cd"}, "legend": {"labelFontSize": 13}}
+}

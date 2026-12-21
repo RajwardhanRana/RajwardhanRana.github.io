@@ -72,6 +72,19 @@
         <div class="chart-notes"><p>Source: <a href="https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/january2023">Office for National Statistics</a>.</p></div>
         <div class="chart-links"><a href="charts/cc4/uk_cpi_improved.json">Chart JSON</a><a href="data/cc4/uk_cpi.csv">Data</a><a href="data/cc4/provenance.json">Sources</a><a href="https://osr.statisticsauthority.gov.uk/correspondence/ed-humpherson-to-david-pares-treasury-inflation-infographic/">Regulator assessment</a></div>
       </section>
+      <header class="portfolio-intro" id="cc5"><h1>CC5. Accessing data</h1></header>
+      <section class="chart-card" aria-labelledby="electricity-api-title">
+        <div class="chart-heading"><h2 id="electricity-api-title">Electricity access in India</h2><p>Rural and urban populations (%) | 2000 to 2025 requested | Live World Bank API</p></div>
+        <figure id="electricity-api" class="chart-frame" aria-label="Electricity access among India's rural and urban populations from the live World Bank API"><p>Loading chart…</p></figure>
+        <div class="chart-notes">
+          <h3>API request</h3>
+          <p><strong>Base URL:</strong> <code>https://api.worldbank.org/v2/</code></p>
+          <p><strong>Parameters:</strong> <code>source=2</code> selects World Development Indicators and is required for this multiple-indicator request. <code>format=json</code> requests JSON; <code>date=2000:2025</code> selects the years; <code>per_page=1000</code> allows all 52 requested country-indicator-year records on one page.</p>
+          <p><strong>Returned data:</strong> A JSON array containing pagination metadata first and observations second. Each observation includes nested <code>country</code> and <code>indicator</code> objects, a year string in <code>date</code>, and a numeric or null <code>value</code>. The observations are in long form, with one country-indicator-year per record, but the response needs unpacking before plotting. The chart selects the second array, converts years to numbers, labels the two series and orders them by year.</p>
+          <p><strong>Full URL:</strong> <a class="api-endpoint" href="https://api.worldbank.org/v2/country/IND/indicator/EG.ELC.ACCS.RU.ZS;EG.ELC.ACCS.UR.ZS?source=2&amp;format=json&amp;date=2000:2025&amp;per_page=1000">https://api.worldbank.org/v2/country/IND/indicator/EG.ELC.ACCS.RU.ZS;EG.ELC.ACCS.UR.ZS?source=2&amp;format=json&amp;date=2000:2025&amp;per_page=1000</a></p>
+        </div>
+        <div class="chart-links"><a href="charts/cc5/india_electricity_api.json">Chart JSON</a></div>
+      </section>
     </main>
     <footer><span>Rajwardhan Rana | PP434</span><a href="data/cc1/provenance.json">Sources</a></footer>
   </div>

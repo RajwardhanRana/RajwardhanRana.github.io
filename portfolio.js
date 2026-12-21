@@ -34,3 +34,7 @@ vegaEmbed('#treasury-replication', 'charts/cc4/treasury_replication.json', optio
   .catch(error => chartUnavailable('#treasury-replication', error));
 vegaEmbed('#treasury-improved', 'charts/cc4/uk_cpi_improved.json', options)
   .catch(error => chartUnavailable('#treasury-improved', error));
+
+document.querySelector('#electricity-api').replaceChildren();
+vegaEmbed('#electricity-api', 'charts/cc5/india_electricity_api.json', options)
+  .catch(error => chartUnavailable('#electricity-api', error));

@@ -54,3 +54,4 @@ footer { display: flex; justify-content: space-between; gap: 16px; border-top: 1
 
 .source-chart { display: block; width: 100%; max-width: 768px; height: auto; margin: auto; }
 #cc4-commentary:empty { display: none; }
+.api-endpoint { overflow-wrap: anywhere; }
