@@ -8,7 +8,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
-  <script defer src="portfolio.js?v=cc7-maps-1"></script>
+  <script defer src="portfolio.js?v=cc8-cappuccino-1"></script>
 </head>
 <body>
   <a class="skip-link" href="#cc1">Skip to charts</a>
@@ -22,7 +22,7 @@
       <section class="chart-card" aria-labelledby="inflation-title">
         <div class="chart-heading"><h2 id="inflation-title">Inflation across South Asia</h2><p>2016 to 2025 | Annual CPI inflation (%)</p></div>
         <figure id="inflation" class="chart-frame" aria-label="Inflation in India, Pakistan, Bangladesh, Nepal and Sri Lanka"><p>Loading chart…</p></figure>
-        <div class="chart-notes"><p>Source: <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG">World Bank WDI</a>; Nepal 2017 to 2025: <a href="https://fred.stlouisfed.org/data/FPCPITOTLZGNPL">WDI via FRED</a> (October 2026 vintage).</p></div>
+        <div class="chart-notes"><p>Source: <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG">World Bank WDI</a>. Nepal 2017 to 2025: <a href="https://fred.stlouisfed.org/data/FPCPITOTLZGNPL">WDI via FRED</a> (October 2026 vintage).</p></div>
         <div class="chart-links"><a href="charts/cc1/south_asia_inflation.json">Chart JSON</a><a href="data/cc1/south_asia_inflation_long.csv">Data</a><a href="https://github.com/RDeconomist/RDeconomist.github.io/blob/main/charts/library/chartLine2.json">Chart Library reference</a></div>
       </section>
       <section class="chart-card" aria-labelledby="gdp-title">
@@ -79,7 +79,7 @@
         <div class="chart-notes">
           <h3>API request</h3>
           <p><strong>Base URL:</strong> <code>https://api.worldbank.org/v2/</code></p>
-          <p><strong>Parameters:</strong> <code>source=2</code> selects World Development Indicators and is required for this multiple-indicator request. <code>format=json</code> requests JSON; <code>date=2000:2025</code> selects the years; <code>per_page=1000</code> allows all 52 requested country-indicator-year records on one page.</p>
+          <p><strong>Parameters:</strong> <code>source=2</code> selects World Development Indicators and is required for this multiple-indicator request. <code>format=json</code> requests JSON. <code>date=2000:2025</code> selects the years. <code>per_page=1000</code> allows all 52 requested country-indicator-year records on one page.</p>
           <p><strong>Returned data:</strong> A JSON array containing pagination metadata first and observations second. Each observation includes nested <code>country</code> and <code>indicator</code> objects, a year string in <code>date</code>, and a numeric or null <code>value</code>. The observations are in long form, with one country-indicator-year per record, but the response needs unpacking before plotting. The chart selects the second array, converts years to numbers, labels the two series and orders them by year.</p>
           <p><strong>Full URL:</strong> <a class="api-endpoint" href="https://api.worldbank.org/v2/country/IND/indicator/EG.ELC.ACCS.RU.ZS;EG.ELC.ACCS.UR.ZS?source=2&amp;format=json&amp;date=2000:2025&amp;per_page=1000">https://api.worldbank.org/v2/country/IND/indicator/EG.ELC.ACCS.RU.ZS;EG.ELC.ACCS.UR.ZS?source=2&amp;format=json&amp;date=2000:2025&amp;per_page=1000</a></p>
         </div>
@@ -100,7 +100,7 @@
             <li><strong>Chose what to chart.</strong> I compared the 35 states and union territories with values for both years. I excluded the national aggregate and retained the source's historical boundaries.</li>
           </ul>
         </div>
-        <div class="chart-notes"><p>Source: <a href="https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_households_having_electricity">Wikipedia, Census columns</a>. Household lighting percentages as transcribed on the source page. National aggregate excluded; only paired observations plotted.</p></div>
+        <div class="chart-notes"><p>Source: <a href="https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_households_having_electricity">Wikipedia, Census columns</a>. Household lighting percentages as transcribed on the source page. National aggregate excluded. Only paired observations plotted.</p></div>
         <div class="chart-links"><a href="https://colab.research.google.com/drive/1_DSVgXGT6ZiAmenzMbFXONBXBfL0brOG?usp=sharing">Google Colab notebook</a><a href="charts/cc5/household_electricity_scraped.json">Chart JSON</a><a href="data/cc5/scraper/household_electricity_tidy.csv">Tidy data</a><a href="data/cc5/scraper/household_electricity_chart.csv">Chart data</a><a href="notebooks/cc5_household_electricity_scraper.ipynb">Notebook download</a><a href="data/cc5/scraper/provenance.json">Sources</a></div>
       </section>
       <header class="portfolio-intro" id="cc6"><h1>CC6. Loops</h1><p><a href="DevolutionDashboard.html">UK Devolution Dashboard</a></p><p>Six regional employment time series | Python download loop and JavaScript embed loop</p><p><a href="https://colab.research.google.com/drive/13vuXNldvqPSpNlmT6skhSeiNnl4KrHR9?usp=sharing">Google Colab notebook</a></p></header>
@@ -109,7 +109,7 @@
         <section class="chart-card" aria-labelledby="wales-stations-title">
           <div class="chart-heading"><p class="eyebrow">Coordinates map</p><h2 id="wales-stations-title">Railway stations in Wales</h2><p>223 mainline stations | 31 March 2026<br>One dot = one station</p></div>
           <figure id="wales-stations" class="chart-frame" aria-label="Coordinates map of 223 mainline railway stations in Wales"><p>Loading map…</p></figure>
-          <div class="chart-notes"><p>Source: <a href="https://dataportal.orr.gov.uk/statistics/infrastructure-and-environment/rail-infrastructure-and-assets/table-6329-station-attributes-for-all-mainline-stations/">Office of Rail and Road, Table 6329</a>. British National Grid coordinates converted to longitude and latitude. Station locations; service frequency and accessibility are not measured.</p></div>
+          <div class="chart-notes"><p>Source: <a href="https://dataportal.orr.gov.uk/statistics/infrastructure-and-environment/rail-infrastructure-and-assets/table-6329-station-attributes-for-all-mainline-stations/">Office of Rail and Road, Table 6329</a>. British National Grid coordinates converted to longitude and latitude. Station locations only. Service frequency and accessibility are not measured.</p></div>
           <div class="chart-links"><a href="charts/cc7/wales_railway_coordinates.json">Chart JSON</a><a href="data/cc7/wales_railway_stations.csv">Station data</a></div>
         </section>
         <section class="chart-card" aria-labelledby="wales-density-title">
@@ -120,6 +120,20 @@
         </section>
       </div>
       <div class="method-note"><p>Boundaries: <a href="https://www.data.gov.uk/dataset/50fb9e41-01d4-4e12-b5a2-c9add02470a8/local-authority-districts-december-2021-boundaries-uk-buc">ONS, December 2021, ultra generalised (500m)</a>. Mercator projection. Contains OS and ONS data, Crown copyright and database right, under the Open Government Licence v3.0.</p><div class="chart-links"><a href="data/cc7/wales_local_authorities.geojson">Boundary GeoJSON</a><a href="data/cc7/provenance.json">Sources and methods</a></div></div>
+      <header class="portfolio-intro" id="cc8"><h1>CC8. Big Data</h1><p>Plain cappuccino prices | LSE Growth Lab menu-photo data</p></header>
+      <section class="chart-card" aria-labelledby="cappuccino-range-title">
+        <div class="chart-heading"><h2 id="cappuccino-range-title">Plain cappuccino prices over time</h2><p>Sampled UK cafés | 2017 to 2025 | £ per cappuccino<br>Line: median café price | Shading: middle 80% of café prices</p></div>
+        <figure id="cappuccino-range" class="chart-frame" aria-label="Annual median and 10th to 90th percentile range of café-year median plain-cappuccino prices from 2017 to 2025"><p>Loading chart…</p></figure>
+        <div class="chart-notes"><p>Source: <a href="https://raw.githubusercontent.com/jhellingsdata/LSE-PP434/main/weeks/week08/data/menu_iconic_items.parquet">LSE Growth Lab, AutoCPI menu-photo teaching extract</a>. One median per café per year. Sample composition changes. The shaded range is not a confidence interval.</p></div>
+        <div class="chart-links"><a href="charts/cc8/cappuccino_annual_range.json">Chart JSON</a><a href="data/cc8/cappuccino_annual_range.csv">Summary data</a></div>
+      </section>
+      <section class="chart-card" aria-labelledby="cappuccino-matched-title">
+        <div class="chart-heading"><h2 id="cappuccino-matched-title">Price changes at the same cafés</h2><p>146 cafés observed in both 2019 and 2025 | Ten-percentage-point bins<br>Change in each café's median plain-cappuccino price | Dashed orange line: median change</p></div>
+        <figure id="cappuccino-matched" class="chart-frame" aria-label="Histogram of percentage changes in median plain-cappuccino prices at 146 matched cafés between 2019 and 2025"><p>Loading chart…</p></figure>
+        <div class="chart-notes"><p>Plain cappuccino names only, with prices from £1 to £10 retained. Café venue type. Cup sizes are not held fixed. The source covers 25 UK city regions and is not nationally representative. Incomplete 2026 data excluded.</p></div>
+        <div class="chart-links"><a href="charts/cc8/cappuccino_matched_changes.json">Chart JSON</a><a href="data/cc8/cappuccino_matched_changes.csv">Summary data</a><a href="data/cc8/provenance.json">Sources and methods</a><a href="data/cc8/CODEBOOK.md">Data definitions</a></div>
+      </section>
+      <p id="cc8-commentary"></p>
     </main>
     <footer><span>Rajwardhan Rana | PP434</span><a href="data/cc1/provenance.json">Sources</a></footer>
   </div>

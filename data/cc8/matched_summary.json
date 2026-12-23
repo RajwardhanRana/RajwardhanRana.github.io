@@ -1,0 +1,13 @@
+{
+  "paired_cafes": 146,
+  "median_change_pct": 35.71428571428572,
+  "p25_change_pct": 25.966183574879217,
+  "p75_change_pct": 46.26068376068376,
+  "minimum_change_pct": -22.222222222222232,
+  "maximum_change_pct": 130.76923076923075,
+  "median_price_2019": 2.6,
+  "median_price_2025": 3.5,
+  "increased": 144,
+  "unchanged": 1,
+  "decreased": 1
+}

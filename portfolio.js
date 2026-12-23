@@ -49,3 +49,10 @@ vegaEmbed('#wales-stations', 'charts/cc7/wales_railway_coordinates.json', option
   .catch(error => chartUnavailable('#wales-stations', error));
 vegaEmbed('#wales-density', 'charts/cc7/wales_population_choropleth.json', options)
   .catch(error => chartUnavailable('#wales-density', error));
+
+document.querySelector('#cappuccino-range').replaceChildren();
+document.querySelector('#cappuccino-matched').replaceChildren();
+vegaEmbed('#cappuccino-range', 'charts/cc8/cappuccino_annual_range.json', options)
+  .catch(error => chartUnavailable('#cappuccino-range', error));
+vegaEmbed('#cappuccino-matched', 'charts/cc8/cappuccino_matched_changes.json', options)
+  .catch(error => chartUnavailable('#cappuccino-matched', error));

@@ -1,0 +1,189 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": "container",
+  "height": 300,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding",
+    "resize": true
+  },
+  "config": {
+    "font": "Arial",
+    "view": {
+      "stroke": null
+    },
+    "background": "#ffffff",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "titleFontWeight": "normal",
+      "labelColor": "#596673",
+      "titleColor": "#34424f",
+      "gridColor": "#e9edef",
+      "domainColor": "#c3cdd2",
+      "tickColor": "#c3cdd2"
+    }
+  },
+  "description": "Café-year median plain-cappuccino prices, 2017–2025. Annual median and 10th–90th percentile range across sampled cafés. Each café has equal weight within a year.",
+  "data": {
+    "url": "data/cc8/cappuccino_annual_range.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "area",
+        "color": "#d2e9e8",
+        "opacity": 0.9
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              2017,
+              2025
+            ],
+            "zero": false,
+            "nice": false
+          },
+          "axis": {
+            "format": "d",
+            "tickMinStep": 1,
+            "values": [
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025
+            ],
+            "grid": false
+          }
+        },
+        "y": {
+          "type": "quantitative",
+          "title": "Price per café (£)",
+          "scale": {
+            "domain": [
+              0,
+              5
+            ],
+            "nice": false
+          },
+          "axis": {
+            "format": ".0f",
+            "labelExpr": "'£' + datum.label"
+          },
+          "field": "p10"
+        },
+        "y2": {
+          "field": "p90"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#087f8c",
+        "strokeWidth": 2.5,
+        "point": {
+          "filled": true,
+          "size": 45
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              2017,
+              2025
+            ],
+            "zero": false,
+            "nice": false
+          },
+          "axis": {
+            "format": "d",
+            "tickMinStep": 1,
+            "values": [
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025
+            ],
+            "grid": false
+          }
+        },
+        "y": {
+          "type": "quantitative",
+          "title": "Price per café (£)",
+          "scale": {
+            "domain": [
+              0,
+              5
+            ],
+            "nice": false
+          },
+          "axis": {
+            "format": ".0f",
+            "labelExpr": "'£' + datum.label"
+          },
+          "field": "median"
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "type": "quantitative",
+            "title": "Year",
+            "format": "d"
+          },
+          {
+            "field": "median",
+            "type": "quantitative",
+            "title": "Median (£)",
+            "format": ".2f"
+          },
+          {
+            "field": "p10",
+            "type": "quantitative",
+            "title": "10th percentile (£)",
+            "format": ".2f"
+          },
+          {
+            "field": "p90",
+            "type": "quantitative",
+            "title": "90th percentile (£)",
+            "format": ".2f"
+          },
+          {
+            "field": "cafes",
+            "type": "quantitative",
+            "title": "Cafés",
+            "format": ",d"
+          },
+          {
+            "field": "menu_observations",
+            "type": "quantitative",
+            "title": "Menu observations",
+            "format": ",d"
+          }
+        ]
+      }
+    }
+  ]
+}

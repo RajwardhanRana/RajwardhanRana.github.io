@@ -1,0 +1,71 @@
+{
+  "source": "LSE Growth Lab, AutoCPI menu-photo dataset, Week 8 teaching extract",
+  "source_url": "https://raw.githubusercontent.com/jhellingsdata/LSE-PP434/main/weeks/week08/data/menu_iconic_items.parquet",
+  "source_sha256": "1f11b2339a4e6fa89917ab8d8a930d9a208d0e636bf63fe210813fe949045822",
+  "class_reference": "Class8.pdf, page 23: two charts using menu prices, at least one range or distribution, explanation at most 50 words",
+  "notebook_reference": "https://colab.research.google.com/github/jhellingsdata/LSE-PP434/blob/main/weeks/week08/notebooks/DS8_3_Ranges_Over_Time.ipynb",
+  "source_rows": 273700,
+  "columns_read": [
+    "venue_id",
+    "vtype",
+    "canon",
+    "item",
+    "price",
+    "date"
+  ],
+  "source_dates": [
+    "2011-08-24",
+    "2026-08-18"
+  ],
+  "selected_years": [
+    2017,
+    2025
+  ],
+  "partial_2026_excluded": true,
+  "filters": {
+    "canon": "cappuccino",
+    "vtype": "Cafe & coffee",
+    "normalised_item": [
+      "cappuccino",
+      "cafe cappuccino",
+      "caffe cappuccino"
+    ],
+    "price_gbp_inclusive": [
+      1,
+      10
+    ],
+    "venue_id": "non-missing and non-blank"
+  },
+  "candidate_rows": 15487,
+  "outside_price_band_or_missing_price": 44,
+  "missing_venue_ids": 0,
+  "clean_menu_observations": 15443,
+  "cafe_year_observations": 10919,
+  "annual_rows": 9,
+  "histogram_rows": 17,
+  "aggregation": "First median price by venue_id and year. Then annual median and percentiles across those café medians. Each café has equal weight within a year.",
+  "paired_comparison": "Inner match of café-year medians in 2019 and 2025 on venue_id. Change is 100 × (2025 price / 2019 price - 1). Retain every matched café, including negative changes and the upper tail.",
+  "histogram": "Ten-percentage-point bins, inclusive at the lower edge and exclusive at the upper edge. Counts sum to the number of paired cafés.",
+  "summary": {
+    "paired_cafes": 146,
+    "median_change_pct": 35.71428571428572,
+    "p25_change_pct": 25.966183574879217,
+    "p75_change_pct": 46.26068376068376,
+    "minimum_change_pct": -22.222222222222232,
+    "maximum_change_pct": 130.76923076923075,
+    "median_price_2019": 2.6,
+    "median_price_2025": 3.5,
+    "increased": 144,
+    "unchanged": 1,
+    "decreased": 1
+  },
+  "limitations": [
+    "The source samples 25 UK city regions, not the whole UK or a nationally representative basket.",
+    "Menu photos are irregular, and AI extraction can contain errors. Exact plain-name filtering and a £1–£10 price band improve comparability but are imperfect.",
+    "Cup sizes and menu variants are not held fixed. Pairing cafés does not create an exact product match.",
+    "The annual sample changes. The matched endpoint sample can differ from cafés without observations in both years.",
+    "The shaded range is the 10th–90th percentile of café-year medians, not a confidence interval or the range of all individual prices.",
+    "Prices are nominal pounds. Changes are descriptive and do not identify a causal effect."
+  ],
+  "website_payload": "Only nine annual rows, histogram bin counts and one summary object. Raw menu observations are not loaded by the charts."
+}

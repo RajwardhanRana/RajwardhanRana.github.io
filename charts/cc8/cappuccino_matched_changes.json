@@ -1,0 +1,177 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": "container",
+  "height": 300,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding",
+    "resize": true
+  },
+  "config": {
+    "font": "Arial",
+    "view": {
+      "stroke": null
+    },
+    "background": "#ffffff",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "titleFontWeight": "normal",
+      "labelColor": "#596673",
+      "titleColor": "#34424f",
+      "gridColor": "#e9edef",
+      "domainColor": "#c3cdd2",
+      "tickColor": "#c3cdd2"
+    }
+  },
+  "description": "Distribution of percentage changes in plain-cappuccino prices at the same 146 cafés, 2019 to 2025. Ten-percentage-point bins. Each café contributes one comparison.",
+  "layer": [
+    {
+      "data": {
+        "url": "data/cc8/cappuccino_matched_changes.csv",
+        "format": {
+          "type": "csv"
+        }
+      },
+      "mark": {
+        "type": "bar",
+        "color": "#087f8c",
+        "stroke": "#ffffff",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "change_from",
+          "type": "quantitative",
+          "bin": "binned",
+          "title": [
+            "Change in each café's median cappuccino price",
+            "2019 to 2025 (%)"
+          ],
+          "scale": {
+            "domain": [
+              -30,
+              140
+            ],
+            "nice": false
+          },
+          "axis": {
+            "labelExpr": "datum.value + '%'",
+            "grid": false
+          }
+        },
+        "x2": {
+          "field": "change_to"
+        },
+        "y": {
+          "field": "cafes",
+          "type": "quantitative",
+          "title": "Cafés",
+          "axis": {
+            "tickMinStep": 1
+          }
+        },
+        "tooltip": [
+          {
+            "field": "change_from",
+            "type": "quantitative",
+            "title": "Change from (%)"
+          },
+          {
+            "field": "change_to",
+            "type": "quantitative",
+            "title": "To, excluded (%)"
+          },
+          {
+            "field": "cafes",
+            "type": "quantitative",
+            "title": "Cafés",
+            "format": ",d"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "zero": 0
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "color": "#7f898e",
+        "strokeDash": [
+          3,
+          3
+        ]
+      },
+      "encoding": {
+        "x": {
+          "field": "zero",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "url": "data/cc8/matched_summary.json"
+      },
+      "mark": {
+        "type": "rule",
+        "color": "#b4552c",
+        "strokeWidth": 2,
+        "strokeDash": [
+          6,
+          3
+        ]
+      },
+      "encoding": {
+        "x": {
+          "field": "median_change_pct",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "median_change_pct",
+            "type": "quantitative",
+            "title": "Median change (%)",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "median": 35.71428571428572,
+            "label": "Median: +35.7%"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "top",
+        "dx": 6,
+        "dy": 8,
+        "color": "#9c4825",
+        "fontSize": 12
+      },
+      "encoding": {
+        "x": {
+          "field": "median",
+          "type": "quantitative"
+        },
+        "y": {
+          "value": 0
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    }
+  ]
+}
