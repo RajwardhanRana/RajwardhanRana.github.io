@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portfolio | Rajwardhan Rana</title>
-  <link rel="stylesheet" href="style.css?v=cc7-maps-1">
+  <link rel="stylesheet" href="style.css?v=cc9-india-1">
   <script defer src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
-  <script defer src="portfolio.js?v=cc8-cappuccino-1"></script>
+  <script defer src="portfolio.js?v=cc9-india-1"></script>
 </head>
 <body>
   <a class="skip-link" href="#cc1">Skip to charts</a>
@@ -134,6 +134,19 @@
         <div class="chart-links"><a href="charts/cc8/cappuccino_matched_changes.json">Chart JSON</a><a href="data/cc8/cappuccino_matched_changes.csv">Summary data</a><a href="data/cc8/provenance.json">Sources and methods</a><a href="data/cc8/CODEBOOK.md">Data definitions</a></div>
       </section>
       <p id="cc8-commentary"></p>
+      <header class="portfolio-intro" id="cc9"><h1>CC9. Interactive charts</h1><p>India's electricity generation | 2000 to 2025</p></header>
+      <section class="chart-card" aria-labelledby="india-generation-title">
+        <div class="chart-heading"><h2 id="india-generation-title">India's electricity generation by source</h2><p>Use the dropdown below to show one energy source or all eight.<br>Annual generation in TWh | The vertical scale adjusts to the selected data.</p></div>
+        <figure id="india-generation-dropdown" class="chart-frame" aria-label="India electricity generation with an energy-source dropdown"><p>Loading chart…</p></figure>
+        <div class="chart-notes"><p>Source: <a href="https://github.com/owid/energy-data">Our World in Data Energy</a>, Ember and Energy Institute. Saved source snapshot from 20 December 2026. Other renewables includes bioenergy.</p></div>
+        <div class="chart-links"><a href="charts/cc9/india_generation_dropdown.json">Chart JSON</a><a href="data/cc9/india_electricity_long.csv">Data</a></div>
+      </section>
+      <section class="chart-card" aria-labelledby="india-mix-title">
+        <div class="chart-heading"><h2 id="india-mix-title">How has India's electricity mix changed?</h2><p>Use the year slider below. Bars reorder by each source's share of total electricity generation.</p></div>
+        <figure id="india-mix-slider" class="chart-frame" aria-label="India electricity generation shares with a year slider from 2000 to 2025"><p>Loading chart…</p></figure>
+        <div class="chart-notes"><p>Shares calculated from source generation divided by total generation. Fixed 0% to 100% scale. Eight mutually exclusive sources. Values may not sum to exactly 100% because of rounding.</p></div>
+        <div class="chart-links"><a href="charts/cc9/india_mix_slider.json">Chart JSON</a><a href="data/cc9/india_electricity_long.csv">Data</a><a href="data/cc9/provenance.json">Sources and definitions</a><a href="scripts/build_cc9_india.py">Chart code</a></div>
+      </section>
     </main>
     <footer><span>Rajwardhan Rana | PP434</span><a href="data/cc1/provenance.json">Sources</a></footer>
   </div>

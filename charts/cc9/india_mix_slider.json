@@ -1,0 +1,152 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": "container",
+  "height": 330,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding",
+    "resize": true
+  },
+  "config": {
+    "font": "Arial",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "titleFontWeight": "normal",
+      "gridColor": "#e9edef"
+    },
+    "legend": {
+      "orient": "bottom",
+      "columns": 2,
+      "labelLimit": 200
+    }
+  },
+  "params": [
+    {
+      "name": "selectedYear",
+      "value": 2025,
+      "bind": {
+        "input": "range",
+        "name": "Year: ",
+        "min": 2000,
+        "max": 2025,
+        "step": 1
+      }
+    }
+  ],
+  "title": {
+    "text": {
+      "expr": "'India electricity mix in ' + selectedYear"
+    },
+    "anchor": "start",
+    "fontSize": 15,
+    "offset": 15
+  },
+  "transform": [
+    {
+      "filter": "datum.year === selectedYear"
+    }
+  ],
+  "encoding": {
+    "y": {
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "order": "descending",
+        "field": "share_pct"
+      },
+      "axis": {
+        "labelLimit": 150,
+        "ticks": false,
+        "domain": false
+      },
+      "field": "source"
+    },
+    "x": {
+      "field": "share_pct",
+      "type": "quantitative",
+      "title": "Share of electricity generation (%)",
+      "scale": {
+        "domain": [
+          0,
+          100
+        ]
+      },
+      "axis": {
+        "values": [
+          0,
+          20,
+          40,
+          60,
+          80,
+          100
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "source",
+        "type": "nominal",
+        "title": "Source"
+      },
+      {
+        "field": "year",
+        "type": "quantitative",
+        "format": "d",
+        "title": "Year"
+      },
+      {
+        "field": "generation_twh",
+        "type": "quantitative",
+        "format": ".2f",
+        "title": "Generation (TWh)"
+      },
+      {
+        "field": "share_pct",
+        "type": "quantitative",
+        "format": ".2f",
+        "title": "Share (%)"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#087e8b",
+        "height": 24
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 6,
+        "fontSize": 12,
+        "color": "#263645"
+      },
+      "encoding": {
+        "text": {
+          "type": "quantitative",
+          "format": ".1f",
+          "field": "share_pct"
+        }
+      }
+    }
+  ],
+  "data": {
+    "url": "data/cc9/india_electricity_long.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "year": "number",
+        "generation_twh": "number",
+        "share_pct": "number"
+      }
+    }
+  },
+  "description": "India electricity generation shares. Move the year slider to change values and ranking across eight sources."
+}

@@ -1,0 +1,19 @@
+{
+  "dataset": "Our World in Data Energy, saved India snapshot",
+  "source": "https://github.com/owid/energy-data",
+  "snapshot": "../cc3/india_source.csv",
+  "snapshot_provenance": "../cc3/provenance.json",
+  "codebook": "../cc3/owid_codebook.csv",
+  "years": [
+    2000,
+    2025
+  ],
+  "rows": 208,
+  "definitions": {
+    "year": "Calendar year",
+    "source": "Eight mutually exclusive generation sources. Other renewables includes bioenergy.",
+    "generation_twh": "Electricity generated, terawatt-hours",
+    "share_pct": "100 times source generation divided by total electricity generation"
+  },
+  "checks": "All 26 years complete. Eight component values sum to total generation within 0.1 TWh rounding tolerance in each year. No interpolation."
+}

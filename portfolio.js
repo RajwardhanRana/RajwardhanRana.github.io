@@ -56,3 +56,11 @@ vegaEmbed('#cappuccino-range', 'charts/cc8/cappuccino_annual_range.json', option
   .catch(error => chartUnavailable('#cappuccino-range', error));
 vegaEmbed('#cappuccino-matched', 'charts/cc8/cappuccino_matched_changes.json', options)
   .catch(error => chartUnavailable('#cappuccino-matched', error));
+
+// CC9: each input filters the chart's data, beyond tooltip or colour changes.
+document.querySelector('#india-generation-dropdown').replaceChildren();
+document.querySelector('#india-mix-slider').replaceChildren();
+vegaEmbed('#india-generation-dropdown', 'charts/cc9/india_generation_dropdown.json', options)
+  .catch(error => chartUnavailable('#india-generation-dropdown', error));
+vegaEmbed('#india-mix-slider', 'charts/cc9/india_mix_slider.json', options)
+  .catch(error => chartUnavailable('#india-mix-slider', error));
