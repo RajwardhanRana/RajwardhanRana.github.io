@@ -92,12 +92,12 @@
         <div id="cc5-scraper-commentary">
           <h3>How I scraped and cleaned the data</h3>
           <ul>
-            <li><strong>Data:</strong> Wikipedia.</li>
-            <li><strong>Responsible scraping:</strong> User-Agent.</li>
-            <li><strong>Encoding:</strong> no repair needed.</li>
-            <li><strong>Cleaned:</strong> percentages.</li>
-            <li><strong>Tidy:</strong> long form.</li>
-            <li><strong>Charted:</strong> Census pairs.</li>
+            <li><strong>Found the data.</strong> I used Wikipedia's table of household electricity across Indian states and union territories, selecting the 2001 and 2011 Census columns.</li>
+            <li><strong>Scraped responsibly.</strong> I downloaded the page using <code>requests</code> with an identifying User-Agent, then extracted the relevant HTML table using <code>pandas.read_html</code>.</li>
+            <li><strong>Checked the text encoding.</strong> The downloaded HTML decoded correctly and the state names were readable, so no encoding repair was needed.</li>
+            <li><strong>Cleaned years and percentages.</strong> I removed citation markers, converted percentage values to numbers and stored Census years as integers. Missing entries remained blank.</li>
+            <li><strong>Made it tidy.</strong> I used <code>melt</code> to create one row per state or union territory and Census year, with a separate column for the household percentage.</li>
+            <li><strong>Chose what to chart.</strong> I compared the 35 states and union territories with values for both years. I excluded the national aggregate and retained the source's historical boundaries.</li>
           </ul>
         </div>
         <div class="chart-notes"><p>Source: <a href="https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_households_having_electricity">Wikipedia, Census columns</a>. Household lighting percentages as transcribed on the source page. National aggregate excluded; only paired observations plotted.</p></div>
