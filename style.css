@@ -55,3 +55,8 @@ footer { display: flex; justify-content: space-between; gap: 16px; border-top: 1
 .source-chart { display: block; width: 100%; max-width: 768px; height: auto; margin: auto; }
 #cc4-commentary:empty { display: none; }
 .api-endpoint { overflow-wrap: anywhere; }
+.map-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.map-grid .chart-card { min-width: 0; padding: 24px 18px; }
+.map-grid h2 { font-size: 24px; }
+.map-grid .chart-frame { min-height: 450px; }
+@media (max-width: 800px) { .map-grid { grid-template-columns: minmax(0, 1fr); } }

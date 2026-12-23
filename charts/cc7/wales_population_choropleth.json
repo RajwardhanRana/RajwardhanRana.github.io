@@ -1,0 +1,114 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": "container",
+  "height": 450,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding",
+    "resize": true
+  },
+  "projection": {
+    "type": "mercator"
+  },
+  "config": {
+    "font": "Arial",
+    "background": "#ffffff",
+    "view": {
+      "stroke": null
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "labelColor": "#34424f",
+      "titleColor": "#34424f"
+    }
+  },
+  "description": "Choropleth of usual residents per square kilometre across all 22 Welsh local authorities, Census 2021 TS006 version 2. Joined on official LAD codes; six explicit density classes.",
+  "data": {
+    "url": "data/cc7/wales_local_authorities.geojson",
+    "format": {
+      "type": "json",
+      "property": "features"
+    }
+  },
+  "transform": [
+    {
+      "lookup": "properties.LAD21CD",
+      "from": {
+        "data": {
+          "url": "data/cc7/wales_population_density.json"
+        },
+        "key": "area_code",
+        "fields": [
+          "population_density",
+          "year"
+        ]
+      }
+    },
+    {
+      "calculate": "datum.population_density < 50 ? 'Under 50' : datum.population_density < 100 ? '50 to under 100' : datum.population_density < 250 ? '100 to under 250' : datum.population_density < 500 ? '250 to under 500' : datum.population_density < 1000 ? '500 to under 1,000' : '1,000 or more'",
+      "as": "density_band"
+    }
+  ],
+  "mark": {
+    "type": "geoshape",
+    "stroke": "#ffffff",
+    "strokeWidth": 1
+  },
+  "encoding": {
+    "color": {
+      "condition": {
+        "test": "!isValid(datum.population_density)",
+        "value": "#d6d6d6"
+      },
+      "field": "density_band",
+      "type": "ordinal",
+      "scale": {
+        "domain": [
+          "Under 50",
+          "50 to under 100",
+          "100 to under 250",
+          "250 to under 500",
+          "500 to under 1,000",
+          "1,000 or more"
+        ],
+        "range": [
+          "#eff3ff",
+          "#c6dbef",
+          "#9ecae1",
+          "#6baed6",
+          "#3182bd",
+          "#08519c"
+        ]
+      },
+      "legend": {
+        "title": "Usual residents per km²",
+        "orient": "bottom",
+        "direction": "horizontal",
+        "columns": 2,
+        "labelLimit": 160,
+        "symbolType": "square"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "properties.LAD21NM",
+        "type": "nominal",
+        "title": "Local authority"
+      },
+      {
+        "field": "population_density",
+        "type": "quantitative",
+        "title": "Residents per km²",
+        "format": ",.1f"
+      },
+      {
+        "field": "year",
+        "type": "quantitative",
+        "title": "Census year",
+        "format": "d"
+      }
+    ]
+  }
+}

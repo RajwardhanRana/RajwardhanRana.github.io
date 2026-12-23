@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portfolio | Rajwardhan Rana</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=cc7-maps-1">
   <script defer src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
-  <script defer src="portfolio.js?v=cc5-scraper-1"></script>
+  <script defer src="portfolio.js?v=cc7-maps-1"></script>
 </head>
 <body>
   <a class="skip-link" href="#cc1">Skip to charts</a>
@@ -104,6 +104,22 @@
         <div class="chart-links"><a href="https://colab.research.google.com/drive/1_DSVgXGT6ZiAmenzMbFXONBXBfL0brOG?usp=sharing">Google Colab notebook</a><a href="charts/cc5/household_electricity_scraped.json">Chart JSON</a><a href="data/cc5/scraper/household_electricity_tidy.csv">Tidy data</a><a href="data/cc5/scraper/household_electricity_chart.csv">Chart data</a><a href="notebooks/cc5_household_electricity_scraper.ipynb">Notebook download</a><a href="data/cc5/scraper/provenance.json">Sources</a></div>
       </section>
       <header class="portfolio-intro" id="cc6"><h1>CC6. Loops</h1><p><a href="DevolutionDashboard.html">UK Devolution Dashboard</a></p><p>Six regional employment time series | Python download loop and JavaScript embed loop</p><p><a href="https://colab.research.google.com/drive/13vuXNldvqPSpNlmT6skhSeiNnl4KrHR9?usp=sharing">Google Colab notebook</a></p></header>
+      <header class="portfolio-intro" id="cc7"><h1>CC7. Maps</h1><p>Wales | Railway stations and population density</p></header>
+      <div class="map-grid">
+        <section class="chart-card" aria-labelledby="wales-stations-title">
+          <div class="chart-heading"><p class="eyebrow">Coordinates map</p><h2 id="wales-stations-title">Railway stations in Wales</h2><p>223 mainline stations | 31 March 2026<br>One dot = one station</p></div>
+          <figure id="wales-stations" class="chart-frame" aria-label="Coordinates map of 223 mainline railway stations in Wales"><p>Loading map…</p></figure>
+          <div class="chart-notes"><p>Source: <a href="https://dataportal.orr.gov.uk/statistics/infrastructure-and-environment/rail-infrastructure-and-assets/table-6329-station-attributes-for-all-mainline-stations/">Office of Rail and Road, Table 6329</a>. British National Grid coordinates converted to longitude and latitude. Station locations; service frequency and accessibility are not measured.</p></div>
+          <div class="chart-links"><a href="charts/cc7/wales_railway_coordinates.json">Chart JSON</a><a href="data/cc7/wales_railway_stations.csv">Station data</a></div>
+        </section>
+        <section class="chart-card" aria-labelledby="wales-density-title">
+          <div class="chart-heading"><p class="eyebrow">Choropleth</p><h2 id="wales-density-title">Population density in Wales</h2><p>Usual residents per km² | Census 2021<br>22 local authorities | Six density classes</p></div>
+          <figure id="wales-density" class="chart-frame" aria-label="Choropleth of Census 2021 population density across the 22 Welsh local authorities"><p>Loading map…</p></figure>
+          <div class="chart-notes"><p>Source: <a href="https://www.nomisweb.co.uk/datasets/c2021ts006">ONS Census 2021, TS006 version 2, via Nomis</a>. Census date: 21 March 2021. Density values joined to December 2021 boundaries by official local-authority code.</p></div>
+          <div class="chart-links"><a href="charts/cc7/wales_population_choropleth.json">Chart JSON</a><a href="data/cc7/wales_population_density.csv">Density data</a></div>
+        </section>
+      </div>
+      <div class="method-note"><p>Boundaries: <a href="https://www.data.gov.uk/dataset/50fb9e41-01d4-4e12-b5a2-c9add02470a8/local-authority-districts-december-2021-boundaries-uk-buc">ONS, December 2021, ultra generalised (500m)</a>. Mercator projection. Contains OS and ONS data, Crown copyright and database right, under the Open Government Licence v3.0.</p><div class="chart-links"><a href="data/cc7/wales_local_authorities.geojson">Boundary GeoJSON</a><a href="data/cc7/provenance.json">Sources and methods</a></div></div>
     </main>
     <footer><span>Rajwardhan Rana | PP434</span><a href="data/cc1/provenance.json">Sources</a></footer>
   </div>

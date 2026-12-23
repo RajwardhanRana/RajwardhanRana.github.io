@@ -1,0 +1,47 @@
+{
+  "coverage": "Wales",
+  "downloaded_utc": "2026-12-23",
+  "stations": {
+    "publisher": "Office of Rail and Road",
+    "table": "6329_station_attributes",
+    "snapshot": "2026-03-31",
+    "count": 223,
+    "landing_page": "https://dataportal.orr.gov.uk/statistics/infrastructure-and-environment/rail-infrastructure-and-assets/table-6329-station-attributes-for-all-mainline-stations/",
+    "source_url": "https://dataportal.orr.gov.uk/media/ootlf0cn/table-6329-station-attributes-for-all-mainline-stations.ods",
+    "extraction": "Read sheet 6329_station_attributes; identify the header by Station name (fourth non-empty row). Select Region exactly Wales; preserve station CRS code and council code. Source points are British National Grid eastings/northings in metres.",
+    "conversion": {
+      "library": "Proj4js 2.12.1",
+      "input": "EPSG:27700, OSGB36 / British National Grid",
+      "output": "EPSG:4326, WGS84 longitude/latitude",
+      "definition": "+proj=tmerc +lat_0=49 +lon_0=-2 +k=0.9996012717 +x_0=400000 +y_0=-100000 +ellps=airy +towgs84=446.448,-125.157,542.06,0.1502,0.2470,0.8421,-20.4894 +units=m +no_defs",
+      "method": "Seven-parameter Helmert transform; approximate metre-level locations, not survey-grade OSTN15."
+    },
+    "limitation": "Location snapshot only: no service frequency, station usage, journey times or accessibility measure. Heritage-only railways are outside the mainline table."
+  },
+  "density": {
+    "publisher": "Office for National Statistics via Nomis",
+    "table": "TS006",
+    "version": 2,
+    "census_date": "2021-03-21",
+    "unit": "Usual residents per square kilometre",
+    "count": 22,
+    "landing_page": "https://www.nomisweb.co.uk/datasets/c2021ts006",
+    "source_url": "https://www.nomisweb.co.uk/output/census/2021/census2021-ts006.zip",
+    "member": "census2021-ts006-ltla.csv",
+    "extraction": "Filter geography code beginning W. Preserve published density to one decimal place; use official area code for the boundary join. Version 2 values can differ from the earlier June 2022 rounded-population release."
+  },
+  "boundaries": {
+    "publisher": "Office for National Statistics",
+    "name": "Local Authority Districts (December 2021) Boundaries UK BUC",
+    "resolution": "Ultra generalised 500m, clipped to coastline",
+    "output_crs": "EPSG:4326",
+    "count": 22,
+    "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_December_2021_UK_BUC_2022/FeatureServer/0/query?where=LAD21CD%20like%20%27W%25%27&outFields=LAD21CD,LAD21NM,LAD21NMW&outSR=4326&f=geojson",
+    "landing_page": "https://www.data.gov.uk/dataset/50fb9e41-01d4-4e12-b5a2-c9add02470a8/local-authority-districts-december-2021-boundaries-uk-buc",
+    "join": "properties.LAD21CD to area_code, 22 of 22 matched",
+    "display_precision": "Coordinates rounded to five decimal places to reduce file size; source boundaries are already generalised to 500m.",
+    "attribution": "Contains OS data and ONS data; Crown copyright and database right. Open Government Licence v3.0."
+  },
+  "design_reference": "https://github.com/RDeconomist/RDeconomist.github.io/tree/main/charts/maps",
+  "note": "New maps and data for CC7; reference specifications informed geoshape/projection and lookup syntax. The point and choropleth datasets have different reference dates."
+}

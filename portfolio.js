@@ -42,3 +42,10 @@ vegaEmbed('#electricity-api', 'charts/cc5/india_electricity_api.json', options)
 document.querySelector('#household-scraper').replaceChildren();
 vegaEmbed('#household-scraper', 'charts/cc5/household_electricity_scraped.json', options)
   .catch(error => chartUnavailable('#household-scraper', error));
+
+document.querySelector('#wales-stations').replaceChildren();
+document.querySelector('#wales-density').replaceChildren();
+vegaEmbed('#wales-stations', 'charts/cc7/wales_railway_coordinates.json', options)
+  .catch(error => chartUnavailable('#wales-stations', error));
+vegaEmbed('#wales-density', 'charts/cc7/wales_population_choropleth.json', options)
+  .catch(error => chartUnavailable('#wales-density', error));

@@ -1,0 +1,2009 @@
+[
+  {
+    "station_name": "Aber",
+    "crs_code": "ABE",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.229872,
+    "latitude": 51.574972,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Abercynon",
+    "crs_code": "ACY",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.329413,
+    "latitude": 51.643133,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Aberdare",
+    "crs_code": "ABA",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.441924,
+    "latitude": 51.714558,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Aberdovey",
+    "crs_code": "AVY",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.056719,
+    "latitude": 52.544393,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Abererch",
+    "crs_code": "ABH",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.374864,
+    "latitude": 52.898388,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Abergavenny",
+    "crs_code": "AGV",
+    "area_code": "W06000021",
+    "area_name": "Monmouthshire - Sir Fynwy",
+    "longitude": -3.008989,
+    "latitude": 51.817107,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Abergele and Pensarn",
+    "crs_code": "AGL",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.58226,
+    "latitude": 53.294936,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Aberystwyth",
+    "crs_code": "AYW",
+    "area_code": "W06000008",
+    "area_name": "Ceredigion - Ceredigion",
+    "longitude": -4.081396,
+    "latitude": 52.413791,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ammanford",
+    "crs_code": "AMF",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -3.996836,
+    "latitude": 51.795639,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Baglan",
+    "crs_code": "BAJ",
+    "area_code": "W06000012",
+    "area_name": "Neath Port Talbot - Castell-nedd Port Talbot",
+    "longitude": -3.809581,
+    "latitude": 51.614574,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Bangor (Gwynedd)",
+    "crs_code": "BNG",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.135874,
+    "latitude": 53.222767,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Bargoed",
+    "crs_code": "BGD",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.229703,
+    "latitude": 51.692631,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Barmouth",
+    "crs_code": "BRM",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.056597,
+    "latitude": 52.722278,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Barry",
+    "crs_code": "BRY",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.284474,
+    "latitude": 51.397029,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Barry Docks",
+    "crs_code": "BYD",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.261495,
+    "latitude": 51.402476,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Barry Island",
+    "crs_code": "BYI",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.274095,
+    "latitude": 51.392368,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Betws-y-Coed",
+    "crs_code": "BYC",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.800526,
+    "latitude": 53.092618,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Birchgrove",
+    "crs_code": "BCG",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.202472,
+    "latitude": 51.521521,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Blaenau Ffestiniog",
+    "crs_code": "BFF",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -3.938157,
+    "latitude": 52.994752,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Bodorgan",
+    "crs_code": "BOR",
+    "area_code": "W06000001",
+    "area_name": "Isle of Anglesey - Ynys Môn",
+    "longitude": -4.416275,
+    "latitude": 53.204192,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Borth",
+    "crs_code": "BRH",
+    "area_code": "W06000008",
+    "area_name": "Ceredigion - Ceredigion",
+    "longitude": -4.04963,
+    "latitude": 52.491008,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Bow Street",
+    "crs_code": "BOW",
+    "area_code": "W06000008",
+    "area_name": "Ceredigion - Ceredigion",
+    "longitude": -4.030464,
+    "latitude": 52.439782,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Bridgend",
+    "crs_code": "BGN",
+    "area_code": "W06000013",
+    "area_name": "Bridgend - Pen-y-bont ar Ogwr",
+    "longitude": -3.575131,
+    "latitude": 51.506947,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Brithdir",
+    "crs_code": "BHD",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.228041,
+    "latitude": 51.709822,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Briton Ferry",
+    "crs_code": "BNF",
+    "area_code": "W06000012",
+    "area_name": "Neath Port Talbot - Castell-nedd Port Talbot",
+    "longitude": -3.820026,
+    "latitude": 51.637738,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Buckley",
+    "crs_code": "BCK",
+    "area_code": "W06000005",
+    "area_name": "Flintshire - Sir y Fflint",
+    "longitude": -3.055167,
+    "latitude": 53.162609,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Builth Road",
+    "crs_code": "BHR",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.42731,
+    "latitude": 52.16885,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Bynea",
+    "crs_code": "BYE",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -4.098891,
+    "latitude": 51.672264,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cadoxton",
+    "crs_code": "CAD",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.248791,
+    "latitude": 51.412153,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Caergwrle",
+    "crs_code": "CGW",
+    "area_code": "W06000005",
+    "area_name": "Flintshire - Sir y Fflint",
+    "longitude": -3.033155,
+    "latitude": 53.107994,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Caerphilly",
+    "crs_code": "CPH",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.218005,
+    "latitude": 51.571535,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Caersws",
+    "crs_code": "CWS",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.432647,
+    "latitude": 52.516157,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Caldicot",
+    "crs_code": "CDT",
+    "area_code": "W06000021",
+    "area_name": "Monmouthshire - Sir Fynwy",
+    "longitude": -2.759761,
+    "latitude": 51.584524,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cardiff Bay",
+    "crs_code": "CDB",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.166831,
+    "latitude": 51.467543,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cardiff Central",
+    "crs_code": "CDF",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.179334,
+    "latitude": 51.475619,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cardiff Queen Street",
+    "crs_code": "CDQ",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.170219,
+    "latitude": 51.481762,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Carmarthen",
+    "crs_code": "CMN",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -4.305924,
+    "latitude": 51.853208,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cathays",
+    "crs_code": "CYS",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.178958,
+    "latitude": 51.488931,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cefn-y-Bedd",
+    "crs_code": "CYB",
+    "area_code": "W06000005",
+    "area_name": "Flintshire - Sir y Fflint",
+    "longitude": -3.030859,
+    "latitude": 53.098818,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Chepstow",
+    "crs_code": "CPW",
+    "area_code": "W06000021",
+    "area_name": "Monmouthshire - Sir Fynwy",
+    "longitude": -2.671107,
+    "latitude": 51.63993,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Chirk",
+    "crs_code": "CRK",
+    "area_code": "W06000006",
+    "area_name": "Wrexham - Wrecsam",
+    "longitude": -3.066058,
+    "latitude": 52.933037,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cilmeri",
+    "crs_code": "CIM",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.45648,
+    "latitude": 52.150457,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Clarbeston Road",
+    "crs_code": "CLR",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.882219,
+    "latitude": 51.851777,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Clunderwen",
+    "crs_code": "CUW",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.730318,
+    "latitude": 51.84007,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cogan",
+    "crs_code": "CGN",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.189065,
+    "latitude": 51.446144,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Colwyn Bay",
+    "crs_code": "CWB",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.725506,
+    "latitude": 53.296716,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Conwy",
+    "crs_code": "CNW",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.830614,
+    "latitude": 53.28009,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Coryton",
+    "crs_code": "COY",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.231544,
+    "latitude": 51.520428,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Criccieth",
+    "crs_code": "CCC",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.237464,
+    "latitude": 52.918356,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Crosskeys",
+    "crs_code": "CKY",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.125981,
+    "latitude": 51.620839,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cwmbach",
+    "crs_code": "CMH",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.414587,
+    "latitude": 51.701313,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cwmbran",
+    "crs_code": "CWM",
+    "area_code": "W06000020",
+    "area_name": "Torfaen - Torfaen",
+    "longitude": -3.016028,
+    "latitude": 51.65717,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Cynghordy",
+    "crs_code": "CYN",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -3.748257,
+    "latitude": 52.051576,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Danescourt",
+    "crs_code": "DCT",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.233917,
+    "latitude": 51.500504,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Deganwy",
+    "crs_code": "DGY",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.833048,
+    "latitude": 53.294544,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Dinas (Rhondda)",
+    "crs_code": "DMG",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.437094,
+    "latitude": 51.617388,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Dinas Powys",
+    "crs_code": "DNS",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.218805,
+    "latitude": 51.431415,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Dingle Road",
+    "crs_code": "DGL",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.179912,
+    "latitude": 51.43996,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Dolau",
+    "crs_code": "DOL",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.263274,
+    "latitude": 52.295029,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Dolgarrog",
+    "crs_code": "DLG",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.82305,
+    "latitude": 53.185864,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Dolwyddelan",
+    "crs_code": "DWD",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.884678,
+    "latitude": 53.051523,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Dovey Junction",
+    "crs_code": "DVY",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.923784,
+    "latitude": 52.564692,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Dyffryn Ardudwy",
+    "crs_code": "DYF",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.104868,
+    "latitude": 52.788882,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Eastbrook",
+    "crs_code": "EBK",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.206215,
+    "latitude": 51.437858,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ebbw Vale Parkway",
+    "crs_code": "EBV",
+    "area_code": "W06000019",
+    "area_name": "Blaenau Gwent - Blaenau Gwent",
+    "longitude": -3.196038,
+    "latitude": 51.756351,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ebbw Vale Town",
+    "crs_code": "EBB",
+    "area_code": "W06000019",
+    "area_name": "Blaenau Gwent - Blaenau Gwent",
+    "longitude": -3.202264,
+    "latitude": 51.776375,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Energlyn and Churchill Park",
+    "crs_code": "ECP",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.229043,
+    "latitude": 51.584369,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Fairbourne",
+    "crs_code": "FRB",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.049224,
+    "latitude": 52.6958,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Fairwater",
+    "crs_code": "FRW",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.233735,
+    "latitude": 51.493762,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Fernhill",
+    "crs_code": "FER",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.396106,
+    "latitude": 51.686715,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ferryside",
+    "crs_code": "FYS",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -4.369281,
+    "latitude": 51.768585,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ffairfach",
+    "crs_code": "FFA",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -3.992835,
+    "latitude": 51.872905,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Fishguard and Goodwick",
+    "crs_code": "FGW",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.994884,
+    "latitude": 52.004147,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Fishguard Harbour",
+    "crs_code": "FGH",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.986046,
+    "latitude": 52.010829,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Flint",
+    "crs_code": "FLN",
+    "area_code": "W06000005",
+    "area_name": "Flintshire - Sir y Fflint",
+    "longitude": -3.132371,
+    "latitude": 53.249807,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Garth (Bridgend County)",
+    "crs_code": "GMG",
+    "area_code": "W06000013",
+    "area_name": "Bridgend - Pen-y-bont ar Ogwr",
+    "longitude": -3.642876,
+    "latitude": 51.596767,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Garth (Powys)",
+    "crs_code": "GTH",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.530232,
+    "latitude": 52.133347,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Gilfach Fargoed",
+    "crs_code": "GFF",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.22731,
+    "latitude": 51.683862,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Glan Conwy",
+    "crs_code": "GCW",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.797614,
+    "latitude": 53.268653,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Gowerton",
+    "crs_code": "GWN",
+    "area_code": "W06000011",
+    "area_name": "Swansea - Abertawe",
+    "longitude": -4.035271,
+    "latitude": 51.648753,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Grangetown (Cardiff)",
+    "crs_code": "GTN",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.189664,
+    "latitude": 51.467512,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Gwersyllt",
+    "crs_code": "GWE",
+    "area_code": "W06000006",
+    "area_name": "Wrexham - Wrecsam",
+    "longitude": -3.017564,
+    "latitude": 53.072773,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Harlech",
+    "crs_code": "HRL",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.1092,
+    "latitude": 52.86183,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Haverfordwest",
+    "crs_code": "HVF",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.960263,
+    "latitude": 51.802656,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Hawarden",
+    "crs_code": "HWD",
+    "area_code": "W06000005",
+    "area_name": "Flintshire - Sir y Fflint",
+    "longitude": -3.032011,
+    "latitude": 53.184953,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Hawarden Bridge",
+    "crs_code": "HWB",
+    "area_code": "W06000005",
+    "area_name": "Flintshire - Sir y Fflint",
+    "longitude": -3.032227,
+    "latitude": 53.21822,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Heath High Level",
+    "crs_code": "HHL",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.181581,
+    "latitude": 51.51686,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Heath Low Level",
+    "crs_code": "HLL",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.182201,
+    "latitude": 51.515739,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Hengoed",
+    "crs_code": "HNG",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.225477,
+    "latitude": 51.647069,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Holyhead",
+    "crs_code": "HHD",
+    "area_code": "W06000001",
+    "area_name": "Isle of Anglesey - Ynys Môn",
+    "longitude": -4.630299,
+    "latitude": 53.308201,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Hope (Flintshire)",
+    "crs_code": "HPE",
+    "area_code": "W06000005",
+    "area_name": "Flintshire - Sir y Fflint",
+    "longitude": -3.037269,
+    "latitude": 53.116948,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Johnston (Pembs)",
+    "crs_code": "JOH",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.996863,
+    "latitude": 51.756506,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Kidwelly",
+    "crs_code": "KWL",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -4.317361,
+    "latitude": 51.734315,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Kilgetty",
+    "crs_code": "KGT",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.714616,
+    "latitude": 51.732522,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Knucklas",
+    "crs_code": "KNU",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.096273,
+    "latitude": 52.359767,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Lamphey",
+    "crs_code": "LAM",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.872671,
+    "latitude": 51.667082,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Lisvane and Thornhill",
+    "crs_code": "LVT",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.185591,
+    "latitude": 51.544182,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanaber",
+    "crs_code": "LLA",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.077141,
+    "latitude": 52.741385,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanbedr",
+    "crs_code": "LBR",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.109592,
+    "latitude": 52.820312,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanbister Road",
+    "crs_code": "LLT",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.213386,
+    "latitude": 52.336226,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanbradach",
+    "crs_code": "LNB",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.233128,
+    "latitude": 51.603541,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llandaf",
+    "crs_code": "LLN",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.229046,
+    "latitude": 51.508486,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llandanwg",
+    "crs_code": "LDN",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.123609,
+    "latitude": 52.836254,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llandecwyn",
+    "crs_code": "LLC",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.056647,
+    "latitude": 52.920978,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llandeilo",
+    "crs_code": "LLL",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -3.986827,
+    "latitude": 51.885236,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llandovery",
+    "crs_code": "LLV",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -3.802975,
+    "latitude": 51.995318,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llandrindod",
+    "crs_code": "LLO",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.379444,
+    "latitude": 52.242318,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llandudno",
+    "crs_code": "LLD",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.827604,
+    "latitude": 53.320267,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llandudno Junction",
+    "crs_code": "LLJ",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.809102,
+    "latitude": 53.283942,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llandybie",
+    "crs_code": "LLI",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -4.003761,
+    "latitude": 51.820978,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanelli",
+    "crs_code": "LLE",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -4.161243,
+    "latitude": 51.673821,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanfairfechan",
+    "crs_code": "LLF",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.983289,
+    "latitude": 53.256889,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanfairpwll",
+    "crs_code": "LPG",
+    "area_code": "W06000001",
+    "area_name": "Isle of Anglesey - Ynys Môn",
+    "longitude": -4.209317,
+    "latitude": 53.220879,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llangadog",
+    "crs_code": "LLG",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -3.89315,
+    "latitude": 51.940292,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llangammarch",
+    "crs_code": "LLM",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.555361,
+    "latitude": 52.113993,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llangennech",
+    "crs_code": "LLH",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -4.078821,
+    "latitude": 51.691298,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llangynllo",
+    "crs_code": "LGO",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.161296,
+    "latitude": 52.349624,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanharan",
+    "crs_code": "LLR",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.442034,
+    "latitude": 51.537623,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanhilleth",
+    "crs_code": "LTH",
+    "area_code": "W06000019",
+    "area_name": "Blaenau Gwent - Blaenau Gwent",
+    "longitude": -3.134474,
+    "latitude": 51.700099,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanishen",
+    "crs_code": "LLS",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.181791,
+    "latitude": 51.532755,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanrwst",
+    "crs_code": "LWR",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.794601,
+    "latitude": 53.138989,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llansamlet",
+    "crs_code": "LAS",
+    "area_code": "W06000011",
+    "area_name": "Swansea - Abertawe",
+    "longitude": -3.885294,
+    "latitude": 51.661536,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llantwit Major",
+    "crs_code": "LWM",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.481266,
+    "latitude": 51.409571,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanwrda",
+    "crs_code": "LNR",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -3.872127,
+    "latitude": 51.962641,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llanwrtyd",
+    "crs_code": "LNW",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.632088,
+    "latitude": 52.104647,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llwyngwril",
+    "crs_code": "LLW",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.087784,
+    "latitude": 52.666814,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Llwynypia",
+    "crs_code": "LLY",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.453322,
+    "latitude": 51.633437,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Machynlleth",
+    "crs_code": "MCN",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.854622,
+    "latitude": 52.595277,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Maesteg",
+    "crs_code": "MST",
+    "area_code": "W06000013",
+    "area_name": "Bridgend - Pen-y-bont ar Ogwr",
+    "longitude": -3.654924,
+    "latitude": 51.609654,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Maesteg (Ewenny Road)",
+    "crs_code": "MEW",
+    "area_code": "W06000013",
+    "area_name": "Bridgend - Pen-y-bont ar Ogwr",
+    "longitude": -3.648222,
+    "latitude": 51.605252,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Manorbier",
+    "crs_code": "MRB",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.79235,
+    "latitude": 51.660153,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Merthyr Tydfil",
+    "crs_code": "MER",
+    "area_code": "W06000024",
+    "area_name": "Merthyr Tydfil - Merthyr Tudful",
+    "longitude": -3.377301,
+    "latitude": 51.744386,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Merthyr Vale",
+    "crs_code": "MEV",
+    "area_code": "W06000024",
+    "area_name": "Merthyr Tydfil - Merthyr Tudful",
+    "longitude": -3.337058,
+    "latitude": 51.686809,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Milford Haven",
+    "crs_code": "MFH",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -5.041448,
+    "latitude": 51.715642,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Minffordd",
+    "crs_code": "MFF",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.084993,
+    "latitude": 52.926085,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Morfa Mawddach",
+    "crs_code": "MFA",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.031605,
+    "latitude": 52.707729,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Mountain Ash",
+    "crs_code": "MTA",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.376321,
+    "latitude": 51.681626,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Narberth",
+    "crs_code": "NAR",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.727107,
+    "latitude": 51.79944,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Neath",
+    "crs_code": "NTH",
+    "area_code": "W06000012",
+    "area_name": "Neath Port Talbot - Castell-nedd Port Talbot",
+    "longitude": -3.807341,
+    "latitude": 51.662151,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Newbridge",
+    "crs_code": "NBE",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.143149,
+    "latitude": 51.66538,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Newport (South Wales)",
+    "crs_code": "NWP",
+    "area_code": "W06000022",
+    "area_name": "Newport - Casnewydd",
+    "longitude": -2.999789,
+    "latitude": 51.58927,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Newtown (Powys)",
+    "crs_code": "NWT",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.31139,
+    "latitude": 52.512267,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ninian Park",
+    "crs_code": "NNP",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.201534,
+    "latitude": 51.476571,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "North Llanrwst",
+    "crs_code": "NLR",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.802568,
+    "latitude": 53.143949,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pantyffynnon",
+    "crs_code": "PTF",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -3.997622,
+    "latitude": 51.778648,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pembrey and Burry Port",
+    "crs_code": "PBY",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -4.249127,
+    "latitude": 51.684068,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pembroke",
+    "crs_code": "PMB",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.906495,
+    "latitude": 51.673094,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pembroke Dock",
+    "crs_code": "PMD",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.937698,
+    "latitude": 51.693875,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Penally",
+    "crs_code": "PNA",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.722066,
+    "latitude": 51.658855,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Penarth",
+    "crs_code": "PEN",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.17458,
+    "latitude": 51.435715,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pencoed",
+    "crs_code": "PCD",
+    "area_code": "W06000013",
+    "area_name": "Bridgend - Pen-y-bont ar Ogwr",
+    "longitude": -3.501055,
+    "latitude": 51.524149,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pengam",
+    "crs_code": "PGM",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.230005,
+    "latitude": 51.670176,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Penhelig",
+    "crs_code": "PHG",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.035231,
+    "latitude": 52.545663,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Penmaenmawr",
+    "crs_code": "PMW",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.923514,
+    "latitude": 53.270527,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Penrhiwceiber",
+    "crs_code": "PER",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.360126,
+    "latitude": 51.670206,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Penrhyndeudraeth",
+    "crs_code": "PRH",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.06456,
+    "latitude": 52.92877,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pensarn (Gwynedd)",
+    "crs_code": "PES",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.111039,
+    "latitude": 52.830248,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pentre-Bach",
+    "crs_code": "PTB",
+    "area_code": "W06000024",
+    "area_name": "Merthyr Tydfil - Merthyr Tudful",
+    "longitude": -3.362506,
+    "latitude": 51.724929,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pen-y-Bont (Mid Wales)",
+    "crs_code": "PNY",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.321473,
+    "latitude": 52.274315,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Penychain",
+    "crs_code": "PNC",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.338693,
+    "latitude": 52.9029,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Penyffordd",
+    "crs_code": "PNF",
+    "area_code": "W06000005",
+    "area_name": "Flintshire - Sir y Fflint",
+    "longitude": -3.05481,
+    "latitude": 53.142548,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pontarddulais",
+    "crs_code": "PTD",
+    "area_code": "W06000011",
+    "area_name": "Swansea - Abertawe",
+    "longitude": -4.045347,
+    "latitude": 51.717128,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pontlottyn",
+    "crs_code": "PLT",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.27933,
+    "latitude": 51.746536,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pontyclun",
+    "crs_code": "PYC",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.392041,
+    "latitude": 51.523857,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pont-y-Pant",
+    "crs_code": "PYP",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.862678,
+    "latitude": 53.065194,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pontypool and New Inn",
+    "crs_code": "PPL",
+    "area_code": "W06000020",
+    "area_name": "Torfaen - Torfaen",
+    "longitude": -3.013786,
+    "latitude": 51.69722,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pontypridd",
+    "crs_code": "PPD",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.341837,
+    "latitude": 51.599372,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Port Talbot Parkway",
+    "crs_code": "PTA",
+    "area_code": "W06000012",
+    "area_name": "Neath Port Talbot - Castell-nedd Port Talbot",
+    "longitude": -3.781197,
+    "latitude": 51.592051,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Porth",
+    "crs_code": "POR",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.40737,
+    "latitude": 51.612326,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Porthmadog",
+    "crs_code": "PTM",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.1354,
+    "latitude": 52.930943,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Prestatyn",
+    "crs_code": "PRT",
+    "area_code": "W06000004",
+    "area_name": "Denbighshire - Sir Ddinbych",
+    "longitude": -3.407272,
+    "latitude": 53.336198,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pwllheli",
+    "crs_code": "PWL",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.416402,
+    "latitude": 52.888136,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pye Corner",
+    "crs_code": "PYE",
+    "area_code": "W06000022",
+    "area_name": "Newport - Casnewydd",
+    "longitude": -3.041047,
+    "latitude": 51.581197,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Pyle",
+    "crs_code": "PYL",
+    "area_code": "W06000013",
+    "area_name": "Bridgend - Pen-y-bont ar Ogwr",
+    "longitude": -3.697474,
+    "latitude": 51.52531,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Quakers Yard",
+    "crs_code": "QYD",
+    "area_code": "W06000024",
+    "area_name": "Merthyr Tydfil - Merthyr Tudful",
+    "longitude": -3.322789,
+    "latitude": 51.660346,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Radyr",
+    "crs_code": "RDR",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.249183,
+    "latitude": 51.516636,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Rhiwbina",
+    "crs_code": "RHI",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.214021,
+    "latitude": 51.521114,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Rhoose Cardiff International Airport",
+    "crs_code": "RIA",
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan - Bro Morgannwg",
+    "longitude": -3.349315,
+    "latitude": 51.387164,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Rhosneigr",
+    "crs_code": "RHO",
+    "area_code": "W06000001",
+    "area_name": "Isle of Anglesey - Ynys Môn",
+    "longitude": -4.505888,
+    "latitude": 53.234753,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Rhyl",
+    "crs_code": "RHL",
+    "area_code": "W06000004",
+    "area_name": "Denbighshire - Sir Ddinbych",
+    "longitude": -3.488976,
+    "latitude": 53.318162,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Rhymney",
+    "crs_code": "RHY",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.28953,
+    "latitude": 51.758833,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Risca and Pontymister",
+    "crs_code": "RCA",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.092123,
+    "latitude": 51.605846,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Rogerstone",
+    "crs_code": "ROR",
+    "area_code": "W06000022",
+    "area_name": "Newport - Casnewydd",
+    "longitude": -3.06613,
+    "latitude": 51.59534,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Roman Bridge",
+    "crs_code": "RMB",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.921499,
+    "latitude": 53.044425,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ruabon",
+    "crs_code": "RUA",
+    "area_code": "W06000006",
+    "area_name": "Wrexham - Wrecsam",
+    "longitude": -3.043291,
+    "latitude": 52.987267,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Sarn",
+    "crs_code": "SRR",
+    "area_code": "W06000013",
+    "area_name": "Bridgend - Pen-y-bont ar Ogwr",
+    "longitude": -3.589741,
+    "latitude": 51.53878,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Saundersfoot",
+    "crs_code": "SDF",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.718167,
+    "latitude": 51.721477,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Severn Tunnel Junction",
+    "crs_code": "STJ",
+    "area_code": "W06000021",
+    "area_name": "Monmouthshire - Sir Fynwy",
+    "longitude": -2.777408,
+    "latitude": 51.584256,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Shotton",
+    "crs_code": "SHT",
+    "area_code": "W06000005",
+    "area_name": "Flintshire - Sir y Fflint",
+    "longitude": -3.037947,
+    "latitude": 53.213236,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Skewen",
+    "crs_code": "SKE",
+    "area_code": "W06000012",
+    "area_name": "Neath Port Talbot - Castell-nedd Port Talbot",
+    "longitude": -3.847174,
+    "latitude": 51.661396,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Sugar Loaf",
+    "crs_code": "SUG",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.685744,
+    "latitude": 52.082052,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Swansea",
+    "crs_code": "SWA",
+    "area_code": "W06000011",
+    "area_name": "Swansea - Abertawe",
+    "longitude": -3.940075,
+    "latitude": 51.625888,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Taffs Well",
+    "crs_code": "TAF",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.263473,
+    "latitude": 51.540878,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Talsarnau",
+    "crs_code": "TAL",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.068166,
+    "latitude": 52.90454,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Talybont",
+    "crs_code": "TLB",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.096937,
+    "latitude": 52.772613,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Tal-y-Cafn",
+    "crs_code": "TLC",
+    "area_code": "W06000003",
+    "area_name": "Conwy - Conwy",
+    "longitude": -3.818283,
+    "latitude": 53.228478,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Tenby",
+    "crs_code": "TEN",
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire - Sir Benfro",
+    "longitude": -4.706696,
+    "latitude": 51.672943,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Tir-Phil",
+    "crs_code": "TIR",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.245799,
+    "latitude": 51.720821,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ton Pentre",
+    "crs_code": "TPN",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.486171,
+    "latitude": 51.647745,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Tondu",
+    "crs_code": "TDU",
+    "area_code": "W06000013",
+    "area_name": "Bridgend - Pen-y-bont ar Ogwr",
+    "longitude": -3.595132,
+    "latitude": 51.547393,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Tonfanau",
+    "crs_code": "TNF",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.123545,
+    "latitude": 52.613732,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Tonypandy",
+    "crs_code": "TNP",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.448927,
+    "latitude": 51.619769,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Trefforest",
+    "crs_code": "TRF",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.324944,
+    "latitude": 51.59193,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Trefforest Estate",
+    "crs_code": "TRE",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.289951,
+    "latitude": 51.567988,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Trehafod",
+    "crs_code": "TRH",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.380743,
+    "latitude": 51.610125,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Treherbert",
+    "crs_code": "TRB",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.535477,
+    "latitude": 51.671785,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Treorchy",
+    "crs_code": "TRY",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.506137,
+    "latitude": 51.65749,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Troed-y-rhiw",
+    "crs_code": "TRD",
+    "area_code": "W06000024",
+    "area_name": "Merthyr Tydfil - Merthyr Tudful",
+    "longitude": -3.346444,
+    "latitude": 51.712085,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ty Croes",
+    "crs_code": "TYC",
+    "area_code": "W06000001",
+    "area_name": "Isle of Anglesey - Ynys Môn",
+    "longitude": -4.473909,
+    "latitude": 53.222555,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ty Glas",
+    "crs_code": "TGS",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.197029,
+    "latitude": 51.521721,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Tygwyn",
+    "crs_code": "TYG",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.078579,
+    "latitude": 52.893758,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Tywyn",
+    "crs_code": "TYW",
+    "area_code": "W06000002",
+    "area_name": "Gwynedd - Gwynedd",
+    "longitude": -4.093524,
+    "latitude": 52.585458,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Valley",
+    "crs_code": "VAL",
+    "area_code": "W06000001",
+    "area_name": "Isle of Anglesey - Ynys Môn",
+    "longitude": -4.563509,
+    "latitude": 53.281621,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Waun-Gron Park",
+    "crs_code": "WNG",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.22964,
+    "latitude": 51.488275,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Welshpool",
+    "crs_code": "WLP",
+    "area_code": "W06000023",
+    "area_name": "Powys - Powys",
+    "longitude": -3.139975,
+    "latitude": 52.657519,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Whitchurch (Cardiff)",
+    "crs_code": "WHT",
+    "area_code": "W06000015",
+    "area_name": "Cardiff - Caerdydd",
+    "longitude": -3.222517,
+    "latitude": 51.520801,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Whitland",
+    "crs_code": "WTL",
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire - Sir Gaerfyrddin",
+    "longitude": -4.614355,
+    "latitude": 51.817921,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Wildmill",
+    "crs_code": "WMI",
+    "area_code": "W06000013",
+    "area_name": "Bridgend - Pen-y-bont ar Ogwr",
+    "longitude": -3.580257,
+    "latitude": 51.520159,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Wrexham Central",
+    "crs_code": "WXC",
+    "area_code": "W06000006",
+    "area_name": "Wrexham - Wrecsam",
+    "longitude": -2.999653,
+    "latitude": 53.046352,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Wrexham General",
+    "crs_code": "WRX",
+    "area_code": "W06000006",
+    "area_name": "Wrexham - Wrecsam",
+    "longitude": -3.00154,
+    "latitude": 53.050534,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ynyswen",
+    "crs_code": "YNW",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.521246,
+    "latitude": 51.664866,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ystrad Mynach",
+    "crs_code": "YSM",
+    "area_code": "W06000018",
+    "area_name": "Caerphilly - Caerffili",
+    "longitude": -3.242041,
+    "latitude": 51.640205,
+    "snapshot": "2026-03-31"
+  },
+  {
+    "station_name": "Ystrad Rhondda",
+    "crs_code": "YSR",
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taf - Rhondda Cynon Taf",
+    "longitude": -3.46693,
+    "latitude": 51.643635,
+    "snapshot": "2026-03-31"
+  }
+]

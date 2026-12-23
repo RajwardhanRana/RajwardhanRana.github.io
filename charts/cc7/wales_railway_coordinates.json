@@ -1,0 +1,85 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": "container",
+  "height": 450,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding",
+    "resize": true
+  },
+  "projection": {
+    "type": "mercator"
+  },
+  "config": {
+    "font": "Arial",
+    "background": "#ffffff",
+    "view": {
+      "stroke": null
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "labelColor": "#34424f",
+      "titleColor": "#34424f"
+    }
+  },
+  "description": "Coordinates map of 223 mainline railway stations in Wales, ORR Table 6329, 31 March 2026. One point per station; points do not measure service frequency or accessibility.",
+  "layer": [
+    {
+      "data": {
+        "url": "data/cc7/wales_local_authorities.geojson",
+        "format": {
+          "type": "json",
+          "property": "features"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "#e7eeec",
+        "stroke": "#a7b9b5",
+        "strokeWidth": 0.7
+      }
+    },
+    {
+      "data": {
+        "url": "data/cc7/wales_railway_stations.json"
+      },
+      "mark": {
+        "type": "circle",
+        "color": "#b94d24",
+        "opacity": 0.85,
+        "size": 25,
+        "stroke": "#ffffff",
+        "strokeWidth": 0.5
+      },
+      "encoding": {
+        "longitude": {
+          "field": "longitude",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "latitude",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "station_name",
+            "type": "nominal",
+            "title": "Station"
+          },
+          {
+            "field": "crs_code",
+            "type": "nominal",
+            "title": "Station code"
+          },
+          {
+            "field": "area_name",
+            "type": "nominal",
+            "title": "Local authority"
+          }
+        ]
+      }
+    }
+  ]
+}

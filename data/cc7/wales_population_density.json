@@ -1,0 +1,134 @@
+[
+  {
+    "area_code": "W06000001",
+    "area_name": "Isle of Anglesey",
+    "year": 2021,
+    "population_density": 96.7
+  },
+  {
+    "area_code": "W06000002",
+    "area_name": "Gwynedd",
+    "year": 2021,
+    "population_density": 46.3
+  },
+  {
+    "area_code": "W06000003",
+    "area_name": "Conwy",
+    "year": 2021,
+    "population_density": 101.9
+  },
+  {
+    "area_code": "W06000004",
+    "area_name": "Denbighshire",
+    "year": 2021,
+    "population_density": 114.5
+  },
+  {
+    "area_code": "W06000005",
+    "area_name": "Flintshire",
+    "year": 2021,
+    "population_density": 352.3
+  },
+  {
+    "area_code": "W06000006",
+    "area_name": "Wrexham",
+    "year": 2021,
+    "population_density": 268.2
+  },
+  {
+    "area_code": "W06000008",
+    "area_name": "Ceredigion",
+    "year": 2021,
+    "population_density": 40.0
+  },
+  {
+    "area_code": "W06000009",
+    "area_name": "Pembrokeshire",
+    "year": 2021,
+    "population_density": 76.2
+  },
+  {
+    "area_code": "W06000010",
+    "area_name": "Carmarthenshire",
+    "year": 2021,
+    "population_density": 79.3
+  },
+  {
+    "area_code": "W06000011",
+    "area_name": "Swansea",
+    "year": 2021,
+    "population_density": 631.5
+  },
+  {
+    "area_code": "W06000012",
+    "area_name": "Neath Port Talbot",
+    "year": 2021,
+    "population_density": 322.5
+  },
+  {
+    "area_code": "W06000013",
+    "area_name": "Bridgend",
+    "year": 2021,
+    "population_density": 580.1
+  },
+  {
+    "area_code": "W06000014",
+    "area_name": "Vale of Glamorgan",
+    "year": 2021,
+    "population_density": 398.4
+  },
+  {
+    "area_code": "W06000015",
+    "area_name": "Cardiff",
+    "year": 2021,
+    "population_density": 2571.3
+  },
+  {
+    "area_code": "W06000016",
+    "area_name": "Rhondda Cynon Taff",
+    "year": 2021,
+    "population_density": 560.3
+  },
+  {
+    "area_code": "W06000018",
+    "area_name": "Caerphilly",
+    "year": 2021,
+    "population_density": 634.2
+  },
+  {
+    "area_code": "W06000019",
+    "area_name": "Blaenau Gwent",
+    "year": 2021,
+    "population_density": 615.1
+  },
+  {
+    "area_code": "W06000020",
+    "area_name": "Torfaen",
+    "year": 2021,
+    "population_density": 734.4
+  },
+  {
+    "area_code": "W06000021",
+    "area_name": "Monmouthshire",
+    "year": 2021,
+    "population_density": 109.5
+  },
+  {
+    "area_code": "W06000022",
+    "area_name": "Newport",
+    "year": 2021,
+    "population_density": 838.1
+  },
+  {
+    "area_code": "W06000023",
+    "area_name": "Powys",
+    "year": 2021,
+    "population_density": 25.7
+  },
+  {
+    "area_code": "W06000024",
+    "area_name": "Merthyr Tydfil",
+    "year": 2021,
+    "population_density": 528.2
+  }
+]
