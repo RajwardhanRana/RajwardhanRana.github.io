@@ -1,0 +1,146 @@
+{
+  "region": "West of England",
+  "nomis_geography": 1853882377,
+  "geography_code": "E47000009",
+  "geography_vintage": "combined authorities (as of May 2025)",
+  "indicator": "Employment rate - aged 16-64",
+  "unit": "%",
+  "period_basis": "January-December calendar years",
+  "source": "ONS Annual Population Survey via Nomis",
+  "source_url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.data.json?geography=1853882377&variable=45&measures=20599&date=2004-12%2C2005-12%2C2006-12%2C2007-12%2C2008-12%2C2009-12%2C2010-12%2C2011-12%2C2012-12%2C2013-12%2C2014-12%2C2015-12%2C2016-12%2C2017-12%2C2018-12%2C2019-12%2C2020-12%2C2021-12%2C2022-12%2C2023-12%2C2024-12%2C2025-12",
+  "downloaded_utc": "2026-12-23T10:24:09.865702+00:00",
+  "data": [
+    {
+      "year": 2004,
+      "employment_rate": 76.6,
+      "period": "Jan 2004-Dec 2004",
+      "status": "A"
+    },
+    {
+      "year": 2005,
+      "employment_rate": 76.9,
+      "period": "Jan 2005-Dec 2005",
+      "status": "A"
+    },
+    {
+      "year": 2006,
+      "employment_rate": 76.3,
+      "period": "Jan 2006-Dec 2006",
+      "status": "A"
+    },
+    {
+      "year": 2007,
+      "employment_rate": 75.4,
+      "period": "Jan 2007-Dec 2007",
+      "status": "A"
+    },
+    {
+      "year": 2008,
+      "employment_rate": 76.2,
+      "period": "Jan 2008-Dec 2008",
+      "status": "A"
+    },
+    {
+      "year": 2009,
+      "employment_rate": 74.5,
+      "period": "Jan 2009-Dec 2009",
+      "status": "A"
+    },
+    {
+      "year": 2010,
+      "employment_rate": 75.3,
+      "period": "Jan 2010-Dec 2010",
+      "status": "A"
+    },
+    {
+      "year": 2011,
+      "employment_rate": 72.6,
+      "period": "Jan 2011-Dec 2011",
+      "status": "A"
+    },
+    {
+      "year": 2012,
+      "employment_rate": 73.6,
+      "period": "Jan 2012-Dec 2012",
+      "status": "A"
+    },
+    {
+      "year": 2013,
+      "employment_rate": 73,
+      "period": "Jan 2013-Dec 2013",
+      "status": "A"
+    },
+    {
+      "year": 2014,
+      "employment_rate": 74.4,
+      "period": "Jan 2014-Dec 2014",
+      "status": "A"
+    },
+    {
+      "year": 2015,
+      "employment_rate": 77.3,
+      "period": "Jan 2015-Dec 2015",
+      "status": "A"
+    },
+    {
+      "year": 2016,
+      "employment_rate": 76.6,
+      "period": "Jan 2016-Dec 2016",
+      "status": "A"
+    },
+    {
+      "year": 2017,
+      "employment_rate": 78.2,
+      "period": "Jan 2017-Dec 2017",
+      "status": "A"
+    },
+    {
+      "year": 2018,
+      "employment_rate": 78.8,
+      "period": "Jan 2018-Dec 2018",
+      "status": "A"
+    },
+    {
+      "year": 2019,
+      "employment_rate": 78.4,
+      "period": "Jan 2019-Dec 2019",
+      "status": "A"
+    },
+    {
+      "year": 2020,
+      "employment_rate": 79.4,
+      "period": "Jan 2020-Dec 2020",
+      "status": "A"
+    },
+    {
+      "year": 2021,
+      "employment_rate": 79.2,
+      "period": "Jan 2021-Dec 2021",
+      "status": "A"
+    },
+    {
+      "year": 2022,
+      "employment_rate": 79.4,
+      "period": "Jan 2022-Dec 2022",
+      "status": "A"
+    },
+    {
+      "year": 2023,
+      "employment_rate": 79,
+      "period": "Jan 2023-Dec 2023",
+      "status": "A"
+    },
+    {
+      "year": 2024,
+      "employment_rate": 79.6,
+      "period": "Jan 2024-Dec 2024",
+      "status": "A"
+    },
+    {
+      "year": 2025,
+      "employment_rate": 79.9,
+      "period": "Jan 2025-Dec 2025",
+      "status": "A"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+region,year,employment_rate,period,status
+Greater Manchester,2004,70.3,Jan 2004-Dec 2004,A
+Greater Manchester,2005,70,Jan 2005-Dec 2005,A
+Greater Manchester,2006,70.7,Jan 2006-Dec 2006,A
+Greater Manchester,2007,69.7,Jan 2007-Dec 2007,A
+Greater Manchester,2008,68.5,Jan 2008-Dec 2008,A
+Greater Manchester,2009,67,Jan 2009-Dec 2009,A
+Greater Manchester,2010,67,Jan 2010-Dec 2010,A
+Greater Manchester,2011,66.3,Jan 2011-Dec 2011,A
+Greater Manchester,2012,66.9,Jan 2012-Dec 2012,A
+Greater Manchester,2013,67.5,Jan 2013-Dec 2013,A
+Greater Manchester,2014,69,Jan 2014-Dec 2014,A
+Greater Manchester,2015,70.1,Jan 2015-Dec 2015,A
+Greater Manchester,2016,70.4,Jan 2016-Dec 2016,A
+Greater Manchester,2017,72,Jan 2017-Dec 2017,A
+Greater Manchester,2018,72.8,Jan 2018-Dec 2018,A
+Greater Manchester,2019,72.7,Jan 2019-Dec 2019,A
+Greater Manchester,2020,72.2,Jan 2020-Dec 2020,A
+Greater Manchester,2021,71.6,Jan 2021-Dec 2021,A
+Greater Manchester,2022,72.4,Jan 2022-Dec 2022,A
+Greater Manchester,2023,71.9,Jan 2023-Dec 2023,A
+Greater Manchester,2024,71,Jan 2024-Dec 2024,A
+Greater Manchester,2025,72.3,Jan 2025-Dec 2025,A
+Liverpool City Region,2004,66.3,Jan 2004-Dec 2004,A
+Liverpool City Region,2005,66.6,Jan 2005-Dec 2005,A
+Liverpool City Region,2006,66.2,Jan 2006-Dec 2006,A
+Liverpool City Region,2007,66.7,Jan 2007-Dec 2007,A
+Liverpool City Region,2008,64.7,Jan 2008-Dec 2008,A
+Liverpool City Region,2009,64.4,Jan 2009-Dec 2009,A
+Liverpool City Region,2010,65.1,Jan 2010-Dec 2010,A
+Liverpool City Region,2011,64.7,Jan 2011-Dec 2011,A
+Liverpool City Region,2012,65.7,Jan 2012-Dec 2012,A
+Liverpool City Region,2013,66.6,Jan 2013-Dec 2013,A
+Liverpool City Region,2014,65.1,Jan 2014-Dec 2014,A
+Liverpool City Region,2015,67.5,Jan 2015-Dec 2015,A
+Liverpool City Region,2016,68.4,Jan 2016-Dec 2016,A
+Liverpool City Region,2017,69.9,Jan 2017-Dec 2017,A
+Liverpool City Region,2018,71.7,Jan 2018-Dec 2018,A
+Liverpool City Region,2019,72.9,Jan 2019-Dec 2019,A
+Liverpool City Region,2020,72.9,Jan 2020-Dec 2020,A
+Liverpool City Region,2021,73.7,Jan 2021-Dec 2021,A
+Liverpool City Region,2022,73.7,Jan 2022-Dec 2022,A
+Liverpool City Region,2023,72,Jan 2023-Dec 2023,A
+Liverpool City Region,2024,70.6,Jan 2024-Dec 2024,A
+Liverpool City Region,2025,72.7,Jan 2025-Dec 2025,A
+West Midlands,2004,67.8,Jan 2004-Dec 2004,A
+West Midlands,2005,67.5,Jan 2005-Dec 2005,A
+West Midlands,2006,66.6,Jan 2006-Dec 2006,A
+West Midlands,2007,66.6,Jan 2007-Dec 2007,A
+West Midlands,2008,64.4,Jan 2008-Dec 2008,A
+West Midlands,2009,62.6,Jan 2009-Dec 2009,A
+West Midlands,2010,62.4,Jan 2010-Dec 2010,A
+West Midlands,2011,62.6,Jan 2011-Dec 2011,A
+West Midlands,2012,62.8,Jan 2012-Dec 2012,A
+West Midlands,2013,63.4,Jan 2013-Dec 2013,A
+West Midlands,2014,64.9,Jan 2014-Dec 2014,A
+West Midlands,2015,64.6,Jan 2015-Dec 2015,A
+West Midlands,2016,65.5,Jan 2016-Dec 2016,A
+West Midlands,2017,67.3,Jan 2017-Dec 2017,A
+West Midlands,2018,68.2,Jan 2018-Dec 2018,A
+West Midlands,2019,69.1,Jan 2019-Dec 2019,A
+West Midlands,2020,69.7,Jan 2020-Dec 2020,A
+West Midlands,2021,69.8,Jan 2021-Dec 2021,A
+West Midlands,2022,69.2,Jan 2022-Dec 2022,A
+West Midlands,2023,70.5,Jan 2023-Dec 2023,A
+West Midlands,2024,69.5,Jan 2024-Dec 2024,A
+West Midlands,2025,69.2,Jan 2025-Dec 2025,A
+West Yorkshire,2004,72.3,Jan 2004-Dec 2004,A
+West Yorkshire,2005,72,Jan 2005-Dec 2005,A
+West Yorkshire,2006,73.3,Jan 2006-Dec 2006,A
+West Yorkshire,2007,71.4,Jan 2007-Dec 2007,A
+West Yorkshire,2008,71.2,Jan 2008-Dec 2008,A
+West Yorkshire,2009,69.2,Jan 2009-Dec 2009,A
+West Yorkshire,2010,67.5,Jan 2010-Dec 2010,A
+West Yorkshire,2011,66.5,Jan 2011-Dec 2011,A
+West Yorkshire,2012,67.9,Jan 2012-Dec 2012,A
+West Yorkshire,2013,68.5,Jan 2013-Dec 2013,A
+West Yorkshire,2014,69.2,Jan 2014-Dec 2014,A
+West Yorkshire,2015,71.3,Jan 2015-Dec 2015,A
+West Yorkshire,2016,71.7,Jan 2016-Dec 2016,A
+West Yorkshire,2017,73.2,Jan 2017-Dec 2017,A
+West Yorkshire,2018,72.3,Jan 2018-Dec 2018,A
+West Yorkshire,2019,72.3,Jan 2019-Dec 2019,A
+West Yorkshire,2020,74.8,Jan 2020-Dec 2020,A
+West Yorkshire,2021,72.9,Jan 2021-Dec 2021,A
+West Yorkshire,2022,73.4,Jan 2022-Dec 2022,A
+West Yorkshire,2023,73.6,Jan 2023-Dec 2023,A
+West Yorkshire,2024,71.5,Jan 2024-Dec 2024,A
+West Yorkshire,2025,72.6,Jan 2025-Dec 2025,A
+Tees Valley,2004,68.3,Jan 2004-Dec 2004,A
+Tees Valley,2005,68.6,Jan 2005-Dec 2005,A
+Tees Valley,2006,68.9,Jan 2006-Dec 2006,A
+Tees Valley,2007,68.1,Jan 2007-Dec 2007,A
+Tees Valley,2008,66.4,Jan 2008-Dec 2008,A
+Tees Valley,2009,65,Jan 2009-Dec 2009,A
+Tees Valley,2010,65.1,Jan 2010-Dec 2010,A
+Tees Valley,2011,63.2,Jan 2011-Dec 2011,A
+Tees Valley,2012,64.2,Jan 2012-Dec 2012,A
+Tees Valley,2013,66.5,Jan 2013-Dec 2013,A
+Tees Valley,2014,67,Jan 2014-Dec 2014,A
+Tees Valley,2015,68.8,Jan 2015-Dec 2015,A
+Tees Valley,2016,68.9,Jan 2016-Dec 2016,A
+Tees Valley,2017,68.6,Jan 2017-Dec 2017,A
+Tees Valley,2018,68.4,Jan 2018-Dec 2018,A
+Tees Valley,2019,68.7,Jan 2019-Dec 2019,A
+Tees Valley,2020,70.1,Jan 2020-Dec 2020,A
+Tees Valley,2021,69.5,Jan 2021-Dec 2021,A
+Tees Valley,2022,71,Jan 2022-Dec 2022,A
+Tees Valley,2023,72.3,Jan 2023-Dec 2023,A
+Tees Valley,2024,71.1,Jan 2024-Dec 2024,A
+Tees Valley,2025,69.9,Jan 2025-Dec 2025,A
+West of England,2004,76.6,Jan 2004-Dec 2004,A
+West of England,2005,76.9,Jan 2005-Dec 2005,A
+West of England,2006,76.3,Jan 2006-Dec 2006,A
+West of England,2007,75.4,Jan 2007-Dec 2007,A
+West of England,2008,76.2,Jan 2008-Dec 2008,A
+West of England,2009,74.5,Jan 2009-Dec 2009,A
+West of England,2010,75.3,Jan 2010-Dec 2010,A
+West of England,2011,72.6,Jan 2011-Dec 2011,A
+West of England,2012,73.6,Jan 2012-Dec 2012,A
+West of England,2013,73,Jan 2013-Dec 2013,A
+West of England,2014,74.4,Jan 2014-Dec 2014,A
+West of England,2015,77.3,Jan 2015-Dec 2015,A
+West of England,2016,76.6,Jan 2016-Dec 2016,A
+West of England,2017,78.2,Jan 2017-Dec 2017,A
+West of England,2018,78.8,Jan 2018-Dec 2018,A
+West of England,2019,78.4,Jan 2019-Dec 2019,A
+West of England,2020,79.4,Jan 2020-Dec 2020,A
+West of England,2021,79.2,Jan 2021-Dec 2021,A
+West of England,2022,79.4,Jan 2022-Dec 2022,A
+West of England,2023,79,Jan 2023-Dec 2023,A
+West of England,2024,79.6,Jan 2024-Dec 2024,A
+West of England,2025,79.9,Jan 2025-Dec 2025,A

@@ -1,0 +1,10 @@
+.dashboard-shell { max-width: 1440px; }
+.dashboard-intro { max-width: 100%; margin-bottom: 34px; }
+.dashboard-intro h1 { font-size: clamp(32px, 5vw, 48px); }
+.devolution-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.devolution-grid .chart-card { min-width: 0; padding: 22px 14px 16px; margin: 0; }
+.devolution-grid h2 { font-size: 19px; margin: 0 0 18px 8px; letter-spacing: -.015em; }
+.devolution-grid .chart-frame { min-height: 275px; }
+.devolution-grid .chart-links { margin-left: 8px; }
+@media (max-width: 1000px) { .devolution-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 650px) { .devolution-grid { grid-template-columns: minmax(0, 1fr); } }

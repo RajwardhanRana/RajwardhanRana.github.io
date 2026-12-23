@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UK Devolution Dashboard | Rajwardhan Rana</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="devolution.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+  <script defer src="devolution.js?v=cc6-1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#dashboard">Skip to charts</a>
+  <div class="page-shell dashboard-shell">
+    <header class="site-header">
+      <a class="wordmark" href="index.html">Rajwardhan Rana<span>Data Visualisation for Policymaking</span></a>
+      <nav aria-label="Navigation"><a href="portfolio.html#cc6" aria-current="page">Portfolio</a><a href="https://github.com/RajwardhanRana/RajwardhanRana.github.io">GitHub</a><a href="https://www.linkedin.com/in/rajwardhan-rana">LinkedIn</a></nav>
+    </header>
+    <main>
+      <header class="portfolio-intro dashboard-intro">
+        <p class="eyebrow">CC6. Loops</p>
+        <h1>UK Devolution Dashboard</h1>
+        <p class="intro">Employment in six devolved English regions</p>
+        <p class="overview">Employment rate, ages 16–64 (%) | 2004 to 2025 | January–December annual estimates</p>
+        <div class="chart-links"><a href="https://colab.research.google.com/drive/13vuXNldvqPSpNlmT6skhSeiNnl4KrHR9?usp=sharing">Google Colab notebook</a><a href="notebooks/cc6_devolution_employment.ipynb">Notebook download</a><a href="scripts/download_cc6.py">Python download loop</a><a href="devolution.js">JavaScript embed loop</a><a href="data/cc6/employment_long.csv">Tidy data</a></div>
+      </header>
+      <div id="dashboard" class="devolution-grid" aria-label="Six regional employment time series"></div>
+      <noscript><p>Enable JavaScript to view the six charts. The data and notebook links above remain available.</p></noscript>
+      <div class="method-note">
+        <p>Source: <a href="https://www.nomisweb.co.uk/datasets/apsnew">ONS Annual Population Survey via Nomis</a>. Combined-authority boundaries as of May 2025. All charts use the same axes.</p>
+        <p>Survey estimates may fluctuate or be revised. Missing or suppressed values remain gaps. Historical observations can predate mayoral devolution; these comparisons do not identify its causal effect.</p>
+        <div class="chart-links"><a href="data/cc6/manifest.json">Source URLs and metadata</a></div>
+      </div>
+    </main>
+    <footer><span>Rajwardhan Rana | PP434</span><a href="portfolio.html#cc6">Back to portfolio</a></footer>
+  </div>
+</body>
+</html>
