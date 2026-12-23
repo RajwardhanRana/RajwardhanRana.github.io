@@ -1,0 +1,24 @@
+{
+  "source_url": "https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_households_having_electricity",
+  "source_type": "HTML table",
+  "colab_url": "https://colab.research.google.com/drive/1_DSVgXGT6ZiAmenzMbFXONBXBfL0brOG",
+  "scraped_utc": "2026-12-22T00:11:50.842Z",
+  "method": "requests.get with an identifying User-Agent, BeautifulSoup, pandas.read_html, numeric cleaning and pandas.melt; executed in Google Colab.",
+  "measure": "Percent of households with electricity as the source of lighting, as transcribed in the Wikipedia Census 2001 and Census 2011 columns.",
+  "periods": [
+    2001,
+    2011
+  ],
+  "tidy_rows": 72,
+  "chart_rows": 70,
+  "chart_states_and_uts": 35,
+  "missing": "Telangana has no separate value for either Census year in the scraped table; both records are blank in tidy data and excluded from the paired chart.",
+  "scope": "National aggregate excluded; historical state/UT names retained. Later survey and programme columns are not compared with Census columns.",
+  "local_export": "Chart CSV extracted verbatim from the saved executed Colab notebook CSV output. Full tidy CSV includes the two documented missing Telangana records. The optional browser ZIP download did not complete.",
+  "course_reference": "D:/W4_Code.zip: HTML-table notebook and requests/BeautifulSoup scraping examples.",
+  "schema": {
+    "state_ut": "Historical state/UT name",
+    "year": "Census year",
+    "households_electricity_pct": "Households with electricity as lighting source, percent"
+  }
+}

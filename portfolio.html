@@ -8,7 +8,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
-  <script defer src="portfolio.js?v=cc5-electricity-1"></script>
+  <script defer src="portfolio.js?v=cc5-scraper-1"></script>
 </head>
 <body>
   <a class="skip-link" href="#cc1">Skip to charts</a>
@@ -84,6 +84,13 @@
           <p><strong>Full URL:</strong> <a class="api-endpoint" href="https://api.worldbank.org/v2/country/IND/indicator/EG.ELC.ACCS.RU.ZS;EG.ELC.ACCS.UR.ZS?source=2&amp;format=json&amp;date=2000:2025&amp;per_page=1000">https://api.worldbank.org/v2/country/IND/indicator/EG.ELC.ACCS.RU.ZS;EG.ELC.ACCS.UR.ZS?source=2&amp;format=json&amp;date=2000:2025&amp;per_page=1000</a></p>
         </div>
         <div class="chart-links"><a href="charts/cc5/india_electricity_api.json">Chart JSON</a></div>
+      </section>
+      <section class="chart-card" aria-labelledby="household-scraper-title" id="cc5-scraper">
+        <div class="chart-heading"><p class="eyebrow">Scraper task</p><h2 id="household-scraper-title">Household electricity: 2001 and 2011</h2><p>Census columns scraped from Wikipedia | Historical state and UT boundaries</p></div>
+        <figure id="household-scraper" class="chart-frame" aria-label="Comparison of household electricity as a lighting source in 35 Indian states and union territories in 2001 and 2011"><p>Loading chart…</p></figure>
+        <p id="cc5-scraper-commentary">Scraped Wikipedia's household electricity table, cleaned footnotes and percentages, and reshaped Census columns into long form. Missing Telangana values remain blank.</p>
+        <div class="chart-notes"><p>Source: <a href="https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_households_having_electricity">Wikipedia, Census columns</a>. Household lighting percentages as transcribed on the source page. National aggregate excluded; only paired observations plotted.</p></div>
+        <div class="chart-links"><a href="https://colab.research.google.com/drive/1_DSVgXGT6ZiAmenzMbFXONBXBfL0brOG?usp=sharing">Google Colab notebook</a><a href="charts/cc5/household_electricity_scraped.json">Chart JSON</a><a href="data/cc5/scraper/household_electricity_tidy.csv">Tidy data</a><a href="data/cc5/scraper/household_electricity_chart.csv">Chart data</a><a href="notebooks/cc5_household_electricity_scraper.ipynb">Notebook download</a><a href="data/cc5/scraper/provenance.json">Sources</a></div>
       </section>
     </main>
     <footer><span>Rajwardhan Rana | PP434</span><a href="data/cc1/provenance.json">Sources</a></footer>

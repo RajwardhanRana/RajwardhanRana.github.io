@@ -1,0 +1,23 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Census 2001 and 2011 household electricity-as-lighting percentages as transcribed on Wikipedia, scraped and reshaped in the linked Colab notebook. Historical state/UT boundaries; only paired observations are plotted.",
+  "data": {"url": "data/cc5/scraper/household_electricity_chart.csv", "format": {"type": "csv", "parse": {"year": "number", "households_electricity_pct": "number"}}},
+  "width": 600,
+  "height": {"step": 23},
+  "encoding": {
+    "y": {"field": "state_ut", "type": "nominal", "sort": {"field": "sort_2011", "order": "descending"}, "axis": {"title": null, "labelLimit": 240, "labelFontSize": 11}},
+    "x": {"field": "households_electricity_pct", "type": "quantitative", "scale": {"domain": [0, 100], "nice": false}, "axis": {"title": "Households using electricity for lighting (%)", "values": [0, 20, 40, 60, 80, 100], "gridColor": "#e7ecef"}}
+  },
+  "transform": [
+    {"calculate": "datum.year === 2011 ? datum.households_electricity_pct : null", "as": "value_2011"},
+    {"joinaggregate": [{"op": "max", "field": "value_2011", "as": "sort_2011"}], "groupby": ["state_ut"]}
+  ],
+  "layer": [
+    {"mark": {"type": "line", "color": "#cbd5da", "strokeWidth": 2}, "encoding": {"detail": {"field": "state_ut"}, "order": {"field": "year", "type": "quantitative"}}},
+    {"mark": {"type": "point", "filled": true, "size": 55}, "encoding": {
+      "color": {"field": "year", "type": "nominal", "scale": {"domain": [2001, 2011], "range": ["#bd6425", "#087f8c"]}, "legend": {"title": "Census", "orient": "top"}},
+      "tooltip": [{"field": "state_ut", "type": "nominal", "title": "State/UT"}, {"field": "year", "type": "ordinal", "title": "Census"}, {"field": "households_electricity_pct", "type": "quantitative", "title": "Households (%)", "format": ".1f"}]
+    }}
+  ],
+  "config": {"font": "Arial", "view": {"stroke": null}, "axis": {"labelColor": "#34424f", "titleFontSize": 12, "domainColor": "#bac6cd"}, "legend": {"labelFontSize": 12}}
+}

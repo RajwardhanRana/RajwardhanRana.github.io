@@ -38,3 +38,7 @@ vegaEmbed('#treasury-improved', 'charts/cc4/uk_cpi_improved.json', options)
 document.querySelector('#electricity-api').replaceChildren();
 vegaEmbed('#electricity-api', 'charts/cc5/india_electricity_api.json', options)
   .catch(error => chartUnavailable('#electricity-api', error));
+
+document.querySelector('#household-scraper').replaceChildren();
+vegaEmbed('#household-scraper', 'charts/cc5/household_electricity_scraped.json', options)
+  .catch(error => chartUnavailable('#household-scraper', error));
