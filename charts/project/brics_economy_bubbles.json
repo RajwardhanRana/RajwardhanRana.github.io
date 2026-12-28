@@ -1,0 +1,288 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Ranked horizontal bars for a selected published GDP or labour indicator. Missing values remain absent. No forecasts or imputation.",
+  "usermeta": {
+    "source": "BRICS Joint Statistical Publication 2026, Tables3.1 and4.1",
+    "course_references": [
+      "https://github.com/RDeconomist/RDeconomist.github.io/blob/main/charts/library/chartBar4.json",
+      "https://github.com/jhellingsdata/LSE-PP434/blob/main/weeks/week09/examples/interactive/DS9_05_input_text_filter.json"
+    ],
+    "adaptations": "Single-series ranking, year/indicator filters, country flags, direct labels, source validation and accessible HTML table. Historical bubble filenames retained only for link compatibility."
+  },
+  "data": {
+    "name": "economyBubbles"
+  },
+  "width": 700,
+  "height": 400,
+  "autosize": {
+    "type": "none",
+    "contains": "content"
+  },
+  "padding": {
+    "left": 122,
+    "right": 62,
+    "top": 14,
+    "bottom": 65
+  },
+  "params": [
+    {
+      "name": "economyYear",
+      "value": 2023
+    },
+    {
+      "name": "economyMeasure",
+      "value": "gdp"
+    },
+    {
+      "name": "economyCountries",
+      "value": [
+        "Brazil",
+        "China",
+        "Egypt",
+        "India",
+        "Indonesia",
+        "Russia",
+        "South Africa",
+        "UAE"
+      ]
+    },
+    {
+      "name": "economyXDomain",
+      "value": [
+        0,
+        60000
+      ]
+    },
+    {
+      "name": "economyXTitle",
+      "value": "GDP per capita (current US$)"
+    },
+    {
+      "name": "economyIsGDP",
+      "value": true
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.year === economyYear && datum.measure === economyMeasure && datum.eligible && indexof(economyCountries, datum.country) >= 0"
+    }
+  ],
+  "encoding": {
+    "y": {
+      "field": "country",
+      "type": "nominal",
+      "sort": {
+        "field": "value",
+        "op": "max",
+        "order": "descending"
+      },
+      "axis": null,
+      "scale": {
+        "paddingInner": 0.42,
+        "paddingOuter": 0.4
+      }
+    },
+    "tooltip": [
+      {
+        "field": "country",
+        "type": "nominal",
+        "title": "Country"
+      },
+      {
+        "field": "year",
+        "type": "ordinal",
+        "title": "Source year"
+      },
+      {
+        "field": "measureLabel",
+        "type": "nominal",
+        "title": "Indicator"
+      },
+      {
+        "field": "valueLabel",
+        "type": "nominal",
+        "title": "Published value"
+      },
+      {
+        "field": "periodNote",
+        "type": "nominal",
+        "title": "Definition note"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 4,
+        "height": 27
+      },
+      "encoding": {
+        "x": {
+          "field": "value",
+          "type": "quantitative",
+          "stack": null,
+          "scale": {
+            "domain": {
+              "expr": "economyXDomain"
+            },
+            "nice": false,
+            "zero": true
+          },
+          "axis": {
+            "title": {
+              "expr": "economyXTitle"
+            },
+            "titleLimit": 500,
+            "titlePadding": 18,
+            "tickCount": 4,
+            "labelExpr": "economyIsGDP ? '$' + format(datum.value, '~s') : format(datum.value, '.0f') + '%'",
+            "gridColor": "#e9eeec",
+            "domain": false,
+            "tickSize": 0,
+            "labelPadding": 8
+          }
+        },
+        "color": {
+          "field": "country",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Brazil",
+              "China",
+              "Egypt",
+              "India",
+              "Indonesia",
+              "Russia",
+              "South Africa",
+              "UAE"
+            ],
+            "range": [
+              "#168447",
+              "#d52832",
+              "#202020",
+              "#ed7d16",
+              "#168e9d",
+              "#306fc0",
+              "#7954ad",
+              "#7b4e2c"
+            ]
+          },
+          "legend": null
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 8,
+        "fontSize": 12,
+        "fontWeight": 600,
+        "color": "#263e46"
+      },
+      "encoding": {
+        "x": {
+          "field": "value",
+          "type": "quantitative",
+          "stack": null,
+          "scale": {
+            "domain": {
+              "expr": "economyXDomain"
+            },
+            "nice": false,
+            "zero": true
+          },
+          "axis": {
+            "title": {
+              "expr": "economyXTitle"
+            },
+            "titleLimit": 500,
+            "titlePadding": 18,
+            "tickCount": 4,
+            "labelExpr": "economyIsGDP ? '$' + format(datum.value, '~s') : format(datum.value, '.0f') + '%'",
+            "gridColor": "#e9eeec",
+            "domain": false,
+            "tickSize": 0,
+            "labelPadding": 8
+          }
+        },
+        "text": {
+          "field": "valueLabel"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "image",
+        "width": 23,
+        "height": 17
+      },
+      "encoding": {
+        "x": {
+          "value": -108
+        },
+        "url": {
+          "field": "flagUrl"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "fontSize": 11,
+        "fontWeight": 600
+      },
+      "encoding": {
+        "x": {
+          "value": -90
+        },
+        "text": {
+          "field": "country"
+        },
+        "color": {
+          "field": "country",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Brazil",
+              "China",
+              "Egypt",
+              "India",
+              "Indonesia",
+              "Russia",
+              "South Africa",
+              "UAE"
+            ],
+            "range": [
+              "#168447",
+              "#d52832",
+              "#202020",
+              "#ed7d16",
+              "#168e9d",
+              "#306fc0",
+              "#7954ad",
+              "#7b4e2c"
+            ]
+          },
+          "legend": null
+        }
+      }
+    }
+  ],
+  "config": {
+    "background": "#ffffff",
+    "font": "Arial",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#61727a",
+      "titleColor": "#43535c",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal"
+    }
+  }
+}

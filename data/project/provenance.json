@@ -1,0 +1,88 @@
+{
+  "source": "BRICS Joint Statistical Publication 2026, Table 3.1",
+  "extraction_input": "Full supplied PDF",
+  "pdf_sha256": "e8bc1c470d84b4aeee6bf584a0c3f891885eabbb021f7719d307b6c2accdab26",
+  "printed_pages": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "footnotes_page": 55,
+  "physical_pdf_pages": [
+    53,
+    54,
+    55,
+    56
+  ],
+  "years": [
+    2000,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "countries": [
+    "Brazil",
+    "China",
+    "Egypt",
+    "Ethiopia",
+    "India",
+    "Indonesia",
+    "Iran",
+    "Russia",
+    "South Africa",
+    "UAE"
+  ],
+  "indicators": [
+    {
+      "id": "participation",
+      "label": "Share of labour force to population 15 years and over (%)"
+    },
+    {
+      "id": "primary",
+      "label": "Share of employed persons in primary industry (%)"
+    },
+    {
+      "id": "secondary",
+      "label": "Share of employed persons in secondary industry (%)"
+    },
+    {
+      "id": "tertiary",
+      "label": "Share of employed persons in tertiary industry (%)"
+    },
+    {
+      "id": "unemployment",
+      "label": "Unemployment rate (%)"
+    },
+    {
+      "id": "employment",
+      "label": "Employed population (million persons)"
+    }
+  ],
+  "status_counts": {
+    "Missing": 486,
+    "Observed": 987,
+    "Regression forecast": 28,
+    "Endpoint average": 39
+  },
+  "method": "Internal missing cells use the unweighted mean of nearest published endpoints. No annual rows for 2001-2015. Brazil and UAE missing 2025 cells use OLS regressions on published 2020-2024 values, bounded percentages and nonnegative counts. Forecast sector shares normalised to sum to 100 per country and sex. Other leading/trailing gaps remain missing.",
+  "caveats": [
+    "China: first indicator is employed persons / national population, not labour force / population aged 15+. Unemployment is urban surveyed unemployment.",
+    "Russia: population ages 15-72 before 2017, ages 15+ since 2017. Classification and census revisions affect comparability.",
+    "India: survey changes from 2018. PLFS July-June periods are reported by ending year through 2024. 2025 worker count is an official Jan-Dec estimate aged 15+.",
+    "Egypt female participation 2020 is 40.3 in the publication. Retained as printed, not corrected. Large changes may reflect source or coverage differences.",
+    "Brazil primary-industry row carries footnote 6 describing industrial activities. This appears inconsistent with the row heading. Values retained as printed.",
+    "Endpoint averaging across 2000 and 2018/2025 spans long gaps and survey changes. Filled values are user-requested estimates, not published observations.",
+    "The Ethiopia unemployment footnote prints an inverted formula. It was not used in calculations. Published rate values retained.",
+    "Sector shares retain source rounding and are not forced to sum to 100. All-missing series are not estimated.",
+    "Brazil and UAE: 2025 values are project regression forecasts using 2020-2024, not published observations. Forecast sector shares alone are normalised to 100.",
+    "UAE: the 2024 participation jump is retained in regression. Possible coverage or methodology changes remain unverified. Forecasts are provisional."
+  ]
+}

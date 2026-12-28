@@ -1,0 +1,287 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Within-country tourist-arrival recovery index,2019=100. Published national totals only. Separate adjacent-year segments prevent bridging missing years. National tourism definitions differ.",
+  "usermeta": {
+    "source": "BRICS Joint Statistical Publication2026, country tables15.2.1/2/5/7/8/9/10",
+    "course_references": [
+      "https://github.com/RDeconomist/RDeconomist.github.io/blob/main/charts/library/chartLine2.json",
+      "https://github.com/jhellingsdata/LSE-PP434/blob/main/weeks/week09/examples/interactive/DS9_05_input_text_filter.json"
+    ],
+    "adaptations": "Repeated mini charts through embed loop, national-total validation,2019 rebasing, missing-year segment breaks, shared scales and year/country controls. Observations injected locally."
+  },
+  "data": {
+    "name": "tourismRows"
+  },
+  "width": 200,
+  "height": 145,
+  "autosize": {
+    "type": "none",
+    "contains": "content"
+  },
+  "padding": {
+    "left": 30,
+    "right": 15,
+    "top": 8,
+    "bottom": 30
+  },
+  "params": [
+    {
+      "name": "tourismYear",
+      "value": 2025
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.year <= tourismYear"
+    }
+  ],
+  "encoding": {
+    "tooltip": [
+      {
+        "field": "country",
+        "type": "nominal",
+        "title": "Country"
+      },
+      {
+        "field": "year",
+        "type": "ordinal",
+        "title": "Year"
+      },
+      {
+        "field": "index",
+        "type": "quantitative",
+        "title": "Arrivals index (2019=100)",
+        "format": ".1f"
+      },
+      {
+        "field": "arrivals_million",
+        "type": "quantitative",
+        "title": "Arrivals (million visits)",
+        "format": ",.3f"
+      },
+      {
+        "field": "published_total",
+        "type": "quantitative",
+        "title": "Published total",
+        "format": ",.0f"
+      },
+      {
+        "field": "source_unit",
+        "type": "nominal",
+        "title": "Source unit"
+      },
+      {
+        "field": "table",
+        "type": "nominal",
+        "title": "Source table"
+      },
+      {
+        "field": "periodNote",
+        "type": "nominal",
+        "title": "Definition note"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "count",
+              "as": "n"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          4
+        ],
+        "color": "#829591",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "x": {
+          "value": 0
+        },
+        "x2": {
+          "value": {
+            "expr": "width"
+          }
+        },
+        "y": {
+          "datum": 100,
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              160
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": null,
+            "values": [
+              0,
+              50,
+              100,
+              150
+            ],
+            "gridColor": "#e9eeec",
+            "domain": false,
+            "tickSize": 0,
+            "labelPadding": 7
+          }
+        },
+        "tooltip": null
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.kind === 'segment'"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.5,
+        "color": "#168447"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              2019,
+              2025
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": null,
+            "values": [
+              2019,
+              2021,
+              2023,
+              2025
+            ],
+            "format": "d",
+            "grid": false,
+            "domain": false,
+            "tickSize": 0,
+            "labelPadding": 8
+          }
+        },
+        "y": {
+          "field": "index",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              160
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": null,
+            "values": [
+              0,
+              50,
+              100,
+              150
+            ],
+            "gridColor": "#e9eeec",
+            "domain": false,
+            "tickSize": 0,
+            "labelPadding": 7
+          }
+        },
+        "detail": {
+          "field": "segment"
+        },
+        "order": {
+          "field": "year"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.kind === 'point' && isValid(datum.index)"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 34,
+        "color": "#168447"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              2019,
+              2025
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": null,
+            "values": [
+              2019,
+              2021,
+              2023,
+              2025
+            ],
+            "format": "d",
+            "grid": false,
+            "domain": false,
+            "tickSize": 0,
+            "labelPadding": 8
+          }
+        },
+        "y": {
+          "field": "index",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              160
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": null,
+            "values": [
+              0,
+              50,
+              100,
+              150
+            ],
+            "gridColor": "#e9eeec",
+            "domain": false,
+            "tickSize": 0,
+            "labelPadding": 7
+          }
+        }
+      }
+    }
+  ],
+  "config": {
+    "background": "#ffffff",
+    "font": "Arial",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#667a80",
+      "labelFontSize": 10
+    }
+  }
+}

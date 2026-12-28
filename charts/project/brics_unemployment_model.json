@@ -1,0 +1,657 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Published unemployment and genuinely held-out historical predictions. Future model estimates are separate. Model training and forecasts use published input values only.",
+  "usermeta": {
+    "source": "BRICS Joint Statistical Publication2026, Tables3.1,5.1,14.1",
+    "course_reference": "https://github.com/jhellingsdata/LSE-PP434/blob/main/weeks/week10/notebooks/DS10_1_Supervised_LinReg1.ipynb",
+    "extensions": "Country effects, chronological nested validation, Ridge and lagged predictors are project adaptations. No extracted observations in this specification."
+  },
+  "autosize": {
+    "type": "fit-x",
+    "contains": "padding",
+    "resize": true
+  },
+  "data": {
+    "name": "modelSeries"
+  },
+  "width": 720,
+  "height": 310,
+  "padding": {
+    "left": 62,
+    "right": 22,
+    "top": 16,
+    "bottom": 40
+  },
+  "params": [
+    {
+      "name": "modelCountry",
+      "value": "Brazil"
+    },
+    {
+      "name": "modelName",
+      "value": "Lag regression"
+    },
+    {
+      "name": "modelDomain",
+      "value": [
+        0,
+        18
+      ]
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.country === modelCountry && (datum.model === modelName || datum.model === 'Observed')"
+    }
+  ],
+  "layer": [
+    {
+      "transform": [
+        {
+          "filter": "datum.kind === 'observed-line'"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#243f4a",
+        "strokeWidth": 2.5
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              2017,
+              2026
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": "Year",
+            "format": "d",
+            "tickMinStep": 1,
+            "values": [
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025,
+              2026
+            ],
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "scale": {
+            "domain": {
+              "expr": "modelDomain"
+            },
+            "nice": false
+          },
+          "axis": {
+            "title": "Unemployment rate (%)",
+            "format": ".1f",
+            "gridColor": "#e7eeec",
+            "domain": false
+          }
+        },
+        "detail": {
+          "field": "segment"
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Target year"
+          },
+          {
+            "field": "label",
+            "type": "nominal",
+            "title": "Status"
+          },
+          {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Rate (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "actual",
+            "type": "quantitative",
+            "title": "Published rate (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "absolute_error",
+            "type": "quantitative",
+            "title": "Absolute error (pp)",
+            "format": ".2f"
+          },
+          {
+            "field": "input_year",
+            "type": "ordinal",
+            "title": "Input year"
+          },
+          {
+            "field": "lag_inflation",
+            "type": "quantitative",
+            "title": "Previous inflation (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "lag_trade_balance",
+            "type": "quantitative",
+            "title": "Previous goods balance / total trade (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "train_end",
+            "type": "ordinal",
+            "title": "Training outcomes through"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.kind === 'forecast-line'"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#16847a",
+        "strokeWidth": 2,
+        "strokeDash": [
+          6,
+          4
+        ]
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              2017,
+              2026
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": "Year",
+            "format": "d",
+            "tickMinStep": 1,
+            "values": [
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025,
+              2026
+            ],
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "scale": {
+            "domain": {
+              "expr": "modelDomain"
+            },
+            "nice": false
+          },
+          "axis": {
+            "title": "Unemployment rate (%)",
+            "format": ".1f",
+            "gridColor": "#e7eeec",
+            "domain": false
+          }
+        },
+        "detail": {
+          "field": "segment"
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Target year"
+          },
+          {
+            "field": "label",
+            "type": "nominal",
+            "title": "Status"
+          },
+          {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Rate (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "actual",
+            "type": "quantitative",
+            "title": "Published rate (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "absolute_error",
+            "type": "quantitative",
+            "title": "Absolute error (pp)",
+            "format": ".2f"
+          },
+          {
+            "field": "input_year",
+            "type": "ordinal",
+            "title": "Input year"
+          },
+          {
+            "field": "lag_inflation",
+            "type": "quantitative",
+            "title": "Previous inflation (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "lag_trade_balance",
+            "type": "quantitative",
+            "title": "Previous goods balance / total trade (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "train_end",
+            "type": "ordinal",
+            "title": "Training outcomes through"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.kind === 'observed-point'"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "color": "#243f4a",
+        "size": 42
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              2017,
+              2026
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": "Year",
+            "format": "d",
+            "tickMinStep": 1,
+            "values": [
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025,
+              2026
+            ],
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "scale": {
+            "domain": {
+              "expr": "modelDomain"
+            },
+            "nice": false
+          },
+          "axis": {
+            "title": "Unemployment rate (%)",
+            "format": ".1f",
+            "gridColor": "#e7eeec",
+            "domain": false
+          }
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Target year"
+          },
+          {
+            "field": "label",
+            "type": "nominal",
+            "title": "Status"
+          },
+          {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Rate (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "actual",
+            "type": "quantitative",
+            "title": "Published rate (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "absolute_error",
+            "type": "quantitative",
+            "title": "Absolute error (pp)",
+            "format": ".2f"
+          },
+          {
+            "field": "input_year",
+            "type": "ordinal",
+            "title": "Input year"
+          },
+          {
+            "field": "lag_inflation",
+            "type": "quantitative",
+            "title": "Previous inflation (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "lag_trade_balance",
+            "type": "quantitative",
+            "title": "Previous goods balance / total trade (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "train_end",
+            "type": "ordinal",
+            "title": "Training outcomes through"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.kind === 'test-point'"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": false,
+        "strokeWidth": 2.2,
+        "color": "#d18425",
+        "size": 90
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              2017,
+              2026
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": "Year",
+            "format": "d",
+            "tickMinStep": 1,
+            "values": [
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025,
+              2026
+            ],
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "scale": {
+            "domain": {
+              "expr": "modelDomain"
+            },
+            "nice": false
+          },
+          "axis": {
+            "title": "Unemployment rate (%)",
+            "format": ".1f",
+            "gridColor": "#e7eeec",
+            "domain": false
+          }
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Target year"
+          },
+          {
+            "field": "label",
+            "type": "nominal",
+            "title": "Status"
+          },
+          {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Rate (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "actual",
+            "type": "quantitative",
+            "title": "Published rate (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "absolute_error",
+            "type": "quantitative",
+            "title": "Absolute error (pp)",
+            "format": ".2f"
+          },
+          {
+            "field": "input_year",
+            "type": "ordinal",
+            "title": "Input year"
+          },
+          {
+            "field": "lag_inflation",
+            "type": "quantitative",
+            "title": "Previous inflation (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "lag_trade_balance",
+            "type": "quantitative",
+            "title": "Previous goods balance / total trade (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "train_end",
+            "type": "ordinal",
+            "title": "Training outcomes through"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.kind === 'forecast-point'"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "shape": "triangle-up",
+        "filled": true,
+        "color": "#16847a",
+        "size": 150
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              2017,
+              2026
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": "Year",
+            "format": "d",
+            "tickMinStep": 1,
+            "values": [
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2022,
+              2023,
+              2024,
+              2025,
+              2026
+            ],
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "scale": {
+            "domain": {
+              "expr": "modelDomain"
+            },
+            "nice": false
+          },
+          "axis": {
+            "title": "Unemployment rate (%)",
+            "format": ".1f",
+            "gridColor": "#e7eeec",
+            "domain": false
+          }
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Target year"
+          },
+          {
+            "field": "label",
+            "type": "nominal",
+            "title": "Status"
+          },
+          {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Rate (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "actual",
+            "type": "quantitative",
+            "title": "Published rate (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "absolute_error",
+            "type": "quantitative",
+            "title": "Absolute error (pp)",
+            "format": ".2f"
+          },
+          {
+            "field": "input_year",
+            "type": "ordinal",
+            "title": "Input year"
+          },
+          {
+            "field": "lag_inflation",
+            "type": "quantitative",
+            "title": "Previous inflation (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "lag_trade_balance",
+            "type": "quantitative",
+            "title": "Previous goods balance / total trade (%)",
+            "format": ".2f"
+          },
+          {
+            "field": "train_end",
+            "type": "ordinal",
+            "title": "Training outcomes through"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "font": "Arial",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "titleFontWeight": "normal",
+      "labelColor": "#4b626b",
+      "titleColor": "#4b626b"
+    }
+  }
+}

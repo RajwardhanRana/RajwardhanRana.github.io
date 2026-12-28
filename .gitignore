@@ -1,0 +1,14 @@
+# Only the JSON inputs required by the published BRICS charts are public.
+# Keep PDFs, raw CSVs, intermediate audits and other outputs local.
+/data/project/*
+!/data/project/labour.json
+!/data/project/provenance.json
+!/data/project/inflation.json
+!/data/project/economy.json
+!/data/project/trade.json
+!/data/project/tourism.json
+!/data/project/unemployment_model.json
+
+# Guard against accidentally restoring local PDF extraction files here.
+/scripts/build_project_labour.py
+/scripts/requirements-project.txt

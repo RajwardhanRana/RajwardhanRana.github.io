@@ -1,0 +1,882 @@
+[
+  {
+    "country":"Brazil",
+    "year":2000,
+    "gdp_per_capita":3751.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,751"
+  },
+  {
+    "country":"Brazil",
+    "year":2016,
+    "gdp_per_capita":8812.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"8,812"
+  },
+  {
+    "country":"Brazil",
+    "year":2017,
+    "gdp_per_capita":10055.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"10,055"
+  },
+  {
+    "country":"Brazil",
+    "year":2018,
+    "gdp_per_capita":9281.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"9,281"
+  },
+  {
+    "country":"Brazil",
+    "year":2019,
+    "gdp_per_capita":9010.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"9,010"
+  },
+  {
+    "country":"Brazil",
+    "year":2020,
+    "gdp_per_capita":7057.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"7,057"
+  },
+  {
+    "country":"Brazil",
+    "year":2021,
+    "gdp_per_capita":7951.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"7,951"
+  },
+  {
+    "country":"Brazil",
+    "year":2022,
+    "gdp_per_capita":9256.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"9,256"
+  },
+  {
+    "country":"Brazil",
+    "year":2023,
+    "gdp_per_capita":10350.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"10,350"
+  },
+  {
+    "country":"Brazil",
+    "year":2024,
+    "gdp_per_capita":10251.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"10,251"
+  },
+  {
+    "country":"Brazil",
+    "year":2025,
+    "gdp_per_capita":10681.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"10,681"
+  },
+  {
+    "country":"China",
+    "year":2000,
+    "gdp_per_capita":969.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"969"
+  },
+  {
+    "country":"China",
+    "year":2016,
+    "gdp_per_capita":8258.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"8,258"
+  },
+  {
+    "country":"China",
+    "year":2017,
+    "gdp_per_capita":8989.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"8,989"
+  },
+  {
+    "country":"China",
+    "year":2018,
+    "gdp_per_capita":10083.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"10,083"
+  },
+  {
+    "country":"China",
+    "year":2019,
+    "gdp_per_capita":10358.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"10,358"
+  },
+  {
+    "country":"China",
+    "year":2020,
+    "gdp_per_capita":10632.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"10,632"
+  },
+  {
+    "country":"China",
+    "year":2021,
+    "gdp_per_capita":12882.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"12,882"
+  },
+  {
+    "country":"China",
+    "year":2022,
+    "gdp_per_capita":12992.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"12,992"
+  },
+  {
+    "country":"China",
+    "year":2023,
+    "gdp_per_capita":13020.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"13,020"
+  },
+  {
+    "country":"China",
+    "year":2024,
+    "gdp_per_capita":13435.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"13,435"
+  },
+  {
+    "country":"China",
+    "year":2025,
+    "gdp_per_capita":13953.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"13,953(P)"
+  },
+  {
+    "country":"Egypt",
+    "year":2000,
+    "gdp_per_capita":null,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"Egypt",
+    "year":2016,
+    "gdp_per_capita":3627.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,627"
+  },
+  {
+    "country":"Egypt",
+    "year":2017,
+    "gdp_per_capita":2465.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"2,465"
+  },
+  {
+    "country":"Egypt",
+    "year":2018,
+    "gdp_per_capita":2708.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"2,708"
+  },
+  {
+    "country":"Egypt",
+    "year":2019,
+    "gdp_per_capita":3215.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,215"
+  },
+  {
+    "country":"Egypt",
+    "year":2020,
+    "gdp_per_capita":3794.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,794"
+  },
+  {
+    "country":"Egypt",
+    "year":2021,
+    "gdp_per_capita":4148.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"4,148"
+  },
+  {
+    "country":"Egypt",
+    "year":2022,
+    "gdp_per_capita":4587.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"4,587"
+  },
+  {
+    "country":"Egypt",
+    "year":2023,
+    "gdp_per_capita":3742.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,742"
+  },
+  {
+    "country":"Egypt",
+    "year":2024,
+    "gdp_per_capita":3576.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,576"
+  },
+  {
+    "country":"Egypt",
+    "year":2025,
+    "gdp_per_capita":3383.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,383"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2000,
+    "gdp_per_capita":135.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"135"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2016,
+    "gdp_per_capita":815.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"815"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2017,
+    "gdp_per_capita":876.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"876"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2018,
+    "gdp_per_capita":882.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"882"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2019,
+    "gdp_per_capita":982.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"982"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2020,
+    "gdp_per_capita":1079.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"1,079"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2021,
+    "gdp_per_capita":1092.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"1,092"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2022,
+    "gdp_per_capita":1218.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"1,218"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2023,
+    "gdp_per_capita":1549.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"1,549"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2024,
+    "gdp_per_capita":1942.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"1,942"
+  },
+  {
+    "country":"Ethiopia",
+    "year":2025,
+    "gdp_per_capita":1144.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"1,144"
+  },
+  {
+    "country":"India",
+    "year":2000,
+    "gdp_per_capita":null,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"India",
+    "year":2016,
+    "gdp_per_capita":null,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"India",
+    "year":2017,
+    "gdp_per_capita":null,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"India",
+    "year":2018,
+    "gdp_per_capita":null,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"India",
+    "year":2019,
+    "gdp_per_capita":null,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"India",
+    "year":2020,
+    "gdp_per_capita":null,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"India",
+    "year":2021,
+    "gdp_per_capita":null,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"India",
+    "year":2022,
+    "gdp_per_capita":2350.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"2,350"
+  },
+  {
+    "country":"India",
+    "year":2023,
+    "gdp_per_capita":2509.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"2,509"
+  },
+  {
+    "country":"India",
+    "year":2024,
+    "gdp_per_capita":2671.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"2,671"
+  },
+  {
+    "country":"India",
+    "year":2025,
+    "gdp_per_capita":2761.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"2,761"
+  },
+  {
+    "country":"Indonesia",
+    "year":2000,
+    "gdp_per_capita":782.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"782"
+  },
+  {
+    "country":"Indonesia",
+    "year":2016,
+    "gdp_per_capita":3604.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,604"
+  },
+  {
+    "country":"Indonesia",
+    "year":2017,
+    "gdp_per_capita":3877.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,877"
+  },
+  {
+    "country":"Indonesia",
+    "year":2018,
+    "gdp_per_capita":3927.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,927"
+  },
+  {
+    "country":"Indonesia",
+    "year":2019,
+    "gdp_per_capita":4193.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"4,193"
+  },
+  {
+    "country":"Indonesia",
+    "year":2020,
+    "gdp_per_capita":3927.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,927"
+  },
+  {
+    "country":"Indonesia",
+    "year":2021,
+    "gdp_per_capita":4351.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"4,351"
+  },
+  {
+    "country":"Indonesia",
+    "year":2022,
+    "gdp_per_capita":4785.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"4,785"
+  },
+  {
+    "country":"Indonesia",
+    "year":2023,
+    "gdp_per_capita":4920.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"4,920"
+  },
+  {
+    "country":"Indonesia",
+    "year":2024,
+    "gdp_per_capita":4960.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"4,960"
+  },
+  {
+    "country":"Indonesia",
+    "year":2025,
+    "gdp_per_capita":5083.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"5,083"
+  },
+  {
+    "country":"Iran",
+    "year":2000,
+    "gdp_per_capita":null,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"Iran",
+    "year":2016,
+    "gdp_per_capita":192.0,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"192"
+  },
+  {
+    "country":"Iran",
+    "year":2017,
+    "gdp_per_capita":227.0,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"227"
+  },
+  {
+    "country":"Iran",
+    "year":2018,
+    "gdp_per_capita":324.0,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"324"
+  },
+  {
+    "country":"Iran",
+    "year":2019,
+    "gdp_per_capita":432.0,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"432"
+  },
+  {
+    "country":"Iran",
+    "year":2020,
+    "gdp_per_capita":638.0,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"638"
+  },
+  {
+    "country":"Iran",
+    "year":2021,
+    "gdp_per_capita":1068.0,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"1,068"
+  },
+  {
+    "country":"Iran",
+    "year":2022,
+    "gdp_per_capita":1613.0,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"1,613"
+  },
+  {
+    "country":"Iran",
+    "year":2023,
+    "gdp_per_capita":2177.0,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"2,177"
+  },
+  {
+    "country":"Iran",
+    "year":2024,
+    "gdp_per_capita":2920.0,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"2,920"
+  },
+  {
+    "country":"Iran",
+    "year":2025,
+    "gdp_per_capita":4292.0,
+    "gdp_unit":"million Iranian rial",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"4,292"
+  },
+  {
+    "country":"Russia",
+    "year":2000,
+    "gdp_per_capita":1772.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"1772"
+  },
+  {
+    "country":"Russia",
+    "year":2016,
+    "gdp_per_capita":8684.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"8684"
+  },
+  {
+    "country":"Russia",
+    "year":2017,
+    "gdp_per_capita":10661.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"10661"
+  },
+  {
+    "country":"Russia",
+    "year":2018,
+    "gdp_per_capita":11235.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"11235"
+  },
+  {
+    "country":"Russia",
+    "year":2019,
+    "gdp_per_capita":11449.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"11449"
+  },
+  {
+    "country":"Russia",
+    "year":2020,
+    "gdp_per_capita":10131.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"10131"
+  },
+  {
+    "country":"Russia",
+    "year":2021,
+    "gdp_per_capita":12426.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"12426"
+  },
+  {
+    "country":"Russia",
+    "year":2022,
+    "gdp_per_capita":15864.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"15864"
+  },
+  {
+    "country":"Russia",
+    "year":2023,
+    "gdp_per_capita":14070.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"14070"
+  },
+  {
+    "country":"Russia",
+    "year":2024,
+    "gdp_per_capita":14976.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"14976"
+  },
+  {
+    "country":"Russia",
+    "year":2025,
+    "gdp_per_capita":null,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"South Africa",
+    "year":2000,
+    "gdp_per_capita":3466.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"3,466"
+  },
+  {
+    "country":"South Africa",
+    "year":2016,
+    "gdp_per_capita":5765.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"5,765"
+  },
+  {
+    "country":"South Africa",
+    "year":2017,
+    "gdp_per_capita":6697.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"6,697"
+  },
+  {
+    "country":"South Africa",
+    "year":2018,
+    "gdp_per_capita":6997.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"6,997"
+  },
+  {
+    "country":"South Africa",
+    "year":2019,
+    "gdp_per_capita":6630.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"6,630"
+  },
+  {
+    "country":"South Africa",
+    "year":2020,
+    "gdp_per_capita":5675.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"5,675"
+  },
+  {
+    "country":"South Africa",
+    "year":2021,
+    "gdp_per_capita":6979.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"6,979"
+  },
+  {
+    "country":"South Africa",
+    "year":2022,
+    "gdp_per_capita":6703.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"6,703"
+  },
+  {
+    "country":"South Africa",
+    "year":2023,
+    "gdp_per_capita":6220.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"6,220"
+  },
+  {
+    "country":"South Africa",
+    "year":2024,
+    "gdp_per_capita":6479.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"6,479"
+  },
+  {
+    "country":"South Africa",
+    "year":2025,
+    "gdp_per_capita":6844.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"6,844"
+  },
+  {
+    "country":"UAE",
+    "year":2000,
+    "gdp_per_capita":null,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"…"
+  },
+  {
+    "country":"UAE",
+    "year":2016,
+    "gdp_per_capita":42268.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"42,268"
+  },
+  {
+    "country":"UAE",
+    "year":2017,
+    "gdp_per_capita":43681.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"43,681"
+  },
+  {
+    "country":"UAE",
+    "year":2018,
+    "gdp_per_capita":47134.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"47,134"
+  },
+  {
+    "country":"UAE",
+    "year":2019,
+    "gdp_per_capita":46271.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"46,271"
+  },
+  {
+    "country":"UAE",
+    "year":2020,
+    "gdp_per_capita":37801.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"37,801"
+  },
+  {
+    "country":"UAE",
+    "year":2021,
+    "gdp_per_capita":43154.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"43,154"
+  },
+  {
+    "country":"UAE",
+    "year":2022,
+    "gdp_per_capita":49932.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"49,932"
+  },
+  {
+    "country":"UAE",
+    "year":2023,
+    "gdp_per_capita":49109.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"49,109"
+  },
+  {
+    "country":"UAE",
+    "year":2024,
+    "gdp_per_capita":52685.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"52,685"
+  },
+  {
+    "country":"UAE",
+    "year":2025,
+    "gdp_per_capita":54151.0,
+    "gdp_unit":"current US$",
+    "gdp_printed_page":75,
+    "gdp_raw_cell":"54,151"
+  }
+]

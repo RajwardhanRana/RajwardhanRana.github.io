@@ -1,0 +1,817 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "BRICS labour data. Adapted from Richard Davies chartLine2.json and PP434 Week 9 parameter/filter, hover selection and checkbox examples. Original project-specific additions: status layers, flagged end labels and country/sex controls. Forecasts are provisional.",
+  "usermeta": {
+    "course_references": [
+      "https://github.com/RDeconomist/RDeconomist.github.io/blob/main/charts/library/chartLine2.json",
+      "https://github.com/jhellingsdata/LSE-PP434/blob/main/weeks/week09/examples/interactive/DS9_05_input_text_filter.json",
+      "https://github.com/jhellingsdata/LSE-PP434/blob/main/weeks/week09/examples/interactive/DS9_09_hover_select.json",
+      "https://github.com/jhellingsdata/LSE-PP434/blob/main/weeks/week09/examples/interactive/DS9_10_checkbox.json"
+    ],
+    "notes": "HTML controls update Vega parameter signals. All lines, axes, point symbols, flag images and leader rules are Vega-Lite marks. Endpoint label spacing is prepared in JavaScript. Python handles source extraction and estimation."
+  },
+  "width": 610,
+  "height": 410,
+  "padding": {
+    "left": 50,
+    "right": 140,
+    "top": 24,
+    "bottom": 45
+  },
+  "autosize": {
+    "type": "none",
+    "contains": "content"
+  },
+  "data": {
+    "name": "labour"
+  },
+  "params": [
+    {
+      "name": "currentIndicator",
+      "value": "participation"
+    },
+    {
+      "name": "currentSex",
+      "value": "Total"
+    },
+    {
+      "name": "includeAverages",
+      "value": true
+    },
+    {
+      "name": "includeForecasts",
+      "value": true
+    },
+    {
+      "name": "selectedCountries",
+      "value": [
+        "Brazil",
+        "China",
+        "Egypt",
+        "India",
+        "Indonesia",
+        "Iran",
+        "Russia",
+        "South Africa",
+        "UAE"
+      ]
+    },
+    {
+      "name": "yDomain",
+      "value": [
+        35,
+        85
+      ]
+    },
+    {
+      "name": "yTicks",
+      "value": [
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85
+      ]
+    },
+    {
+      "name": "xTicks",
+      "value": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "name": "unitTitle",
+      "value": "Percentage (%)"
+    },
+    {
+      "name": "showCountryNames",
+      "value": true
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.year >= 2016 && datum.year <= 2025"
+    },
+    {
+      "filter": "datum.country !== 'Ethiopia'"
+    },
+    {
+      "filter": "datum.indicator === currentIndicator && datum.sex === currentSex"
+    },
+    {
+      "filter": "!(currentIndicator === 'employment' && datum.country === 'India')"
+    },
+    {
+      "filter": "indexof(selectedCountries, datum.country) >= 0"
+    },
+    {
+      "calculate": "((datum.status === 'Endpoint average' && !includeAverages) || (datum.status === 'Regression forecast' && !includeForecasts)) ? null : datum.value",
+      "as": "plotValue"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          2016,
+          2025
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "axis": {
+        "title": "Year",
+        "values": {
+          "expr": "xTicks"
+        },
+        "format": "d",
+        "grid": false,
+        "labelAngle": 0,
+        "labelFlush": false
+      }
+    },
+    "y": {
+      "field": "plotValue",
+      "type": "quantitative",
+      "scale": {
+        "domain": {
+          "expr": "yDomain"
+        },
+        "nice": false,
+        "zero": false
+      },
+      "axis": {
+        "title": {
+          "expr": "unitTitle"
+        },
+        "values": {
+          "expr": "yTicks"
+        },
+        "format": ",.0f",
+        "grid": true
+      }
+    },
+    "color": {
+      "field": "country",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Brazil",
+          "China",
+          "Egypt",
+          "India",
+          "Indonesia",
+          "Iran",
+          "Russia",
+          "South Africa",
+          "UAE"
+        ],
+        "range": [
+          "#168447",
+          "#d52832",
+          "#202020",
+          "#ed7d16",
+          "#168e9d",
+          "#a7448c",
+          "#306fc0",
+          "#7954ad",
+          "#7b4e2c"
+        ]
+      },
+      "legend": null
+    },
+    "opacity": {
+      "condition": {
+        "param": "hoverCountry",
+        "value": 1
+      },
+      "value": 0.17
+    }
+  },
+  "layer": [
+    {
+      "name": "lineHit",
+      "params": [
+        {
+          "name": "hoverCountry",
+          "select": {
+            "type": "point",
+            "fields": [
+              "country"
+            ],
+            "on": "pointerover",
+            "clear": "pointerout"
+          }
+        }
+      ],
+      "transform": [
+        {
+          "window": [
+            {
+              "op": "lag",
+              "field": "plotValue",
+              "as": "previousValue"
+            },
+            {
+              "op": "lag",
+              "field": "year",
+              "as": "previousYear"
+            },
+            {
+              "op": "lag",
+              "field": "status",
+              "as": "previousStatus"
+            }
+          ],
+          "sort": [
+            {
+              "field": "year",
+              "order": "ascending"
+            }
+          ],
+          "groupby": [
+            "country"
+          ]
+        },
+        {
+          "filter": "isValid(datum.plotValue) && isValid(datum.previousValue)"
+        },
+        {
+          "calculate": "datum.country + '-' + datum.year",
+          "as": "segmentId"
+        },
+        {
+          "calculate": "datum.status !== 'Observed' || datum.previousStatus !== 'Observed' || datum.year-datum.previousYear > 1 ? 'Estimated' : 'Published'",
+          "as": "segmentType"
+        },
+        {
+          "calculate": "[datum.year, datum.previousYear]",
+          "as": "segmentYears"
+        },
+        {
+          "calculate": "[datum.plotValue, datum.previousValue]",
+          "as": "segmentValues"
+        },
+        {
+          "flatten": [
+            "segmentYears",
+            "segmentValues"
+          ],
+          "as": [
+            "lineYear",
+            "lineValue"
+          ]
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "strokeWidth": 12,
+        "stroke": "transparent",
+        "aria": false
+      },
+      "encoding": {
+        "x": {
+          "field": "lineYear",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "lineValue",
+          "type": "quantitative"
+        },
+        "detail": {
+          "field": "segmentId",
+          "type": "nominal"
+        },
+        "order": {
+          "field": "lineYear",
+          "type": "quantitative"
+        },
+        "strokeDash": {
+          "field": "segmentType",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Published",
+              "Estimated"
+            ],
+            "range": [
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "legend": null
+        }
+      }
+    },
+    {
+      "name": "countryLines",
+      "transform": [
+        {
+          "window": [
+            {
+              "op": "lag",
+              "field": "plotValue",
+              "as": "previousValue"
+            },
+            {
+              "op": "lag",
+              "field": "year",
+              "as": "previousYear"
+            },
+            {
+              "op": "lag",
+              "field": "status",
+              "as": "previousStatus"
+            }
+          ],
+          "sort": [
+            {
+              "field": "year",
+              "order": "ascending"
+            }
+          ],
+          "groupby": [
+            "country"
+          ]
+        },
+        {
+          "filter": "isValid(datum.plotValue) && isValid(datum.previousValue)"
+        },
+        {
+          "calculate": "datum.country + '-' + datum.year",
+          "as": "segmentId"
+        },
+        {
+          "calculate": "datum.status !== 'Observed' || datum.previousStatus !== 'Observed' || datum.year-datum.previousYear > 1 ? 'Estimated' : 'Published'",
+          "as": "segmentType"
+        },
+        {
+          "calculate": "[datum.year, datum.previousYear]",
+          "as": "segmentYears"
+        },
+        {
+          "calculate": "[datum.plotValue, datum.previousValue]",
+          "as": "segmentValues"
+        },
+        {
+          "flatten": [
+            "segmentYears",
+            "segmentValues"
+          ],
+          "as": [
+            "lineYear",
+            "lineValue"
+          ]
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.1,
+        "aria": false
+      },
+      "encoding": {
+        "x": {
+          "field": "lineYear",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "lineValue",
+          "type": "quantitative"
+        },
+        "detail": {
+          "field": "segmentId",
+          "type": "nominal"
+        },
+        "order": {
+          "field": "lineYear",
+          "type": "quantitative"
+        },
+        "strokeDash": {
+          "field": "segmentType",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Published",
+              "Estimated"
+            ],
+            "range": [
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "legend": null
+        }
+      }
+    },
+    {
+      "name": "publishedPoints",
+      "transform": [
+        {
+          "filter": "isValid(datum.plotValue) && datum.status === 'Observed'"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 25,
+        "stroke": "white",
+        "strokeWidth": 0.6
+      },
+      "encoding": {
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "sex",
+            "type": "nominal",
+            "title": "Sex"
+          },
+          {
+            "field": "plotValue",
+            "type": "quantitative",
+            "title": "Value",
+            "format": ",.2f"
+          },
+          {
+            "field": "unit",
+            "type": "nominal",
+            "title": "Unit"
+          },
+          {
+            "field": "status",
+            "type": "nominal",
+            "title": "Status"
+          },
+          {
+            "field": "estimation",
+            "type": "nominal",
+            "title": "Estimation details"
+          }
+        ],
+        "description": {
+          "field": "accessibleLabel"
+        }
+      }
+    },
+    {
+      "name": "estimatedPoints",
+      "transform": [
+        {
+          "filter": "isValid(datum.plotValue) && datum.status !== 'Observed'"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "fill": "white",
+        "strokeWidth": 1.7,
+        "size": 80
+      },
+      "encoding": {
+        "stroke": {
+          "field": "country",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Brazil",
+              "China",
+              "Egypt",
+              "India",
+              "Indonesia",
+              "Iran",
+              "Russia",
+              "South Africa",
+              "UAE"
+            ],
+            "range": [
+              "#168447",
+              "#d52832",
+              "#202020",
+              "#ed7d16",
+              "#168e9d",
+              "#a7448c",
+              "#306fc0",
+              "#7954ad",
+              "#7b4e2c"
+            ]
+          },
+          "legend": null
+        },
+        "shape": {
+          "field": "status",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Endpoint average",
+              "Regression forecast"
+            ],
+            "range": [
+              "diamond",
+              "triangle-up"
+            ]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "sex",
+            "type": "nominal",
+            "title": "Sex"
+          },
+          {
+            "field": "plotValue",
+            "type": "quantitative",
+            "title": "Value",
+            "format": ",.2f"
+          },
+          {
+            "field": "unit",
+            "type": "nominal",
+            "title": "Unit"
+          },
+          {
+            "field": "status",
+            "type": "nominal",
+            "title": "Status"
+          },
+          {
+            "field": "estimation",
+            "type": "nominal",
+            "title": "Estimation details"
+          }
+        ],
+        "description": {
+          "field": "accessibleLabel"
+        }
+      }
+    },
+    {
+      "name": "endLeaders",
+      "data": {
+        "name": "endpoints"
+      },
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 0.9,
+        "aria": false
+      },
+      "encoding": {
+        "x2": {
+          "value": {
+            "expr": "width + 12"
+          }
+        },
+        "y2": {
+          "field": "labelValue"
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "sex",
+            "type": "nominal",
+            "title": "Sex"
+          },
+          {
+            "field": "plotValue",
+            "type": "quantitative",
+            "title": "Value",
+            "format": ",.2f"
+          },
+          {
+            "field": "unit",
+            "type": "nominal",
+            "title": "Unit"
+          },
+          {
+            "field": "status",
+            "type": "nominal",
+            "title": "Status"
+          },
+          {
+            "field": "estimation",
+            "type": "nominal",
+            "title": "Estimation details"
+          }
+        ]
+      }
+    },
+    {
+      "name": "endFlags",
+      "data": {
+        "name": "endpoints"
+      },
+      "mark": {
+        "type": "image",
+        "width": 24,
+        "height": 18,
+        "align": "left",
+        "baseline": "middle"
+      },
+      "encoding": {
+        "x": {
+          "value": {
+            "expr": "width + 18"
+          }
+        },
+        "y": {
+          "field": "labelValue",
+          "type": "quantitative"
+        },
+        "url": {
+          "field": "flagUrl",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "sex",
+            "type": "nominal",
+            "title": "Sex"
+          },
+          {
+            "field": "plotValue",
+            "type": "quantitative",
+            "title": "Value",
+            "format": ",.2f"
+          },
+          {
+            "field": "unit",
+            "type": "nominal",
+            "title": "Unit"
+          },
+          {
+            "field": "status",
+            "type": "nominal",
+            "title": "Status"
+          },
+          {
+            "field": "estimation",
+            "type": "nominal",
+            "title": "Estimation details"
+          }
+        ],
+        "description": {
+          "field": "accessibleLabel"
+        }
+      }
+    },
+    {
+      "name": "endNames",
+      "data": {
+        "name": "endpoints"
+      },
+      "transform": [
+        {
+          "filter": "showCountryNames"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "middle",
+        "fontSize": 11,
+        "fontWeight": 600
+      },
+      "encoding": {
+        "x": {
+          "value": {
+            "expr": "width + 50"
+          }
+        },
+        "y": {
+          "field": "labelValue",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "country"
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "type": "nominal",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "sex",
+            "type": "nominal",
+            "title": "Sex"
+          },
+          {
+            "field": "plotValue",
+            "type": "quantitative",
+            "title": "Value",
+            "format": ",.2f"
+          },
+          {
+            "field": "unit",
+            "type": "nominal",
+            "title": "Unit"
+          },
+          {
+            "field": "status",
+            "type": "nominal",
+            "title": "Status"
+          },
+          {
+            "field": "estimation",
+            "type": "nominal",
+            "title": "Estimation details"
+          }
+        ],
+        "description": {
+          "field": "accessibleLabel"
+        }
+      }
+    }
+  ],
+  "config": {
+    "background": "white",
+    "font": "Arial",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 11,
+      "labelColor": "#62717a",
+      "labelPadding": 8,
+      "titleColor": "#53646d",
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "titlePadding": 12,
+      "gridColor": "#e2e8e7",
+      "gridOpacity": 0.8
+    }
+  }
+}

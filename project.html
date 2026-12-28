@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BRICS labour markets | Rajwardhan Rana</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project.css?v=unemployment-model-1">
+  <script src="assets/vendor/vega.min.js" defer></script>
+  <script src="assets/vendor/vega-lite.min.js" defer></script>
+  <script src="assets/vendor/vega-embed.min.js" defer></script>
+  <script src="project.js?v=labour-vegalite-1" defer></script>
+  <script src="project-gender-gap.js?v=gender-gap-1" defer></script>
+  <script src="project-sector-mix.js?v=sector-mix-1" defer></script>
+  <script src="project-inflation.js?v=inflation-index-eight-1" defer></script>
+  <script src="project-economy-bubbles.js?v=economy-ranked-bars-1" defer></script>
+  <script src="project-trade-balance.js?v=trade-balance-1" defer></script>
+  <script src="project-tourism-recovery.js?v=tourism-recovery-1" defer></script>
+  <script src="project-unemployment.js?v=unemployment-model-1" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to chart</a>
+<div class="page-shell project-shell">
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Rajwardhan Rana<span>Data Visualisation for Policymaking</span></a>
+    <nav aria-label="Navigation"><a href="project.html" aria-current="page">Project</a><a href="portfolio.html">Portfolio</a><a href="https://github.com/RajwardhanRana/RajwardhanRana.github.io">GitHub</a></nav>
+  </header>
+  <main id="main">
+    <div class="project-intro"><p class="eyebrow">BRICS Joint Statistical Publication 2026</p><h1>Labour markets<br>across BRICS</h1><p class="project-subtitle">9 countries · 6 indicators · 2016–2025</p><div class="chart-links"><a href="https://colab.research.google.com/drive/1VuD-ZG4dg8MVY7fu0bjA_1_q5TGuLiQm?usp=sharing" target="_blank" rel="noopener noreferrer">Open Colab: PDF extraction and data cleaning</a></div></div>
+    <section class="labour-card" aria-labelledby="chart-title">
+      <div class="card-top"><p class="eyebrow">01 / Labour force</p><span class="table-tag">Table 3.1 · pp. 51–54</span></div>
+      <div class="controls">
+        <label class="indicator-control">Indicator<select id="indicator">
+          <option value="participation">Share of labour force to population 15 years and over (%)</option>
+          <option value="primary">Share of employed persons in primary industry to total employed persons (%)</option>
+          <option value="secondary">Share of employed persons in secondary industry to total employed persons (%)</option>
+          <option value="tertiary">Share of employed persons in tertiary industry to total employed persons (%)</option>
+          <option value="unemployment">Unemployment rate (%)</option>
+          <option value="employment">Employed population (million persons)</option>
+        </select></label>
+        <div class="secondary-controls"><div><span class="control-label" id="sex-label">Population</span><div class="segmented" role="group" aria-labelledby="sex-label"><button type="button" data-sex="Total" aria-pressed="true">Total</button><button type="button" data-sex="Male" aria-pressed="false">Male</button><button type="button" data-sex="Female" aria-pressed="false">Female</button></div></div>
+        <div><span class="control-label">Years</span><span>2016–2025</span></div>
+        <label class="check-control"><input id="estimates" type="checkbox" checked><svg class="control-symbol" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2 12 7 7 12 2 7Z"/></svg> Include endpoint averages</label>
+        <label class="check-control"><input id="forecasts" type="checkbox" checked><svg class="control-symbol" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2 12 11 2 11Z"/></svg> Include 2025 regression forecasts</label></div>
+      </div>
+      <p id="sex-note" class="sex-note"></p>
+      <div class="plot-heading"><h2 id="chart-title">Share of labour force to population 15 years and over</h2><p id="chart-subtitle">Total · Percentage (%)</p></div>
+      <div class="chart-key"><span><i class="key-dot"></i>Published value</span><span><i class="key-diamond"></i>Endpoint average</span><span><i class="key-triangle"></i>2025 regression forecast</span><span><i class="key-dash"></i>Estimated endpoint or nonannual gap</span></div>
+      <p class="flag-guide">Flags identify each country’s latest available value. Hover over a line or flag to highlight that country.</p>
+      <div id="plot" class="labour-plot"><p class="loading">Loading chart…</p></div>
+      <p id="empty-chart" class="flag-guide" hidden>No visible data. Select a country below.</p>
+      <p class="flag-guide">Click the flags below to show or hide individual countries.</p>
+      <div id="legend" class="country-legend" role="group" aria-label="Country visibility"></div>
+      <div class="availability"><p id="availability" aria-live="polite"></p><button id="reset" type="button">Show all countries</button></div>
+      <div class="chart-notes project-notes"><p><strong>Source:</strong> BRICS Joint Statistical Publication 2026, Table 3.1. Displayed years: 2016–2025. Employment uses <strong>million persons</strong>. Other indicators use percentages.</p><p><strong>Internal gaps:</strong> the mean of the nearest published values before and after each gap. Original 2000 values remain available as averaging endpoints.</p><p><strong>2025 forecasts:</strong> Brazil and UAE only. Separate linear regressions on five published annual values, 2020–2024. Hollow triangles and dashed final segments show forecasts. Percentage estimates bounded to 0–100. Forecast sector shares adjusted to total 100% within each sex. Other leading and trailing gaps remain blank.</p><p><strong>Forecast checks:</strong> rolling predictions for 2022–2024, using the preceding five years. Regression has lower mean absolute error than carry-forward in 3 of 28 series. UAE’s 2024 participation jump remains unverified. Forecasts are provisional model estimates, not official 2025 observations.</p><p id="active-caveat"></p></div>
+      <details class="technical"><summary>Source definitions and data checks</summary><ul id="caveats"></ul><p>Published source values are retained, including Egypt’s female participation rate of 40.3% in 2020. No values are corrected or inferred from other indicators. Sector shares use the published denominator for each sex.</p><p id="data-counts"></p></details>
+      <details class="technical"><summary>View selected data</summary><div class="data-scroll"><table id="data-table"><caption id="table-caption"></caption><thead><tr><th scope="col">Country</th><th scope="col">Year</th><th scope="col">Value</th><th scope="col">Status</th><th scope="col">Estimation details</th></tr></thead><tbody></tbody></table></div></details>
+      <div class="chart-links"><a href="charts/project/brics_labour.json">Vega-Lite JSON</a><a href="docs/project-course-references.md">Course code references</a><a href="https://colab.research.google.com/drive/1VuD-ZG4dg8MVY7fu0bjA_1_q5TGuLiQm?usp=sharing">PDF extraction notebook</a></div>
+      <p id="error" role="alert" hidden></p>
+    </section>
+    <section id="gender-gap" class="labour-card gender-gap-card" aria-labelledby="gap-title">
+      <div class="card-top"><p class="eyebrow">02 / Gender participation gap</p><span class="table-tag">Table 3.1 · pp. 51, 55</span></div>
+      <div class="plot-heading gap-heading"><h2 id="gap-title">Female and male labour force participation</h2><p id="gap-subtitle">2024 · Published participation rates · Gap in percentage points</p></div>
+      <div class="controls gap-controls">
+        <label class="gap-year-label" for="gap-year">Year <output id="gap-year-value" for="gap-year">2024</output><input id="gap-year" type="range" min="2016" max="2025" step="1" value="2024"><span class="range-ends"><span>2016</span><span>2025</span></span></label>
+        <label for="gap-sort">Sort countries<select id="gap-sort"><option value="gapDesc">Largest gap first</option><option value="gapAsc">Smallest gap first</option><option value="femaleDesc">Highest female participation</option><option value="alphabetical">Country name</option></select></label>
+      </div>
+      <div class="gap-key" aria-label="Chart key"><span><i class="gap-female" aria-hidden="true"></i>Female</span><span><i class="gap-male" aria-hidden="true"></i>Male</span><span class="gap-key-note">Right-hand labels: male − female (pp)</span></div>
+      <div id="gap-plot" class="labour-plot"><p class="loading">Loading chart…</p></div>
+      <p id="gap-empty" class="flag-guide" hidden>No countries have both published rates for this year.</p>
+      <p id="gap-availability" class="flag-guide" aria-live="polite"></p>
+      <div class="chart-notes project-notes"><p><strong>Source:</strong> BRICS Joint Statistical Publication 2026, Table 3.1, pp. 51 and 55. Rates are percentages. Gaps are percentage-point differences. Published observations only.</p></div>
+      <details class="technical"><summary>Definitions and missing data</summary><p>Gap = male participation rate minus female participation rate. Both rates must be published for the selected country and year. Endpoint averages and regression forecasts are excluded. Ethiopia is excluded throughout this project. China has no published male/female breakdown in this table.</p><p>Russia covers ages 15–72 in 2016 and 15+ from 2017. India’s survey changes from 2018, with July–June periods reported by ending year through 2024. Egypt’s 2020 female rate of 40.3% and UAE’s 2024 jump are retained as published. National definitions and survey periods differ.</p></details>
+      <details class="technical"><summary>View selected data</summary><div class="data-scroll"><table id="gap-table"><caption id="gap-table-caption"></caption><thead><tr><th scope="col">Country</th><th scope="col">Female (%)</th><th scope="col">Male (%)</th><th scope="col">Gap (pp)</th><th scope="col">Status</th></tr></thead><tbody></tbody></table></div></details>
+      <div class="chart-links"><a href="charts/project/brics_gender_gap.json">Vega-Lite JSON</a><a href="docs/project-course-references.md">Course code references</a><a href="https://colab.research.google.com/drive/1VuD-ZG4dg8MVY7fu0bjA_1_q5TGuLiQm?usp=sharing">PDF extraction notebook</a></div>
+      <p id="gap-error" role="alert" hidden></p>
+    </section>
+    <section id="sector-mix" class="labour-card" aria-labelledby="mix-title">
+      <div class="card-top"><p class="eyebrow">03 / Employment by industry</p><span class="table-tag">Table 3.1 · pp. 51–55</span></div>
+      <div class="plot-heading gap-heading"><h2 id="mix-title">Where people work</h2><p id="mix-subtitle">2024 · Total · Share of employed persons (%)</p></div>
+      <div class="controls mix-controls">
+        <label class="gap-year-label" for="mix-year">Year <output id="mix-year-value" for="mix-year">2024</output><input id="mix-year" type="range" min="2016" max="2025" step="1" value="2024"><span class="range-ends"><span>2016</span><span>2025</span></span></label>
+        <div><span class="control-label" id="mix-sex-label">Population</span><div class="segmented" role="group" aria-labelledby="mix-sex-label"><button type="button" data-mix-sex="Total" aria-pressed="true">Total</button><button type="button" data-mix-sex="Male" aria-pressed="false">Male</button><button type="button" data-mix-sex="Female" aria-pressed="false">Female</button></div></div>
+        <label for="mix-sort">Sort countries<select id="mix-sort"><option value="tertiary">Highest tertiary share</option><option value="primary">Highest primary share</option><option value="secondary">Highest secondary share</option><option value="alphabetical">Country name</option></select></label>
+      </div>
+      <div class="gap-key mix-key" aria-label="Industry colours"><span><i class="mix-primary" aria-hidden="true"></i>Primary industry</span><span><i class="mix-secondary" aria-hidden="true"></i>Secondary industry</span><span><i class="mix-tertiary" aria-hidden="true"></i>Tertiary industry</span></div>
+      <div id="mix-plot" class="labour-plot"><p class="loading">Loading chart…</p></div>
+      <p id="mix-empty" class="flag-guide" hidden>No complete published compositions are available for this selection.</p>
+      <p class="flag-guide">Hover over a segment for its published share. Each bar represents employed persons within the selected population.</p>
+      <p id="mix-availability" class="flag-guide" aria-live="polite"></p>
+      <div class="chart-notes project-notes"><p><strong>Source:</strong> BRICS Joint Statistical Publication 2026, Table 3.1, pp. 51–55. Published observations only. Bar widths total 100% after a small rounding adjustment. Labels and tooltips retain the published percentages.</p></div>
+      <details class="technical"><summary>Definitions and data checks</summary><p>All three industry shares must be published for the same country, year and selected population. Missing shares, endpoint averages and forecasts are excluded. Each gender’s denominator is employed persons of that gender. Ethiopia remains excluded.</p><p>Published totals within 0.15 percentage points of 100% are treated as rounding differences. Segment width = published share divided by the three-sector total, multiplied by 100. Larger discrepancies are flagged and not plotted. Zero shares remain zero.</p><p>National classifications and survey periods differ. India changes survey from 2018. Brazil’s primary-industry footnote describes industrial activities despite the row heading. Published categories are retained without reclassification.</p></details>
+      <details class="technical"><summary>View selected data</summary><div class="data-scroll"><table id="mix-table"><caption id="mix-table-caption"></caption><thead><tr><th scope="col">Country</th><th scope="col">Primary (%)</th><th scope="col">Secondary (%)</th><th scope="col">Tertiary (%)</th><th scope="col">Published total (%)</th><th scope="col">Status</th></tr></thead><tbody></tbody></table></div></details>
+      <div class="chart-links"><a href="charts/project/brics_sector_mix.json">Vega-Lite JSON</a><a href="docs/project-course-references.md">Course code references</a><a href="https://colab.research.google.com/drive/1VuD-ZG4dg8MVY7fu0bjA_1_q5TGuLiQm?usp=sharing">PDF extraction notebook</a></div>
+      <p id="mix-error" role="alert" hidden></p>
+    </section>
+    <section id="inflation" class="labour-card" aria-labelledby="price-title">
+      <div class="card-top"><p class="eyebrow">04 / Inflation and cumulative prices</p><span class="table-tag">Table 5.1 · pp. 97–98</span></div>
+      <div class="plot-heading gap-heading"><h2 id="price-title">How prices change</h2><p id="price-subtitle">2016–2025 · Consumer prices · Change from the preceding year (%)</p></div>
+      <div class="controls price-controls">
+        <div><span class="control-label" id="price-view-label">View</span><div class="segmented" role="group" aria-labelledby="price-view-label"><button type="button" data-price-mode="annual" aria-pressed="true">Annual inflation</button><button type="button" data-price-mode="index" aria-pressed="false">Cumulative price index</button></div></div>
+        <label for="price-base">Index base year<select id="price-base" disabled><option value="2016">2016 = 100</option><option value="2017">2017 = 100</option><option value="2018">2018 = 100</option><option value="2019">2019 = 100</option><option value="2020">2020 = 100</option><option value="2021">2021 = 100</option><option value="2022">2022 = 100</option><option value="2023">2023 = 100</option><option value="2024">2024 = 100</option></select></label>
+      </div>
+      <p id="price-guide" class="flag-guide"></p>
+      <p class="flag-guide price-scroll-guide">On smaller screens, scroll sideways to see every year.</p>
+      <div id="price-scroll" class="price-scroll" role="region" aria-label="Inflation heatmap. Scroll horizontally to see all years." tabindex="0"><div id="price-plot" class="labour-plot price-plot"><p class="loading">Loading chart…</p></div></div>
+      <p id="price-empty" class="flag-guide" hidden>Select at least one country below.</p>
+      <p class="flag-guide">Click the flags below to show or hide countries. Hover over a cell for its value and status.</p>
+      <div id="price-legend" class="country-legend" role="group" aria-label="Inflation country visibility"></div>
+      <div class="availability"><p id="price-availability" aria-live="polite"></p><button id="price-reset" type="button">Show all countries</button></div>
+      <div class="chart-notes project-notes"><p><strong>Source:</strong> BRICS Joint Statistical Publication 2026, Table 5.1, pp. 97–98. Annual CPI changes are published percentages. Cumulative indices are calculated from those rounded rates. No averages or forecasts.</p></div>
+      <details class="technical"><summary>Index calculation and missing data</summary><p>Selected base year = 100. Each later index = previous index × (1 + annual inflation / 100). The base-year rate is not compounded into the base. Only consecutive published rates are used. A missing rate stops the chain. A country without a published base-year rate has no index in that view.</p><p>The index is derived for comparison of cumulative change, not an official CPI level series. A lower positive inflation rate still increases the index. Negative inflation can reduce it. National baskets and reporting conventions differ. An equal index does not mean equal prices or purchasing power.</p><p>Iran is excluded from the cumulative price index view. Its published 2020–2023 rates remain in the annual inflation view. No values are reconstructed from the separate country tables. Ethiopia and 2000 remain excluded from the display.</p></details>
+      <details class="technical"><summary>View selected data</summary><div class="data-scroll"><table id="price-table"><caption id="price-table-caption"></caption><thead></thead><tbody></tbody></table></div></details>
+      <div class="chart-links"><a href="charts/project/brics_inflation.json">Vega-Lite JSON</a><a href="docs/project-course-references.md">Course code references</a><a href="https://colab.research.google.com/drive/1VuD-ZG4dg8MVY7fu0bjA_1_q5TGuLiQm?usp=sharing">PDF extraction notebook</a></div>
+      <p id="price-error" role="alert" hidden></p>
+    </section>
+    <section id="economy-bubbles" class="labour-card" aria-labelledby="economy-title">
+      <div class="card-top"><p class="eyebrow">05 / GDP and labour outcomes</p><span class="table-tag">Tables 3.1 and 4.1</span></div>
+      <div class="plot-heading gap-heading"><h2 id="economy-title">BRICS country rankings</h2><p id="economy-subtitle">2023 · GDP per capita (current US$) · Highest to lowest</p></div>
+      <div class="controls economy-controls">
+        <label class="gap-year-label" for="economy-year">Source year <output id="economy-year-value" for="economy-year">2023</output><input id="economy-year" type="range" min="2016" max="2025" step="1" value="2023"><span class="range-ends"><span>2016</span><span>2025</span></span></label>
+        <label for="economy-measure">Indicator<select id="economy-measure"><option value="gdp">GDP per capita (current US$)</option><option value="unemployment">Unemployment rate</option><option value="participation">Labour force participation: total</option><option value="female">Labour force participation: female</option><option value="male">Labour force participation: male</option></select></label>
+      </div>
+      <p class="flag-guide">Countries ranked from highest to lowest. Bar lengths start at zero. Labels show published values.</p>
+      <div id="economy-plot" class="labour-plot"><p class="loading">Loading chart…</p></div>
+      <p id="economy-empty" class="flag-guide" hidden>No complete country observations for this selection. Choose another year or show more countries.</p>
+      <p class="flag-guide">Click the flags below to show or hide countries. Hover over a bar for source details.</p>
+      <div id="economy-legend" class="country-legend" role="group" aria-label="GDP and labour country visibility"></div>
+      <div class="availability"><p id="economy-availability" aria-live="polite"></p><button id="economy-reset" type="button">Show all countries</button></div>
+      <div class="chart-notes project-notes"><p><strong>Source:</strong> BRICS Joint Statistical Publication 2026. Labour: Table 3.1, pp. 51, 54–55. GDP per capita: Table 4.1, pp. 75, 78–79. Published observations only.</p><p id="economy-note"></p></div>
+      <details class="technical"><summary>Definitions and missing data</summary><p>Each bar requires only the selected indicator for that source year. Missing values remain blank. Endpoint averages and project forecasts are excluded. Zero-based linear axes stay fixed across years within each indicator. Rankings describe the selected measure and do not indicate overall performance.</p><p>GDP per capita uses current US dollars, not household income or purchasing power. Exchange rates affect comparisons. India uses financial-year GDP reporting and July–June PLFS periods through 2024. National labour definitions differ.</p><p>Iran remains excluded from this chart because its GDP-per-person figures use million rial. Ethiopia remains excluded. China is excluded from participation views because of a different total denominator and missing sex breakdowns. China urban surveyed unemployment remains available.</p></details>
+      <details class="technical"><summary>View selected data</summary><div class="data-scroll"><table id="economy-table"><caption id="economy-table-caption"></caption><thead><tr><th scope="col">Country</th><th scope="col">Selected value</th><th scope="col">Status</th></tr></thead><tbody></tbody></table></div></details>
+      <div class="chart-links"><a href="charts/project/brics_economy_bubbles.json">Vega-Lite JSON</a><a href="docs/project-course-references.md">Course code references</a><a href="https://colab.research.google.com/drive/1VuD-ZG4dg8MVY7fu0bjA_1_q5TGuLiQm?usp=sharing">PDF extraction notebook</a></div>
+      <p id="economy-error" role="alert" hidden></p>
+    </section>
+    <section id="trade-balance" class="labour-card" aria-labelledby="trade-title">
+      <div class="card-top"><p class="eyebrow">06 / External trade</p><span class="table-tag">Table 14.1 · pp. 287–289, 293</span></div>
+      <div class="plot-heading gap-heading"><h2 id="trade-title">Trade surpluses and deficits</h2><p id="trade-subtitle">2023 · Goods · Balance as % of total trade</p></div>
+      <div class="controls trade-controls">
+        <label class="gap-year-label" for="trade-year">Source year <output id="trade-year-value" for="trade-year">2023</output><input id="trade-year" type="range" min="2016" max="2025" step="1" value="2023"><span class="range-ends"><span>2016</span><span>2025</span></span></label>
+        <label for="trade-scope">Trade coverage<select id="trade-scope"><option value="goods">Goods</option><option value="services">Services</option><option value="combined">Goods and commercial services</option></select></label>
+        <label for="trade-unit">Compare balances<select id="trade-unit"><option value="relative">As % of total trade</option><option value="absolute">In US$ billion</option></select></label>
+      </div>
+      <div class="gap-key trade-key" aria-label="Balance colours"><span><i class="trade-surplus" aria-hidden="true"></i>Surplus: exports exceed imports</span><span><i class="trade-deficit" aria-hidden="true"></i>Deficit: imports exceed exports</span></div>
+      <p id="trade-formula" class="flag-guide"></p>
+      <p class="flag-guide trade-scroll-guide">On narrow screens, scroll the chart sideways to see every country.</p>
+      <div class="trade-scroll" tabindex="0" role="region" aria-label="Scrollable trade balance chart"><div id="trade-plot" class="labour-plot trade-plot"><p class="loading">Loading chart…</p></div></div>
+      <p id="trade-empty" class="flag-guide" hidden>No complete published pairs for this selection. Choose another year or show more countries.</p>
+      <p class="flag-guide">Click the flags below to show or hide countries. Hover over a column for imports, exports and the balance.</p>
+      <div id="trade-legend" class="country-legend" role="group" aria-label="Trade country visibility"></div>
+      <div class="availability"><p id="trade-availability" aria-live="polite"></p><button id="trade-reset" type="button">Show all countries</button></div>
+      <div class="chart-notes project-notes"><p><strong>Source:</strong> BRICS Joint Statistical Publication 2026, Table 14.1, pp. 287–289 and footnotes p. 293. Balance = exports minus imports. Only complete published pairs are used. No gap filling or project forecasts.</p></div>
+      <details class="technical"><summary>Definitions and calculations</summary><p>Relative balance = 100 × (exports − imports) / (exports + imports). Its denominator is total trade, not GDP. A zero balance means equal imports and exports. Nominal balances divide the source US$ million figures by 1,000. Axes stay fixed across years: −60 to +60% or −1,200 to +1,200 US$ billion.</p><p>Goods, services and goods plus commercial services use their separately published import/export pairs. Combined totals are not reconstructed from components. Commercial services and all services have different coverage, including India’s exclusion of government goods and services n.i.e. from commercial services. These balances are not current-account balances.</p><p>India uses financial-year labels: 2025 denotes FY 2025–26. Its 2025 goods figures are provisional. Indonesia’s goods figures use IMTS. China’s combined figures come from SAFE. National definitions and reporting periods differ.</p><p>Ethiopia remains excluded. Iran is shown only where a complete trade pair is published, in goods for 2020–2023. Missing observations stay absent. Bars sort from highest balance to lowest and do not measure overall economic performance.</p></details>
+      <details class="technical"><summary>View selected data</summary><div class="data-scroll"><table id="trade-table"><caption id="trade-table-caption"></caption><thead><tr><th scope="col">Country</th><th scope="col">Exports (US$ bn)</th><th scope="col">Imports (US$ bn)</th><th scope="col">Balance (US$ bn)</th><th scope="col">Balance / trade (%)</th><th scope="col">Status</th></tr></thead><tbody></tbody></table></div></details>
+      <div class="chart-links"><a href="charts/project/brics_trade_balance.json">Vega-Lite JSON</a><a href="docs/project-course-references.md">Course code references</a><a href="https://colab.research.google.com/drive/1VuD-ZG4dg8MVY7fu0bjA_1_q5TGuLiQm?usp=sharing">PDF extraction notebook</a></div>
+      <p id="trade-error" role="alert" hidden></p>
+    </section>
+    <section id="tourism-recovery" class="labour-card" aria-labelledby="tourism-title">
+      <div class="card-top"><p class="eyebrow">07 / Tourism</p><span class="table-tag">Country tables · pp. 342–356</span></div>
+      <div class="plot-heading gap-heading"><h2 id="tourism-title">Tourism recovery since 2019</h2><p id="tourism-subtitle">2019–2025 · Each country’s 2019 arrivals = 100</p></div>
+      <div class="controls tourism-controls">
+        <label class="gap-year-label" for="tourism-year">Show data through <output id="tourism-year-value" for="tourism-year">2025</output><input id="tourism-year" type="range" min="2020" max="2025" step="1" value="2025"><span class="range-ends"><span>2020</span><span>2025</span></span></label>
+        <label for="tourism-country">Country<select id="tourism-country"><option value="all">Compare all countries</option><option>Brazil</option><option>China</option><option>Egypt</option><option>India</option><option>Indonesia</option><option>Iran</option><option>Russia</option><option>South Africa</option><option>UAE</option></select></label>
+      </div>
+      <div class="tourism-key"><span class="tourism-benchmark" aria-hidden="true"></span>Dashed line: 2019 level (100). Above 100 means more arrivals than in 2019.</div>
+      <p class="flag-guide">Every panel uses the same axes. Points are published totals, rebased to 2019. Lines join consecutive reported years only.</p>
+      <div id="tourism-grid" class="tourism-grid"><p class="loading">Loading tourism charts…</p></div>
+      <p id="tourism-empty" class="flag-guide" hidden>No published national total is available in the selected country table. Regional components have not been added together.</p>
+      <p id="tourism-availability" class="flag-guide" aria-live="polite"></p>
+      <div class="chart-notes project-notes"><p><strong>Source:</strong> BRICS Joint Statistical Publication 2026, country tables 15.2.1 (Brazil, p. 342), 15.2.2 (China, p. 344), 15.2.5 (India, p. 348), 15.2.7 (Iran, p. 351), 15.2.8 (Russia, p. 352), 15.2.9 (South Africa, p. 354) and 15.2.10 (UAE, p. 356). Published total rows only.</p></div>
+      <details class="technical"><summary>Definitions, units and missing data</summary><p>Index = 100 × a country’s published total / its published 2019 total, using the same table and unit. An index of 120 means arrivals are 20% above that country’s 2019 level. These are visits or arrivals, not necessarily unique travellers. National definitions differ, so equal indices do not imply equal tourist volumes.</p><p>China and UAE publish totals in thousands. Other selected total series use visits, person-visits or incoming tourists. The data table converts these to millions using the stated units. Within-country indexing cancels a constant unit multiplier.</p><p>China has no total for 2020–2022. UAE totals stop in 2021 and Iran totals stop in 2024. Missing years stay blank, with no interpolation or forecasts. Egypt’s Table 15.2.3 has no national total, and Indonesia’s Table 15.2.6 contains regional rows without a total. Neither is reconstructed. Ethiopia remains excluded.</p><p>India uses Table 15.2.5 consistently: its 2021 total is 1,527,144, while Table 15.3.5 prints 1,527,114. Brazil uses the revised country-table series. Russia follows the official tourist-visit methodology adopted in 2019. The common 2019 baseline does not harmonise national coverage or establish the cause of subsequent changes.</p></details>
+      <details class="technical"><summary>View selected-year data</summary><div class="data-scroll"><table id="tourism-table"><caption id="tourism-table-caption"></caption><thead><tr><th scope="col">Country</th><th scope="col">2019 arrivals (million)</th><th scope="col">Selected year (million)</th><th scope="col">Index (2019=100)</th><th scope="col">Status</th></tr></thead><tbody></tbody></table></div></details>
+      <div class="chart-links"><a href="charts/project/brics_tourism_recovery.json">Vega-Lite JSON</a><a href="docs/project-course-references.md">Course code references</a><a href="https://colab.research.google.com/drive/1VuD-ZG4dg8MVY7fu0bjA_1_q5TGuLiQm?usp=sharing">PDF extraction notebook</a></div>
+      <p id="tourism-error" role="alert" hidden></p>
+    </section>
+    <section id="unemployment-model" class="labour-card" aria-labelledby="model-title">
+      <div class="card-top"><p class="eyebrow">08 / Prediction lab</p><span class="table-tag">Published inputs · sklearn · Vega-Lite</span></div>
+      <div class="plot-heading"><h2 id="model-title">Can inflation and trade predict unemployment?</h2><p>Historical tests and one-step model estimates · six countries</p></div>
+      <div class="controls model-controls">
+        <label>Country<select id="model-country"><option>Brazil</option><option>Egypt</option><option>Indonesia</option><option>Russia</option><option>South Africa</option><option>UAE</option></select></label>
+        <label>Prediction method<select id="model-choice"><option>Last value</option><option>Lag regression</option><option>Multiple regression</option><option>Ridge regression</option></select></label>
+        <label>Evaluate on<select id="model-phase"><option>Final test (2024–2025)</option><option>Development (2021–2023)</option><option>All test years (2021–2025)</option></select></label>
+      </div>
+      <div class="model-stats" aria-live="polite"><div><span id="model-forecast-label">Model estimate</span><strong id="model-forecast"></strong></div><div><span>Selected method · test MAE</span><strong id="model-mae"></strong></div><div><span>Last-value baseline · test MAE</span><strong id="model-baseline"></strong></div></div>
+      <h3 class="model-country-title"><img id="model-flag" src="assets/flags/br.svg" alt=""><span id="model-title-country">Brazil</span></h3>
+      <div class="model-key"><span><i class="model-observed"></i>Published unemployment</span><span><i class="model-test"></i>Historical test prediction</span><span><i class="model-future"></i>Model estimate</span></div>
+      <div id="model-plot" class="model-plot" aria-label="Observed unemployment, chronological test predictions and model estimate"></div>
+      <p id="model-detail" class="flag-guide"></p>
+      <div class="model-score-heading"><h3>Does complexity improve prediction?</h3><p id="model-score-caption"></p></div>
+      <div id="model-scores" class="model-plot" aria-label="Model comparison by mean absolute error"></div>
+      <p id="model-selection-note" class="flag-guide" aria-live="polite"></p>
+      <details class="technical"><summary>Training, source checks and limitations</summary>
+        <p>Source: BRICS Joint Statistical Publication 2026, unemployment Table 3.1 pp. 54–55, CPI Table 5.1 pp. 97–98, goods trade Table 14.1 pp. 288 and 293. All 440 source cells were checked using two extraction methods, with visual review of the tables and footnotes. No endpoint averages or earlier project forecasts enter this model.</p>
+        <p>46 complete country-years, target years 2018–2025. Inputs are the preceding year's unemployment, CPI change and goods balance / (exports + imports). Country indicators allow different intercepts. Lag regression uses unemployment and country indicators only. Multiple regression adds inflation and trade. Ridge uses those same inputs with alpha chosen from 0.1, 1, 10 and 100 using earlier-year inner folds. X and y scaling is fitted separately within each training fold.</p>
+        <p>Each outer prediction uses outcomes from earlier target years only. The model family was selected on 18 development country-years in 2021–2023. Final evaluation covers 10 country-years in 2024–2025, with annual refitting. Historical tests use the revised 2026-publication vintage, not the information actually released at each historical forecast date.</p>
+        <p>Brazil and UAE have no published 2025 unemployment, so their estimates target 2025. The other four countries have complete 2025 inputs, so their forecasts target 2026. Final fits use all 46 published outcomes through 2025. The missing-2025 estimates are retrospective, using 2025 outcomes from other countries. No input is forecast and estimates are bounded to 0–100%. No calibrated prediction interval is claimed.</p>
+        <p>China is excluded because its unemployment rate covers urban areas. India's labour periods and financial-year trade do not align with calendar-year predictors. Iran has only four complete lagged rows and no pre-2021 training history. Ethiopia remains excluded. Russia's pre-2017 age-definition break is avoided. Country effects do not fully harmonise national definitions. Small samples, revisions and shocks limit prediction. Coefficients do not identify causal effects.</p>
+      </details>
+      <details class="technical"><summary>View predictions and published inputs</summary><div class="data-scroll"><table id="model-data"><caption id="model-data-caption"></caption><thead><tr><th>Target year</th><th>Status</th><th>Published (%)</th><th>Prediction (%)</th><th>Error (pp)</th><th>Input year</th><th>Previous unemployment (%)</th><th>Previous inflation (%)</th><th>Previous goods balance (%)</th><th>Training through</th></tr></thead><tbody></tbody></table></div></details>
+      <div class="chart-links"><a href="charts/project/brics_unemployment_model.json">Vega-Lite JSON</a><a href="docs/project-course-references.md">Course code references</a><a href="https://colab.research.google.com/drive/1VuD-ZG4dg8MVY7fu0bjA_1_q5TGuLiQm?usp=sharing">Colab model and data extraction</a></div>
+      <p id="model-error" role="alert" hidden></p>
+    </section>
+  </main>
+  <footer><span>Rajwardhan Rana · PP434</span><span>BRICS / Labour force</span></footer>
+</div>
+</body>
+</html>

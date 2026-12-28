@@ -1,0 +1,123 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "autosize": {
+    "type": "fit-x",
+    "contains": "padding",
+    "resize": true
+  },
+  "data": {
+    "name": "modelScores"
+  },
+  "width": 530,
+  "height": 140,
+  "padding": {
+    "left": 145,
+    "right": 75,
+    "top": 10,
+    "bottom": 40
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "height": 20,
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "y": {
+          "field": "model",
+          "type": "nominal",
+          "sort": [
+            "Last value",
+            "Lag regression",
+            "Multiple regression",
+            "Ridge regression"
+          ],
+          "axis": {
+            "title": null,
+            "domain": false,
+            "ticks": false,
+            "labelLimit": 160
+          }
+        },
+        "x": {
+          "field": "mae",
+          "type": "quantitative",
+          "scale": {
+            "zero": true
+          },
+          "axis": {
+            "title": "Mean absolute error (percentage points)",
+            "gridColor": "#e7eeec",
+            "domain": false
+          },
+          "stack": null
+        },
+        "color": {
+          "condition": {
+            "test": "datum.active",
+            "value": "#16847a"
+          },
+          "value": "#c4d0ce"
+        },
+        "tooltip": [
+          {
+            "field": "model",
+            "title": "Model"
+          },
+          {
+            "field": "mae",
+            "type": "quantitative",
+            "format": ".3f",
+            "title": "MAE (pp)"
+          },
+          {
+            "field": "n",
+            "title": "Test country-years"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 7,
+        "fontSize": 12,
+        "color": "#243f4a"
+      },
+      "encoding": {
+        "y": {
+          "field": "model",
+          "type": "nominal",
+          "sort": [
+            "Last value",
+            "Lag regression",
+            "Multiple regression",
+            "Ridge regression"
+          ]
+        },
+        "x": {
+          "field": "mae",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "mae",
+          "type": "quantitative",
+          "format": ".2f"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "font": "Arial",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "titleFontWeight": "normal"
+    }
+  }
+}
