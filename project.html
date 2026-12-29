@@ -34,21 +34,19 @@
     </div>
     <div class="labour-card project-tools" aria-labelledby="project-tools-title">
       <h2 id="project-tools-title">Tools</h2>
+      <p>All eight charts use PDF data extracted with pdfplumber and cleaned with pandas in Google Colab. Vega-Lite defines the charts, Vega-Embed displays them, and JavaScript connects their controls. HTML and CSS provide the layout, Git manages versions, and GitHub Pages hosts the website.</p>
       <div class="tools-table-scroll" role="region" aria-labelledby="project-tools-title" tabindex="0">
         <table class="tools-table">
-          <thead><tr><th scope="col">Tool</th><th scope="col">Purpose</th><th scope="col">Charts used</th></tr></thead>
+          <thead><tr><th scope="col">Chart</th><th scope="col">Tools</th><th scope="col">Purpose</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Python</th><td>Data processing, calculations and regression analysis.</td><td>Charts 1–8: data preparation</td></tr>
-            <tr><th scope="row">pdfplumber</th><td>Extracting tables and text from the source PDF.</td><td>Charts 1–8: source extraction</td></tr>
-            <tr><th scope="row">pandas</th><td>Cleaning, organising and exporting extracted data.</td><td>Charts 1–8: data preparation</td></tr>
-            <tr><th scope="row">Google Colab</th><td>Running the PDF upload, page-selection, extraction and analysis notebook.</td><td>Charts 1–8: reproducible workflow</td></tr>
-            <tr><th scope="row">scikit-learn</th><td>Building and evaluating regression models.</td><td>Chart 8</td></tr>
-            <tr><th scope="row">Vega-Lite</th><td>Defining charts, axes, colours, markers and tooltips.</td><td>Charts 1–8</td></tr>
-            <tr><th scope="row">Vega-Embed</th><td>Embedding Vega-Lite charts on the website.</td><td>Charts 1–8</td></tr>
-            <tr><th scope="row">JavaScript</th><td>Connecting dropdowns, sliders, flag buttons and other chart controls.</td><td>Charts 1–8</td></tr>
-            <tr><th scope="row">HTML and CSS</th><td>Structuring and styling the website and chart layouts.</td><td>Charts 1–8 and the website</td></tr>
-            <tr><th scope="row">Git</th><td>Version control for project code and chart specifications.</td><td>Whole project</td></tr>
-            <tr><th scope="row">GitHub Pages</th><td>Hosting the public website.</td><td>Charts 1–8 and the website</td></tr>
+            <tr><th scope="row">Chart 1 · Labour force</th><td>Python, pandas, Vega-Lite, Vega-Embed, JavaScript</td><td>Compare labour indicators across years, countries and populations; calculate endpoint averages and separate 2025 regression forecasts.</td></tr>
+            <tr><th scope="row">Chart 2 · Gender participation gap</th><td>Vega-Lite, Vega-Embed, JavaScript</td><td>Compare published female and male participation rates using connected dots; calculate gaps in percentage points.</td></tr>
+            <tr><th scope="row">Chart 3 · Employment sectors</th><td>Vega-Lite, Vega-Embed, JavaScript</td><td>Compare primary, secondary and tertiary employment shares using stacked bars and year, population and sorting controls.</td></tr>
+            <tr><th scope="row">Chart 4 · Inflation and cumulative prices</th><td>Vega-Lite, Vega-Embed, JavaScript</td><td>Display annual inflation and compound published rates into a cumulative price index with a selectable base year.</td></tr>
+            <tr><th scope="row">Chart 5 · Country rankings</th><td>Vega-Lite, Vega-Embed, JavaScript</td><td>Rank countries by GDP per capita or the selected labour indicator and year.</td></tr>
+            <tr><th scope="row">Chart 6 · Trade balance</th><td>Vega-Lite, Vega-Embed, JavaScript</td><td>Calculate exports minus imports and compare balances in US$ billion or as a percentage of total trade.</td></tr>
+            <tr><th scope="row">Chart 7 · Tourism recovery</th><td>Vega-Lite, Vega-Embed, JavaScript</td><td>Rebase published arrivals to each country’s 2019 total and compare recovery using small-multiple line charts.</td></tr>
+            <tr><th scope="row">Chart 8 · Unemployment prediction</th><td>Python, pandas, scikit-learn, Vega-Lite, Vega-Embed, JavaScript</td><td>Build and evaluate regression models against a last-value baseline; compare historical prediction errors and display model estimates.</td></tr>
           </tbody>
         </table>
       </div>
