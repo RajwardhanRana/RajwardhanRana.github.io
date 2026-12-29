@@ -178,3 +178,13 @@ button:focus-visible, select:focus-visible, input:focus-visible, svg [tabindex]:
 .tools-table thead th { background: #f1f5f4; }
 .tools-table tbody th { width: 20%; font-weight: 600; }
 .tools-table td:last-child { width: 27%; }
+
+.project-disclosure { padding: 0; margin-bottom: 16px; }
+.project-disclosure > summary { cursor: pointer; padding: 20px 24px; color: #243f4a; }
+.project-disclosure > summary h2 { display: inline; margin: 0; font-size: 22px; }
+.project-disclosure > summary::marker { color: #16847a; }
+.project-disclosure > summary:focus-visible { outline: 2px solid #16847a; outline-offset: 4px; border-radius: 8px; }
+.project-disclosure-body { padding: 0 24px 24px; line-height: 1.7; }
+.project-disclosure[open] > summary { border-bottom: 1px solid #e5eae8; margin-bottom: 18px; }
+.project-tools.project-disclosure { margin-bottom: 40px; }
+@media(max-width:700px) { .project-disclosure > summary { padding: 18px; } .project-disclosure-body { padding: 0 18px 18px; } }
