@@ -102,8 +102,6 @@
     const embedded=await vegaEmbed('#plot',spec,{renderer:'svg',actions:{export:true,source:true,compiled:false,editor:true}});
     view=embedded.view;
     await render();
-    meta.caveats.forEach(text=>{const li=document.createElement('li');li.textContent=text;$('caveats').append(li);});
-    $('data-counts').textContent=`${meta.status_counts.Observed} published cells, ${meta.status_counts['Endpoint average']} endpoint averages, ${meta.status_counts['Regression forecast']} regression forecasts and ${meta.status_counts.Missing} remaining missing cells in the full source dataset. Original values and fill endpoints are included in the CSV.`;
     buttons.forEach(b=>b.addEventListener('click',()=>{sex=b.dataset.sex;schedule();}));
     ['indicator','estimates','forecasts'].forEach(id=>$(id).addEventListener('change',schedule));
     $('reset').addEventListener('click',()=>{hidden.clear();schedule();});
