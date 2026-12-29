@@ -1,9 +1,9 @@
-"""Data-free Vega-Lite heatmap with annual and cumulative CPI modes.
+pass                                                                
 
-Teaching basis: Lecture 9 slides 18 and 30, chartLine10.json rebasing and
-chartINF22.json rect/colour heatmap. Year-country layout, compounding rounded
-rates, missing-data handling and controls are project adaptations.
-"""
+                                                                         
+                                                                             
+                                                                  
+   
 import json
 from pathlib import Path
 

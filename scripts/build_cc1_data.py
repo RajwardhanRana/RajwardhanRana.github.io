@@ -1,4 +1,4 @@
-"""Build CC1 from saved official source responses; no forecasts or imputation."""
+pass                                                                             
 import csv
 import hashlib
 import json
@@ -18,10 +18,10 @@ assert inflation[0]['pages'] == gdp[0]['pages'] == 1
 assert inflation[0]['total'] == len(inflation[1])
 assert gdp[0]['total'] == len(gdp[1])
 
-# Values read from the official FRED table, which credits World Bank WDI.
-# Only fill absent NPL observations, never replace a non-null API observation.
-# FRED source page: https://fred.stlouisfed.org/data/FPCPITOTLZGNPL
-# Last updated on that page: 2026-10-13. This differs from the 2026-12-16 API vintage.
+                                                                         
+                                                                              
+                                                                   
+                                                                                      
 nepal_fred = {
     2017: 2.77703998300210, 2018: 4.40659410175714, 2019: 5.56616035243722,
     2020: 5.05635826238499, 2021: 4.12676744440695, 2022: 7.67020579380280,

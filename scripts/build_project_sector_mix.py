@@ -1,9 +1,9 @@
-"""Data-free Vega-Lite employment composition chart.
+pass                                                
 
-Basis: Richard Davies library chartBar4.json (horizontal stacked bars) and
-PP434 Week 9 DS9_05_input_text_filter.json (parameter filters). Percentage
-normalisation, validation, labels and flags are project adaptations.
-"""
+                                                                          
+                                                                          
+                                                                    
+   
 import json
 from pathlib import Path
 

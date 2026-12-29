@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 import requests
 import pandas as pd
 
-# Nomis geography codes: combined authorities as of May 2025, not city councils.
+                                                                                
 regions = [
     ("greater_manchester", "Greater Manchester", 1853882369),
     ("liverpool_city_region", "Liverpool City Region", 1853882372),
@@ -15,7 +15,7 @@ regions = [
     ("west_of_england", "West of England", 1853882377),
 ]
 years = list(range(2004, 2026))
-# A December endpoint in APS denotes the January-December annual period.
+                                                                        
 dates = ",".join(f"{year}-12" for year in years)
 base_url = "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.data.json"
 output = Path("data/cc6")
@@ -48,7 +48,7 @@ for slug, name, geography in regions:
         assert obs["time"]["description"] == f"Jan {year}-Dec {year}"
         value = obs["obs_value"]["value"]
         status = obs.get("obs_status", {}).get("value", "")
-        # Retain suppressed or missing estimates as null, never as zero.
+                                                                        
         if status != "A" or value is None:
             value = None
         else:

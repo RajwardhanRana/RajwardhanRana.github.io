@@ -1,5 +1,5 @@
-/* Course line encodings, Week9 signals and the dashboard embed loop.
-   No source observations are embedded in this file. */
+                                                                     
+                                                       
 'use strict';
 (async()=>{
  const $=id=>document.getElementById(id);

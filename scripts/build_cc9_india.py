@@ -1,4 +1,4 @@
-"""Build CC9 interactive India electricity charts from the saved OWID snapshot."""
+pass                                                                              
 import csv
 import json
 from pathlib import Path
@@ -23,7 +23,7 @@ with (DATA / 'india_electricity_long.csv').open('w', newline='', encoding='utf-8
     w = csv.DictWriter(f, fieldnames=rows[0].keys())
     w.writeheader()
     w.writerows(rows)
-# Shared styling and explicit numeric CSV parsing.
+                                                  
 base = {'$schema':'https://vega.github.io/schema/vega-lite/v6.json','width':'container','height':330,'autosize':{'type':'fit','contains':'padding','resize':True},'config':{'font':'Arial','view':{'stroke':None},'axis':{'labelFontSize':11,'titleFontSize':12,'titleFontWeight':'normal','gridColor':'#e9edef'},'legend':{'orient':'bottom','columns':2,'labelLimit':200}},'mark':{'type':'line','point':{'filled':True,'size':24},'strokeWidth':2.4},'encoding':{'x':{'field':'year','type':'quantitative','title':None,'scale':{},'axis':{}}}}
 base['data'] = {'url':'data/cc9/india_electricity_long.csv', 'format':{'type':'csv','parse':{'year':'number','generation_twh':'number','share_pct':'number'}}}
 tip = [{'field':'source','type':'nominal','title':'Source'}, {'field':'year','type':'quantitative','format':'d','title':'Year'}, {'field':'generation_twh','type':'quantitative','format':'.2f','title':'Generation (TWh)'}, {'field':'share_pct','type':'quantitative','format':'.2f','title':'Share (%)'}]
@@ -35,7 +35,7 @@ base['encoding']['x']['axis'] = {'format':'d','values':[2000,2005,2010,2015,2020
 base['encoding']['y'] = {'field':'generation_twh','type':'quantitative','title':'Electricity generation (TWh)','scale':{'zero':True}}
 base['encoding']['color'] = {'field':'source','type':'nominal','title':None,'scale':{'domain':list(sources),'range':['#555555','#bc4749','#b87512','#6a4c93','#3066be','#087e8b','#dd9a15','#467a36']}}
 base['encoding']['tooltip'] = tip
-# Fixed scale for year comparisons. Each slider step selects eight source rows.
+                                                                               
 ranking = {'$schema':base['$schema'],'width':'container','height':330,'autosize':base['autosize'],'config':base['config'],'params':[{'name':'selectedYear','value':2025,'bind':{'input':'range','name':'Year: ','min':2000,'max':2025,'step':1}}],'title':{'text':{'expr':''},'anchor':'start','fontSize':15,'offset':15},'transform':[{'filter':'datum.year === selectedYear'}],'encoding':{'y':{'type':'nominal','title':None,'sort':{'order':'descending'},'axis':{'labelLimit':150,'ticks':False,'domain':False}}},'layer':[{'mark':{'type':'bar','color':'#087e8b','height':24}},{'mark':{'type':'text','align':'left','dx':6,'fontSize':12,'color':'#263645'},'encoding':{'text':{'type':'quantitative','format':'.1f'}}}]}
 ranking['data'] = base['data']
 ranking['description'] = 'India electricity generation shares. Move the year slider to change values and ranking across eight sources.'

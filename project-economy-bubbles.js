@@ -1,4 +1,4 @@
-/* Course horizontal bars and Week 9 parameter filters. Published values only. */
+                                                                                 
 'use strict';
 (async()=>{
  const $=id=>document.getElementById(id);

@@ -1,9 +1,9 @@
-"""Build a data-free connected-dot Vega-Lite specification.
+pass                                                       
 
-Project adaptation of PP434 Week 9 parameter filters and layered marks.
-Source observations are loaded locally at runtime, never embedded
-in this specification. No extraction, interpolation or forecasting is done.
-"""
+                                                                       
+                                                                 
+                                                                           
+   
 import json
 from pathlib import Path
 

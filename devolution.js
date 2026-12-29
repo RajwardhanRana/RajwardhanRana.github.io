@@ -9,12 +9,12 @@ const regions = [
   { slug: "west_of_england", name: "West of England" }
 ];
 const rawRoot = "https://raw.githubusercontent.com/RajwardhanRana/RajwardhanRana.github.io/main/data/cc6/";
-// Unpublished local previews use the identical local JSON files.
+                                                                 
 const dataRoot = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)
   ? "data/cc6/" : rawRoot;
 const grid = document.querySelector("#dashboard");
 
-// One embed call, repeated for each of the six regional series.
+                                                                
 for (const region of regions) {
   const card = document.createElement("section");
   card.className = "chart-card";

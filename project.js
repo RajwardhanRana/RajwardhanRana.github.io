@@ -1,7 +1,7 @@
-/* PP434: Vega-Lite specification + vegaEmbed, following the course workflow.
-   Chart marks are defined in charts/project/brics_labour.json.
-   This file connects the existing HTML controls to Vega parameter signals and
-   prepares the endpoint label positions and accessible HTML data table. */
+                                                                             
+                                                               
+                                                                              
+                                                                           
 'use strict';
 (async () => {
   const $=id=>document.getElementById(id);
@@ -40,8 +40,8 @@
       const unit=indicator==='employment'?'Million persons':'Percentage (%)';
       const step=indicator==='employment'?(hi-lo)/5:5;
       const yTicks=[];for(let v=lo;v<=hi;v+=step) yTicks.push(v);
-      // Label positions are display metadata only. Original plotted values do
-      // not move. Vega-Lite rule marks connect them to the image labels.
+                                                                              
+                                                                         
       const endpoints=viewCountries.filter(c=>!hidden.has(c)).map(c=>{
         const last=visible.filter(r=>r.country===c&&shownValue(r)!==null).sort((a,b)=>b.year-a.year)[0];
         return last?{...last,plotValue:last.value,flagUrl:flags[c],position:(hi-last.value)/(hi-lo)*height}:null;

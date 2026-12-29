@@ -1,6 +1,6 @@
-"""Data-free ranked bars. Course chartBar4 and Week9 parameter-filter adaptations.
-Historical filenames retained to preserve existing preview links.
-"""
+pass                                                                              
+                                                                 
+   
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]

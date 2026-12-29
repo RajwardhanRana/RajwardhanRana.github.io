@@ -16,7 +16,7 @@ charts = [
 ]
 
 for series, filename, title, subtitle, unit, mark, colour in charts:
-    # Transcribed from the ECO Create tool's Code tab, retaining the original export.
+                                                                                     
     exported = {
         '$schema': 'https://vega.github.io/schema/vega-lite/v5.json',
         'title': {'text': title, 'anchor': 'start', 'subtitle': subtitle,

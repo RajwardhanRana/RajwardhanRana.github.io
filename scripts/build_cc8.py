@@ -1,10 +1,10 @@
-"""CC8: summarise the class menu-price data before embedding two small charts.
+pass                                                                          
 
-Requires pandas and pyarrow. From the site directory run:
-    python scripts/build_cc8.py --input /path/to/menu_iconic_items.parquet
-Without --input the class Parquet file is downloaded into a temporary directory.
-Only aggregate output files go on the website. Each cafe gets equal weight.
-"""
+                                                         
+                                                                          
+                                                                                
+                                                                           
+   
 import argparse
 import hashlib
 import json
@@ -24,7 +24,7 @@ SCHEMA = "https://vega.github.io/schema/vega-lite/v6.json"
 
 
 def plain_name(value):
-    # Normalise accents and whitespace without changing the source file.
+                                                                        
     text = unicodedata.normalize("NFKD", str(value).lower())
     return " ".join("".join(c for c in text if not unicodedata.combining(c)).split())
 
@@ -51,8 +51,8 @@ def build(source_path):
     clean = candidate.loc[valid_price & valid_venue].copy()
     clean["price"] = pd.to_numeric(clean["price"])
     clean["year"] = clean["year"].astype(int)
-    # Repeated menu photos and multiple cappuccino listings must not give a cafe
-    # extra weight. First collapse all its observations within each year.
+                                                                                
+                                                                         
     venue_year = clean.groupby(["venue_id", "year"])["price"].median().reset_index()
     annual = venue_year.groupby("year")["price"].quantile([.1, .25, .5, .75, .9]).unstack()
     annual.columns = ["p10", "p25", "median", "p75", "p90"]
@@ -63,8 +63,8 @@ def build(source_path):
     annual["menu_observations"] = annual["menu_observations"].astype(int)
     annual = annual.round({k: 8 for k in ["p10", "p25", "median", "p75", "p90"]})
 
-    # A cafe must be present in both endpoints. This is a paired comparison,
-    # not a nationally representative inflation index or a fixed cup-size match.
+                                                                            
+                                                                                
     paired = venue_year.loc[venue_year["year"].isin([2019, 2025])].pivot(
         index="venue_id", columns="year", values="price").dropna(subset=[2019, 2025])
     changes = 100 * (paired[2025] / paired[2019] - 1)

@@ -1,4 +1,4 @@
-"""Vega-Lite layers and bar encodings. No source data embedded."""
+pass                                                              
 import json
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]

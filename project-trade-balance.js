@@ -1,4 +1,4 @@
-/* Vega-Lite course bar/filter adaptations. Source pairs remain local. */
+                                                                         
 'use strict';
 (async()=>{
  const $=id=>document.getElementById(id);

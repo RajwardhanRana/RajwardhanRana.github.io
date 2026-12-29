@@ -1,9 +1,9 @@
-"""Build the BRICS Vega-Lite specification from PP434 chart patterns.
+pass                                                                 
 
-References: Richard Davies chartLine2.json and Week 9 DS9_05, DS9_09,
-DS9_10. Layers for estimate symbols and local flag images are adaptations.
-No data extraction or statistical changes are made by this script.
-"""
+                                                                     
+                                                                          
+                                                                  
+   
 import json
 from pathlib import Path
 
@@ -102,7 +102,7 @@ spec={
             'titleColor':'#53646d','titleFontSize':11,'titleFontWeight':'normal','titlePadding':12,
             'gridColor':'#e2e8e7','gridOpacity':0.8}},
 }
-# Data is supplied by project.js at runtime. Do not embed extracted data in
-# the tracked chart specification. Local inputs are excluded by .gitignore.
+                                                                           
+                                                                           
 (OUT/'brics_labour.json').write_text(json.dumps(spec,indent=2),encoding='utf-8')
 print('Built charts/project/brics_labour.json')

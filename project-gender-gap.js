@@ -1,6 +1,6 @@
-/* PP434 Week 9: HTML controls update Vega-Lite parameter signals.
-   Pair only published observations from the local source dataset. Missing
-   values, endpoint averages and regression forecasts never enter the gap. */
+                                                                  
+                                                                          
+                                                                             
 'use strict';
 (async () => {
   const $ = id => document.getElementById(id);
@@ -68,7 +68,7 @@
     spec.params.find(p => p.name === 'gapTicks').value = l.narrow ? [0,20,40,60,80,100] : [0,10,20,30,40,50,60,70,80,90,100];
     $('gap-plot').replaceChildren();
     view = (await vegaEmbed('#gap-plot', spec, {renderer: 'svg', actions: {export: true, source: true, compiled: false, editor: true}})).view;
-    // Exposed for inspection in the local preview, as with the Vega embed API.
+                                                                               
     window.bricsGenderGapView = view;
     let queue = Promise.resolve();
     const schedule = () => { queue = queue.then(render).catch(fail); };

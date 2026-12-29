@@ -1,6 +1,6 @@
-// Rebuild CC7 from the saved official source extracts.
-// Install proj4@2.12.1, then run: node scripts/build_cc7.cjs
-// An optional argument supplies an existing Proj4 CommonJS bundle instead.
+                                                       
+                                                             
+                                                                           
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
@@ -12,7 +12,7 @@ const dataDir = 'data/cc7/';
 const grid = read(dataDir + 'wales_station_grid_references.json');
 const density = read(dataDir + 'wales_population_density.json');
 const boundaries = read(dataDir + 'wales_local_authorities.geojson');
-// Trim unnecessary decimal precision in the 500m-generalised boundary file.
+                                                                            
 const roundCoordinates = coordinates => typeof coordinates[0] === 'number'
   ? coordinates.map(value => +value.toFixed(5)) : coordinates.map(roundCoordinates);
 for (const feature of boundaries.features) feature.geometry.coordinates = roundCoordinates(feature.geometry.coordinates);
@@ -28,8 +28,8 @@ for (const row of density) {
   assert.equal(row.year, 2021);
   assert(Number.isFinite(row.population_density) && row.population_density > 0);
 }
-// British National Grid / OSGB36 to WGS84. Seven-parameter Helmert transform;
-// appropriate for this national-scale map, not a survey-grade OSTN15 conversion.
+                                                                              
+                                                                                 
 const bng = '+proj=tmerc +lat_0=49 +lon_0=-2 +k=0.9996012717 +x_0=400000 +y_0=-100000 +ellps=airy +towgs84=446.448,-125.157,542.06,0.1502,0.2470,0.8421,-20.4894 +units=m +no_defs';
 const stations = grid.map(row => {
   assert.equal(row.region, 'Wales');

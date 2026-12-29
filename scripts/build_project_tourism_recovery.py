@@ -1,7 +1,7 @@
-"""Data-free small-multiple tourism line template.
-Course chartLine2 and Week9 parameter filters. JS embed loop follows course
-dashboard loop pattern. Indexing and explicit adjacent-year segments are adaptations.
-"""
+pass                                              
+                                                                           
+                                                                                     
+   
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]

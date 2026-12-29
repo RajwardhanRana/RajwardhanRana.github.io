@@ -1,6 +1,6 @@
-/* PP434 Lecture 9: heatmap rect/colour marks and rebasing. Week 9: params.
-   This project's cumulative index compounds published annual CPI rates.
-   No raw data are embedded in the chart specification or this script. */
+                                                                           
+                                                                        
+                                                                         
 'use strict';
 (async () => {
   const $=id=>document.getElementById(id);
@@ -21,8 +21,8 @@
     const indexed=new Map(published.map(r=>[`${r.country}|${r.year}`,r]));
     if(indexed.size!==90)throw new Error('Duplicate country/year in the CPI source.');
     const buttons=[...document.querySelectorAll('[data-price-mode]')];
-    // Build from the observed base, then use every consecutive annual rate.
-    // Do not restart a chain after a missing year or borrow another base.
+                                                                            
+                                                                          
     function data(baseYear) {
       const result=[];
       for(const country of countries) {
@@ -79,8 +79,8 @@
       }
     }
     function layout(s) {
-      // Keep year labels and cell values legible on mobile. Only this chart's
-      // region scrolls horizontally, rather than squeezing ten year columns.
+                                                                              
+                                                                             
       const outer=Math.max(720,$('price-scroll').clientWidth);
       return {width:outer-134,height:Math.max(100,s.selectedCountries.length*49),padding:{left:120,right:14,top:12,bottom:110}};
     }
@@ -98,9 +98,9 @@
     }
     async function render() {
       const s=state(),l=layout(s);html(s);
-      // Each view has its own colour palette. Re-embed the same Vega-Lite
-      // specification when changing palettes, rather than using a custom
-      // renderer. Base-year and country updates continue through signals.
+                                                                          
+                                                                         
+                                                                          
       if(embeddedMode!==mode){await embed(s,l);return;}
       view.width(l.width).height(l.height).padding(l.padding).data('inflationCells',s.rows);
       for(const [key,value] of Object.entries(signals(s)))view.signal(key,value);

@@ -27,7 +27,7 @@ if (-not $sheet) { throw 'Expected station worksheet missing' }
 $rows = @(foreach ($row in $sheet.SelectNodes('table:table-row', $namespaces)) {
     $cells = @(foreach ($cell in $row.SelectNodes('table:table-cell', $namespaces)) {
         $repeatText = $cell.GetAttribute('number-columns-repeated', $tableNamespace)
-        # Only the first 17 source columns are relevant. Bound repeated trailing blanks.
+        
         $repeat = if ($repeatText) { [Math]::Min([int]$repeatText, 30) } else { 1 }
         $text = ($cell.SelectNodes('text:p', $namespaces) | ForEach-Object { $_.InnerText }) -join ' '
         for ($index = 0; $index -lt $repeat; $index++) { $text }

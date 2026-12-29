@@ -1,4 +1,4 @@
-/* Vega-Lite presentation only. The sklearn model is fitted in Colab/Python. */
+                                                                               
 'use strict';
 (async()=>{
  const $=id=>document.getElementById(id), f=v=>Number.isFinite(v)?v.toFixed(2):'—';

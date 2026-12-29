@@ -1,6 +1,6 @@
-/* Horizontal stacked bars: Richard Davies chartBar4.json.
-   Parameter filters: PP434 Week 9 DS9_05. Source pairing and validation below
-   are project adaptations. No extracted observations are embedded here. */
+                                                          
+                                                                              
+                                                                           
 'use strict';
 (async () => {
   const $ = id => document.getElementById(id);
@@ -23,8 +23,8 @@
       const values = Object.fromEntries(sectors.map(s => [s,index.get(`${country}|${year}|${group}|${s}`) ?? null]));
       const complete = sectors.every(s => Number.isFinite(values[s]));
       const sourceTotal = complete ? sectors.reduce((sum,s) => sum+values[s],0) : null;
-      // Three independently rounded one-decimal percentages can differ from
-      // 100 by at most 0.15 points. Larger discrepancies are not normalised.
+                                                                            
+                                                                             
       const validTotal = complete && Math.abs(sourceTotal-100) <= 0.15000001;
       const composition = {country,year,sex:group,alphabetical,...values,complete,sourceTotal,validTotal,flagUrl:flags[country]};
       compositions.push(composition);
