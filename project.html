@@ -207,6 +207,17 @@
     <section id="unemployment-model" class="labour-card" aria-labelledby="model-title">
       <div class="card-top"><p class="eyebrow">08 / Prediction lab</p><span class="table-tag">Published inputs · sklearn · Vega-Lite</span></div>
       <div class="plot-heading"><h2 id="model-title">Can inflation and trade predict unemployment?</h2><p>Historical tests and one-step model estimates · six countries</p></div>
+      <details class="technical model-guide">
+        <summary>What this chart does</summary>
+        <ul>
+          <li><strong>Goal:</strong> Predict next-year unemployment and test whether adding inflation and trade improves accuracy.</li>
+          <li><strong>Methods:</strong> Last value carries forward the previous rate. Lag regression learns from previous unemployment. Multiple regression adds inflation and trade. Ridge uses the same inputs with a penalty on large coefficients.</li>
+          <li><strong>Historical testing:</strong> Predictions use earlier years to estimate later years with known published results. Development (2021–2023) is used to choose a method. Final test (2024–2025) checks its later performance. All test years combines both periods.</li>
+          <li><strong>Accuracy:</strong> MAE is the average size of prediction errors in percentage points. Lower is better. Scores pool available cases across all six countries, rather than just the selected country.</li>
+          <li><strong>Controls:</strong> Country changes the displayed history and estimate. Prediction method changes the model. Evaluate on changes the accuracy scores, not the estimate year.</li>
+          <li><strong>Estimates:</strong> Brazil and UAE show missing-2025 estimates. Egypt, Indonesia, Russia and South Africa show 2026 forecasts. These are model estimates, not published observations.</li>
+        </ul>
+      </details>
       <div class="controls model-controls">
         <label>Country<select id="model-country"><option>Brazil</option><option>Egypt</option><option>Indonesia</option><option>Russia</option><option>South Africa</option><option>UAE</option></select></label>
         <label>Prediction method<select id="model-choice"><option>Last value</option><option>Lag regression</option><option>Multiple regression</option><option>Ridge regression</option></select></label>
