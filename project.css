@@ -171,3 +171,10 @@ button:focus-visible, select:focus-visible, input:focus-visible, svg [tabindex]:
 #economy-table th { position:sticky; top:0; background:#f1f5f4; }
 #economy-table th, #economy-table td { padding:7px 10px; border-bottom:1px solid #e5eae8; white-space:nowrap; }
 @media(max-width:700px) { .economy-controls .gap-year-label { flex-basis:100%; } #economy-reset { padding:8px 0 0; } }
+
+.tools-table-scroll { overflow-x: auto; margin-top: 18px; }
+.tools-table { width: 100%; min-width: 540px; border-collapse: collapse; text-align: left; font-size: 14px; line-height: 1.6; }
+.tools-table th, .tools-table td { padding: 12px 14px; border-bottom: 1px solid #e5eae8; vertical-align: top; }
+.tools-table thead th { background: #f1f5f4; }
+.tools-table tbody th { width: 20%; font-weight: 600; }
+.tools-table td:last-child { width: 27%; }

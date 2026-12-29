@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>BRICS Statistical Report 2026 | Rajwardhan Rana</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="project.css?v=unemployment-model-1">
+  <link rel="stylesheet" href="project.css?v=tools-table-1">
   <script src="assets/vendor/vega.min.js" defer></script>
   <script src="assets/vendor/vega-lite.min.js" defer></script>
   <script src="assets/vendor/vega-embed.min.js" defer></script>
@@ -34,10 +34,24 @@
     </div>
     <div class="labour-card project-tools" aria-labelledby="project-tools-title">
       <h2 id="project-tools-title">Tools</h2>
-      <p>Vega-Lite and Vega-Embed are used in all the illustrations, which include dropdown menus, sliders and country controls to allow comparisons across years, indicators and populations. Additionally, flags and units are clearly indicated to make the illustrations easier to understand.</p>
-      <p>Published observations are also distinguished from estimates using different data-point markers. In Chart 1, missing data are filled using the mean of the nearest published observations before and after the gap. For example, India has no data for 2016 and 2017 in the first chart, so the mean of the published values for 2000 and 2018 was used to fill both years. Leading gaps were generally left blank and omitted from the chart.</p>
-      <p>Brazil and the UAE were missing some values for 2025 in Chart 1, so separate regressions were used to estimate these values using published observations from 2020 to 2024. These estimates are different from those produced by the multivariate model in Chart 8. Scikit-learn is used to build and evaluate the regression models in Chart 8.</p>
-      <p>The gender participation gap was measured in percentage points, while cumulative prices were calculated by compounding annual inflation rates. Tourism figures were rebased to each country’s 2019 total, while trade was compared in both relative terms and absolute dollar values.</p>
+      <div class="tools-table-scroll" role="region" aria-labelledby="project-tools-title" tabindex="0">
+        <table class="tools-table">
+          <thead><tr><th scope="col">Tool</th><th scope="col">Purpose</th><th scope="col">Charts used</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Python</th><td>Data processing, calculations and regression analysis.</td><td>Charts 1–8: data preparation</td></tr>
+            <tr><th scope="row">pdfplumber</th><td>Extracting tables and text from the source PDF.</td><td>Charts 1–8: source extraction</td></tr>
+            <tr><th scope="row">pandas</th><td>Cleaning, organising and exporting extracted data.</td><td>Charts 1–8: data preparation</td></tr>
+            <tr><th scope="row">Google Colab</th><td>Running the PDF upload, page-selection, extraction and analysis notebook.</td><td>Charts 1–8: reproducible workflow</td></tr>
+            <tr><th scope="row">scikit-learn</th><td>Building and evaluating regression models.</td><td>Chart 8</td></tr>
+            <tr><th scope="row">Vega-Lite</th><td>Defining charts, axes, colours, markers and tooltips.</td><td>Charts 1–8</td></tr>
+            <tr><th scope="row">Vega-Embed</th><td>Embedding Vega-Lite charts on the website.</td><td>Charts 1–8</td></tr>
+            <tr><th scope="row">JavaScript</th><td>Connecting dropdowns, sliders, flag buttons and other chart controls.</td><td>Charts 1–8</td></tr>
+            <tr><th scope="row">HTML and CSS</th><td>Structuring and styling the website and chart layouts.</td><td>Charts 1–8 and the website</td></tr>
+            <tr><th scope="row">Git</th><td>Version control for project code and chart specifications.</td><td>Whole project</td></tr>
+            <tr><th scope="row">GitHub Pages</th><td>Hosting the public website.</td><td>Charts 1–8 and the website</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
     <section class="labour-card" aria-labelledby="chart-title">
       <div class="card-top"><p class="eyebrow">01 / Labour force</p><span class="table-tag">Table 3.1 · pp. 51–54</span></div>
